@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechHub Order Form</title>
+</head>
+<body>
+    <h1>TechHub Order Form</h1>
+    <p>Fill out your order to place your order</p>
+    
+    <form action="TechHubOrderSummary.php" method="GET">
+        <h2>Customer Information</h2>
+        <label for="name">Full Name:</label>
+        <input type="text" id="name" name="name" required>
+        <br><br>
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email" required>
+        <br><br>
+        <label for="phone">Phone Number:</label>
+        <input type="tel" id="phone" name="phone" required>
+        <br><br>
+        
+        <h2>Product Selection</h2>
+        <label for="product">Product:</label>
+        <select id="product" name="product" required>
+            <option value="">Select a product</option>
+            <option value="Keyboard">Keyboard - 500$</option>
+            <option value="Mouse">Mouse - 100$</option>
+            <option value="Monitor">Monitor - 300$</option>
+        </select>
+        <br><br>
+
+        <h2>Quantity</h2>
+        <label for="quantity">Quantity:</label>
+        <input type="number" id="quantity" name="quantity" min="1" required>
+        <br><br>
+        
+        <h2>Delivery Options</h2>
+        <input type="radio" id="pickup" name="delivery" value="Pickup" required>
+        <label for="pickup">Pickup</label>
+        <br><br>
+        <input type="radio" id="delivery" name="delivery" value="Delivery" required>
+        <label for="delivery">Delivery</label>
+        <br><br>
+        
+        <h2>Additional Accessories</h2>
+        <input type="checkbox" id="accessory1" name="mousepad" value="50">
+        <label for="accessory1">Mouse Pad - 50$</label>
+        <br><br>
+        <input type="checkbox" id="accessory2" name="usb" value="100">
+        <label for="accessory2">USB - 100$</label>
+        <br><br>
+        <input type="checkbox" id="accessory3" name="laptopstand" value="250">
+        <label for="accessory3">Laptop Stand - 250$</label>
+        <br><br>
+        
+        <h2>Additional notes</h2>
+        <textarea id="notes" name="notes" rows="4" cols="50" placeholder="Any special requests?"></textarea>
+        <br><br>
+        <input type="submit" value="Place Order">
+        
+    </form>
+</body>
+</html>

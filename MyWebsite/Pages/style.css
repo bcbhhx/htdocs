@@ -1,0 +1,32 @@
+body{
+    background-color: #000000;
+    color: #008d0c;
+    font-family:monospace;
+    padding: 20px;
+}
+a{
+    color: #008d0c;
+    text-decoration:underline;
+    font-size: 20px;
+}
+img{
+    border:10px;
+    border-color: #ffffff;
+    border-style:solid;
+    border-radius: 10px;
+}
+mark{
+    background-color: #008d0c;
+    color: #000000;
+}
+h1{
+    background-color: #008d0c;
+    color: #000000;
+    font-size: 30px;
+    align-items: center;
+    text-align: center;
+    margin: 0px;
+    display: inline-block;
+    padding: 10px;
+    border-radius: 10px;
+}
