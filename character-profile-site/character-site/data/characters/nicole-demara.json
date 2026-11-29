@@ -1,0 +1,29 @@
+{
+    "slug":  "nicole-demara",
+    "name":  "Nicole Demara",
+    "title":  "Boss of the Cunning Hares",
+    "tagline":  "Every problem has a price.",
+    "element":  "Ether",
+    "class":  "Support",
+    "voidhunter":  false,
+    "age":  "Unknown",
+    "height":  "Unknown",
+    "faction":  "Cunning Hares",
+    "color":  [
+                  "#E95783",
+                  "#F089A8",
+                  "#AF4162"
+              ],
+    "traits":  [
+                   "Cunning",
+                   "Persuasive",
+                   "Money-minded"
+               ],
+    "bio":  "The resourceful leader of the Cunning Hares, Nicole is always chasing the next commission and a way out of debt. Her schemes can be chaotic, but she genuinely cares about the people working under her.",
+    "image":  "assets/CharacterImage/Portraits/Nicole · Portrait · Zenless Zone Zero.png",
+    "music":  null,
+    "voicelines":  [
+
+                   ],
+    "created":  1795930080
+}

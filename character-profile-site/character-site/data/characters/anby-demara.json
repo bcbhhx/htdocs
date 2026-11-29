@@ -1,0 +1,19 @@
+{
+  "slug": "anby-demara",
+  "name": "Anby Demara",
+  "title": "Hamburger with a side of fries",
+  "tagline": "A quiet strike, perfectly timed.",
+  "element": "Electric",
+  "class": "Stunner",
+  "voidhunter": false,
+  "age": "Unknown",
+  "height": "Unknown",
+  "faction": "Cunning Hares",
+  "color": ["#B9C9E8", "#CED9EF", "#8B97AE"],
+  "traits": ["Calm", "Literal-minded", "Combat-focused"],
+  "bio": "A composed member of the Cunning Hares, Anby approaches every job with disciplined efficiency. Her unusual gaps in personal history and fascination with movies make her more mysterious than she first appears.",
+  "image": "assets/CharacterImage/Portraits/Anby · Portrait · Zenless Zone Zero.png",
+  "music": null,
+  "voicelines": [],
+  "created": 1795930080
+}
