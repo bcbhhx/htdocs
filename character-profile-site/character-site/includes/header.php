@@ -3,27 +3,22 @@ require_once __DIR__ . '/init.php';
 $current = basename($_SERVER['SCRIPT_NAME']);
 $nav = ['index.php' => 'Characters', 'add.php' => 'Add character'];
 $flash = $_SESSION['flash'] ?? null;
+$profilePalette = isset($c) && is_array($c) ? accent_palette($c) : null;
 unset($_SESSION['flash']);
-$themeClass = '';
-$themeStyle = '';
-if (isset($c, $palette) && is_array($c) && is_array($palette)) {
-    $themeClass = ' character-theme';
-    $themeStyle = ' style="--character-accent: ' . e($palette['primary']) . '; --character-accent-secondary: ' . e($palette['secondary']) .
-        '; --character-header: ' . e($palette['header']) . '; --character-main: ' . e($palette['main']) .
-        '; --character-footer: ' . e($palette['footer']) . '; --character-body: ' . e($palette['body']) . '"';
-}
 ?>
 <!doctype html>
 <html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title><?= e($title ?? 'Characters') ?> – Character Profiles</title>
+  <title><?= e($title ?? 'Characters') ?> &ndash; Character Profiles</title>
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
   <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;700&display=swap" rel="stylesheet">
   <link href="assets/style.css?v=<?= filemtime(__DIR__ . '/../assets/style.css') ?>" rel="stylesheet">
 </head>
-<body class="d-flex flex-column min-vh-100<?= e($themeClass) ?>"<?= $themeStyle ?>>
+<body class="d-flex flex-column min-vh-100<?= $profilePalette ? ' character-theme' : '' ?>"<?php if ($profilePalette): ?>
+  style="--character-header: <?= e($profilePalette['header']) ?>; --character-main: <?= e($profilePalette['main']) ?>; --character-footer: <?= e($profilePalette['footer']) ?>; --character-body: <?= e($profilePalette['body']) ?>; --character-accent: <?= e($profilePalette['primary']) ?>; --character-accent-secondary: <?= e($profilePalette['secondary']) ?>"
+<?php endif; ?>>
 <nav class="navbar navbar-expand bg-body-tertiary border-bottom">
   <div class="container">
     <a class="navbar-brand fw-bold" href="index.php">Character Profiles</a>

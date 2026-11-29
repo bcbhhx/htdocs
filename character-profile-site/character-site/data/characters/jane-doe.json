@@ -1,19 +1,29 @@
 {
-  "slug": "jane-doe",
-  "name": "Jane Doe",
-  "title": "Master of Disguise",
-  "tagline": "Trust is just another disguise.",
-  "element": "Physical",
-  "class": "Anomaly",
-  "voidhunter": false,
-  "age": "Unknown",
-  "height": "Unknown",
-  "faction": "Criminal Investigation Special Response Team",
-  "color": ["#A66AA8", "#C197C2", "#7D507E"],
-  "traits": ["Playful", "Observant", "Manipulative"],
-  "bio": "An undercover specialist known for her adaptability, Jane can blend into almost any environment. She uses charm, quick thinking, and carefully crafted identities to get close to the truth.",
-  "image": "assets/CharacterImage/Portraits/Jane · Portrait · Zenless Zone Zero.png",
-  "music": null,
-  "voicelines": [],
-  "created": 1795930080
+    "slug":  "jane-doe",
+    "name":  "Jane Doe",
+    "title":  "identity unknown",
+    "tagline":  "Trust is just another disguise.",
+    "element":  "Physical",
+    "class":  "Anomaly",
+    "voidhunter":  false,
+    "age":  "Unknown",
+    "height":  "Unknown",
+    "faction":  "Criminal Investigation Special Response Team",
+    "color":  [
+                  "#A66AA8",
+                  "#C197C2",
+                  "#7D507E"
+              ],
+    "traits":  [
+                   "Playful",
+                   "Observant",
+                   "Manipulative"
+               ],
+    "bio":  "An undercover specialist known for her adaptability, Jane can blend into almost any environment. She uses charm, quick thinking, and carefully crafted identities to get close to the truth.",
+    "image":  "assets/CharacterImage/Portraits/Jane · Portrait · Zenless Zone Zero.png",
+    "music":  null,
+    "voicelines":  [
+
+                   ],
+    "created":  1795930080
 }

@@ -1,19 +1,29 @@
 {
-  "slug": "grace-howard",
-  "name": "Grace Howard",
-  "title": "Engineer of Unruly Machines",
-  "tagline": "There's always something to take apart.",
-  "element": "Electric",
-  "class": "Anomaly",
-  "voidhunter": false,
-  "age": "Unknown",
-  "height": "Unknown",
-  "faction": "Belobog Heavy Industries",
-  "color": ["#5798C9", "#89B7D9", "#417297"],
-  "traits": ["Curious", "Energetic", "Mechanically gifted"],
-  "bio": "Belobog's machine-obsessed chief engineer, Grace is fascinated by intelligent machinery and treats robots almost like family. Her curiosity often makes her lose track of everything else.",
-  "image": "assets/CharacterImage/Portraits/Grace · Portrait · Zenless Zone Zero.png",
-  "music": null,
-  "voicelines": [],
-  "created": 1795930080
+    "slug":  "grace-howard",
+    "name":  "Grace Howard",
+    "title":  "The Iron Witch",
+    "tagline":  "There's always something to take apart.",
+    "element":  "Electric",
+    "class":  "Anomaly",
+    "voidhunter":  false,
+    "age":  "Unknown",
+    "height":  "Unknown",
+    "faction":  "Belobog Heavy Industries",
+    "color":  [
+                  "#5798C9",
+                  "#89B7D9",
+                  "#417297"
+              ],
+    "traits":  [
+                   "Curious",
+                   "Energetic",
+                   "Mechanically gifted"
+               ],
+    "bio":  "Belobog's machine-obsessed chief engineer, Grace is fascinated by intelligent machinery and treats robots almost like family. Her curiosity often makes her lose track of everything else.",
+    "image":  "assets/CharacterImage/Portraits/Grace · Portrait · Zenless Zone Zero.png",
+    "music":  null,
+    "voicelines":  [
+
+                   ],
+    "created":  1795930080
 }

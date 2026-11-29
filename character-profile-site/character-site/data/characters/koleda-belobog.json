@@ -1,19 +1,29 @@
 {
-  "slug": "koleda-belobog",
-  "name": "Koleda Belobog",
-  "title": "The Young Ironhand",
-  "tagline": "Small frame. Big explosions.",
-  "element": "Fire",
-  "class": "Stunner",
-  "voidhunter": false,
-  "age": "Unknown",
-  "height": "Unknown",
-  "faction": "Belobog Heavy Industries",
-  "color": ["#D85B40", "#E48C79", "#A24430"],
-  "traits": ["Hot-headed", "Proud", "Determined"],
-  "bio": "The young president of Belobog Heavy Industries, Koleda works to restore her company's reputation and carry on her father's legacy. Her short temper is matched by fierce determination and hands-on leadership.",
-  "image": "assets/CharacterImage/Portraits/Koleda · Portrait · Zenless Zone Zero.png",
-  "music": null,
-  "voicelines": [],
-  "created": 1795930080
+    "slug":  "koleda-belobog",
+    "name":  "Koleda Belobog",
+    "title":  "President of Belobog Heavy Industries",
+    "tagline":  "Small frame. Big explosions.",
+    "element":  "Fire",
+    "class":  "Stunner",
+    "voidhunter":  false,
+    "age":  "Unknown",
+    "height":  "Unknown",
+    "faction":  "Belobog Heavy Industries",
+    "color":  [
+                  "#D85B40",
+                  "#E48C79",
+                  "#A24430"
+              ],
+    "traits":  [
+                   "Hot-headed",
+                   "Proud",
+                   "Determined"
+               ],
+    "bio":  "The young president of Belobog Heavy Industries, Koleda works to restore her company\u0027s reputation and carry on her father\u0027s legacy. Her short temper is matched by fierce determination and hands-on leadership.",
+    "image":  "assets/CharacterImage/Portraits/Koleda · Portrait · Zenless Zone Zero.png",
+    "music":  null,
+    "voicelines":  [
+
+                   ],
+    "created":  1795930080
 }

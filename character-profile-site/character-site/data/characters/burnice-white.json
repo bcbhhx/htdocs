@@ -1,19 +1,29 @@
 {
-  "slug": "burnice-white",
-  "name": "Burnice White",
-  "title": "Flame-Wielding Bartender",
-  "tagline": "A little heat makes everything better.",
-  "element": "Fire",
-  "class": "Anomaly",
-  "voidhunter": false,
-  "age": "Unknown",
-  "height": "Unknown",
-  "faction": "Sons of Calydon",
-  "color": ["#F07832", "#F5A170", "#B45A26"],
-  "traits": ["Cheerful", "Unpredictable", "Fearless"],
-  "bio": "The energetic bartender of the Sons of Calydon, Burnice loves experimenting with fiery concoctions and bringing excitement wherever she goes. Her playful personality hides a fearless approach to battle.",
-  "image": "assets/CharacterImage/Portraits/Burnice · Portrait · Zenless Zone Zero.png",
-  "music": null,
-  "voicelines": [],
-  "created": 1795930080
+    "slug":  "burnice-white",
+    "name":  "Burnice White",
+    "title":  "Pyromaniac Bartender",
+    "tagline":  "A little heat makes everything better.",
+    "element":  "Fire",
+    "class":  "Anomaly",
+    "voidhunter":  false,
+    "age":  "Unknown",
+    "height":  "Unknown",
+    "faction":  "Sons of Calydon",
+    "color":  [
+                  "#F07832",
+                  "#F5A170",
+                  "#B45A26"
+              ],
+    "traits":  [
+                   "Cheerful",
+                   "Unpredictable",
+                   "Fearless"
+               ],
+    "bio":  "The energetic bartender of the Sons of Calydon, Burnice loves experimenting with fiery concoctions and bringing excitement wherever she goes. Her playful personality hides a fearless approach to battle.",
+    "image":  "assets/CharacterImage/Portraits/Burnice · Portrait · Zenless Zone Zero.png",
+    "music":  null,
+    "voicelines":  [
+
+                   ],
+    "created":  1795930080
 }

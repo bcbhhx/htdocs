@@ -1,19 +1,29 @@
 {
-  "slug": "astra-yao",
-  "name": "Astra Yao",
-  "title": "Songstress of New Eridu",
-  "tagline": "One melody can move a city.",
-  "element": "Ether",
-  "class": "Support",
-  "voidhunter": false,
-  "age": "Unknown",
-  "height": "Unknown",
-  "faction": "Stars of Lyra",
-  "color": ["#DEAFC7", "#E8C7D8", "#A78395"],
-  "traits": ["Charismatic", "Perceptive", "Warm"],
-  "bio": "A world-famous singer whose schedule is tightly managed, Astra uses her influence and music to connect with people across New Eridu. Behind the glamour, she is thoughtful and attentive to those around her.",
-  "image": "assets/CharacterImage/Portraits/Astra Yao · Portrait · Zenless Zone Zero.png",
-  "music": null,
-  "voicelines": [],
-  "created": 1795930080
+    "slug":  "astra-yao",
+    "name":  "Astra Yao",
+    "title":  "New Eridu Popstar",
+    "tagline":  "One melody can move a city.",
+    "element":  "Ether",
+    "class":  "Support",
+    "voidhunter":  false,
+    "age":  "Unknown",
+    "height":  "Unknown",
+    "faction":  "Stars of Lyra",
+    "color":  [
+                  "#DEAFC7",
+                  "#E8C7D8",
+                  "#A78395"
+              ],
+    "traits":  [
+                   "Charismatic",
+                   "Perceptive",
+                   "Warm"
+               ],
+    "bio":  "A world-famous singer whose schedule is tightly managed, Astra uses her influence and music to connect with people across New Eridu. Behind the glamour, she is thoughtful and attentive to those around her.",
+    "image":  "assets/CharacterImage/Portraits/Astra Yao · Portrait · Zenless Zone Zero.png",
+    "music":  null,
+    "voicelines":  [
+
+                   ],
+    "created":  1795930080
 }

@@ -1,19 +1,29 @@
 {
-  "slug": "caesar-king",
-  "name": "Caesar King",
-  "title": "Leader of the Outer Ring",
-  "tagline": "The road belongs to the brave.",
-  "element": "Physical",
-  "class": "Defence",
-  "voidhunter": false,
-  "age": "Unknown",
-  "height": "Unknown",
-  "faction": "Sons of Calydon",
-  "color": ["#D5A34F", "#E2BF84", "#A07A3B"],
-  "traits": ["Brave", "Straightforward", "Protective"],
-  "bio": "The head of the Sons of Calydon, Caesar leads her crew across the Outer Ring with a strong sense of loyalty. She prefers to face trouble head-on and puts the safety of her people above personal gain.",
-  "image": "assets/CharacterImage/Portraits/Caesar · Portrait · Zenless Zone Zero.png",
-  "music": null,
-  "voicelines": [],
-  "created": 1795930080
+    "slug":  "caesar-king",
+    "name":  "Caesar King",
+    "title":  "Leader of the Sons of Calydon",
+    "tagline":  "The road belongs to the brave.",
+    "element":  "Physical",
+    "class":  "Defence",
+    "voidhunter":  false,
+    "age":  "Unknown",
+    "height":  "Unknown",
+    "faction":  "Sons of Calydon",
+    "color":  [
+                  "#D5A34F",
+                  "#E2BF84",
+                  "#A07A3B"
+              ],
+    "traits":  [
+                   "Brave",
+                   "Straightforward",
+                   "Protective"
+               ],
+    "bio":  "The head of the Sons of Calydon, Caesar leads her crew across the Outer Ring with a strong sense of loyalty. She prefers to face trouble head-on and puts the safety of her people above personal gain.",
+    "image":  "assets/CharacterImage/Portraits/Caesar · Portrait · Zenless Zone Zero.png",
+    "music":  null,
+    "voicelines":  [
+
+                   ],
+    "created":  1795930080
 }

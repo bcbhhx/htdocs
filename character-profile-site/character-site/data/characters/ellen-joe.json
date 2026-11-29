@@ -1,19 +1,29 @@
 {
-  "slug": "ellen-joe",
-  "name": "Ellen Joe",
-  "title": "Shark on Break",
-  "tagline": "Don't make me work overtime.",
-  "element": "Ice",
-  "class": "Attack",
-  "voidhunter": false,
-  "age": "Unknown",
-  "height": "Unknown",
-  "faction": "Victoria Housekeeping Co.",
-  "color": ["#69BDE5", "#96D1ED", "#4F8EAC"],
-  "traits": ["Sleepy", "Blunt", "Hardworking"],
-  "bio": "A shark Thiren and student who works part-time for Victoria Housekeeping, Ellen prefers to finish jobs quickly so she can return to her break. Beneath her lazy attitude is a capable and dependable combatant.",
-  "image": "assets/CharacterImage/Portraits/Ellen · Portrait · Zenless Zone Zero.png",
-  "music": null,
-  "voicelines": [],
-  "created": 1795930080
+    "slug":  "ellen-joe",
+    "name":  "Ellen Joe",
+    "title":  "Nom Nom Shark",
+    "tagline":  "Don't make me work overtime.",
+    "element":  "Ice",
+    "class":  "Attack",
+    "voidhunter":  false,
+    "age":  "Unknown",
+    "height":  "Unknown",
+    "faction":  "Victoria Housekeeping Co.",
+    "color":  [
+                  "#69BDE5",
+                  "#96D1ED",
+                  "#4F8EAC"
+              ],
+    "traits":  [
+                   "Sleepy",
+                   "Blunt",
+                   "Hardworking"
+               ],
+    "bio":  "A shark Thiren and student who works part-time for Victoria Housekeeping, Ellen prefers to finish jobs quickly so she can return to her break. Beneath her lazy attitude is a capable and dependable combatant.",
+    "image":  "assets/CharacterImage/Portraits/Ellen · Portrait · Zenless Zone Zero.png",
+    "music":  null,
+    "voicelines":  [
+
+                   ],
+    "created":  1795930080
 }
