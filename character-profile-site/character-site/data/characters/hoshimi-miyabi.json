@@ -1,0 +1,19 @@
+{
+  "slug": "hoshimi-miyabi",
+  "name": "Hoshimi Miyabi",
+  "title": "Heir to the Sword",
+  "tagline": "One draw. One decisive cut.",
+  "element": "Frost",
+  "class": "Anomaly",
+  "voidhunter": true,
+  "age": "Unknown",
+  "height": "Unknown",
+  "faction": "Hollow Special Operations Section 6",
+  "color": ["#83CBE8", "#A8DBEF", "#6298AE"],
+  "traits": ["Stoic", "Disciplined", "Ambitious"],
+  "bio": "The chief of Section 6 and heir to a renowned swordsmanship lineage, Miyabi pursues strength and mastery with relentless discipline. Her calm demeanor conceals a fierce sense of duty.",
+  "image": "assets/CharacterImage/Portraits/Miyabi · Zenless Zone Zero.webp",
+  "music": null,
+  "voicelines": [],
+  "created": 1795930080
+}

@@ -1,0 +1,19 @@
+{
+  "slug": "hugo-vlad",
+  "name": "Hugo Vlad",
+  "title": "The Gentleman Thief",
+  "tagline": "A perfect theft leaves no trace.",
+  "element": "Ice",
+  "class": "Attack",
+  "voidhunter": false,
+  "age": "Unknown",
+  "height": "Unknown",
+  "faction": "Mockingbird",
+  "color": ["#47526C", "#7E8698", "#353E51"],
+  "traits": ["Elegant", "Calculating", "Playful"],
+  "bio": "A refined and theatrical thief associated with Mockingbird, Hugo treats every heist as a performance. Beneath his polished manners is a dangerous tactician who enjoys staying one step ahead.",
+  "image": "assets/CharacterImage/Portraits/Hugo · Portrait · Zenless Zone Zero.png",
+  "music": null,
+  "voicelines": [],
+  "created": 1795930080
+}

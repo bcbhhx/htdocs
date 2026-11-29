@@ -1,0 +1,19 @@
+{
+  "slug": "zhu-yuan",
+  "name": "Zhu Yuan",
+  "title": "The Unwavering Officer",
+  "tagline": "Justice doesn't clock out.",
+  "element": "Ether",
+  "class": "Attack",
+  "voidhunter": false,
+  "age": "Unknown",
+  "height": "Unknown",
+  "faction": "Criminal Investigation Special Response Team",
+  "color": ["#5578C9", "#88A1D9", "#405A97"],
+  "traits": ["Disciplined", "Righteous", "Responsible"],
+  "bio": "A dedicated officer of the Criminal Investigation Special Response Team, Zhu Yuan takes her duty to protect New Eridu seriously. She follows procedure, stays focused under pressure, and strives to do what's right.",
+  "image": "assets/CharacterImage/Portraits/Zhu Yuan · Portrait · Zenless Zone Zero.png",
+  "music": null,
+  "voicelines": [],
+  "created": 1795930080
+}

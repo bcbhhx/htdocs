@@ -1,0 +1,58 @@
+:root { --bs-body-font-family: 'Figtree', system-ui, sans-serif; --bs-link-color-rgb: 11, 110, 105; --bs-link-hover-color-rgb: 8, 79, 75; }
+body { background: #111; color: #fff; transition: background-color 1.2s ease 1.05s; }
+body.character-theme { background-color: var(--character-body); }
+.navbar { transition: background-color 1.2s ease, border-color 1.2s ease; }
+main { transition: background-color 1.2s ease .35s; }
+footer { transition: background-color 1.2s ease .7s, border-color 1.2s ease .7s; }
+body.character-theme .navbar { background-color: var(--character-header) !important; border-color: var(--character-accent) !important; }
+body.character-theme main { margin-block: 1.25rem; border-radius: .75rem; background-color: var(--character-main); }
+body.character-theme footer { background-color: var(--character-footer); border-color: var(--character-accent) !important; }
+body.character-theme .navbar-brand, body.character-theme .navbar .nav-link { color: #fff !important; }
+body.character-theme .navbar .nav-link.active { border-bottom-color: var(--character-accent-secondary); }
+@starting-style {
+  body.character-theme { background-color: #111; }
+  body.character-theme .navbar { background-color: #f8f9fa !important; }
+  body.character-theme main, body.character-theme footer { background-color: #111; }
+}
+@view-transition { navigation: auto; }
+::view-transition-old(root) { animation: page-out .38s ease-in both; }
+::view-transition-new(root) { animation: page-in .42s cubic-bezier(.2, .8, .2, 1) both; }
+@keyframes page-out { to { opacity: 0; transform: translateY(-1rem); } }
+@keyframes page-in { from { opacity: 0; transform: translateY(1rem); } }
+.btn-primary { --bs-btn-bg: #0b6e69; --bs-btn-border-color: #0b6e69; --bs-btn-hover-bg: #084f4b; --bs-btn-hover-border-color: #084f4b; --bs-btn-active-bg: #084f4b; }
+h1, h2, h3 { letter-spacing: -.02em; font-weight: 700; color: #fff; }
+.nav-link.active { font-weight: 600; border-bottom: 2px solid #0b6e69; }
+
+/* Character cards: lift, tilt, zoom the art, and slide the tagline into view */
+.char-card { position: relative; display: block; aspect-ratio: 3 / 4; overflow: hidden; border-radius: 1rem; color: #fff; text-decoration: none;
+  background: linear-gradient(160deg, var(--accent), var(--accent-secondary) 38%, var(--accent-tertiary) 72%, #111); box-shadow: 0 .4rem 1.2rem rgba(0,0,0,.18);
+  transition: transform .35s ease, box-shadow .35s ease; }
+.char-card:hover, .char-card:focus-visible { color: #fff; transform: translateY(-8px) rotate(-.8deg); box-shadow: 0 1.2rem 2rem rgba(0,0,0,.28); }
+.char-card img { width: 100%; height: 100%; object-fit: cover; object-position: center top; transform-origin: center top; transition: transform .6s ease; }
+.char-card:hover img, .char-card:focus-visible img { transform: scale(1.1); }
+.char-initial { display: grid; place-items: center; width: 100%; height: 100%; font-size: 6rem; font-weight: 700; opacity: .85; transition: transform .6s ease; }
+.char-card:hover .char-initial { transform: scale(1.15); }
+.char-info { position: absolute; inset: auto 0 0 0; padding: 1rem; background: linear-gradient(transparent, rgba(0,0,0,.88)); }
+.char-extra { max-height: 0; opacity: 0; overflow: hidden; transition: max-height .4s ease, opacity .3s ease; }
+.char-card:hover .char-extra, .char-card:focus-visible .char-extra { max-height: 7rem; opacity: 1; }
+@media (hover: none) { .char-extra { max-height: 7rem; opacity: 1; } }
+
+/* Profile page */
+.portrait { position: relative; aspect-ratio: 3 / 4; overflow: hidden; border-radius: 1.25rem; background: linear-gradient(160deg, var(--accent), var(--accent-secondary) 38%, var(--accent-tertiary) 72%, #111); box-shadow: 0 1rem 2rem rgba(0,0,0,.2); }
+.portrait img { width: 100%; height: 100%; object-fit: cover; transition: transform .6s ease; }
+.portrait:hover img:not(.void-hunter-badge) { transform: scale(1.06); }
+.faction-logo-badge { position: absolute; top: 1rem; right: 1rem; display: grid; place-items: center; width: 3rem; height: 3rem; border: 2px solid #fff; border-radius: 50%; background: rgba(255,255,255,.94); color: var(--accent); box-shadow: 0 .25rem .75rem rgba(0,0,0,.28); font-size: .9rem; font-weight: 700; letter-spacing: .03em; }
+.portrait img.void-hunter-badge { position: absolute; left: 1rem; bottom: 1rem; width: 3.5rem; height: 3.5rem; padding: .4rem; border: 1px solid rgba(0,0,0,.12); border-radius: 50%; background: rgba(255,255,255,.96); object-fit: contain; box-shadow: 0 .25rem .75rem rgba(0,0,0,.28); }
+.profile h1 { color: var(--accent); }
+.profile::before { content: ""; display: block; height: .35rem; margin-bottom: 1rem; border-radius: 1rem; background: linear-gradient(90deg, var(--accent), var(--accent-secondary), var(--accent-tertiary)); }
+.text-body-secondary { color: #fff !important; }
+.profile a, .profile a:hover { color: #fff; }
+.trait { display: inline-block; padding: .35rem .8rem; border-radius: 2rem; background: var(--accent); color: #fff; font-weight: 600; transition: transform .25s ease; }
+.trait:nth-child(3n + 2) { background: var(--accent-secondary); }
+.trait:nth-child(3n) { background: var(--accent-tertiary); }
+.trait:hover { transform: translateY(-4px) rotate(-3deg); }
+.theme-box { border-left: 4px solid var(--accent); padding-left: 1rem; }
+@media (prefers-reduced-motion: reduce) {
+  * { transition: none !important; }
+  ::view-transition-old(root), ::view-transition-new(root) { animation: none !important; }
+}
