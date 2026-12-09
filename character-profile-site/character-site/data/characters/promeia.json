@@ -1,0 +1,20 @@
+{
+    "slug": "promeia",
+    "name": "Promeia",
+    "title": "Unknown",
+    "element": "Ice",
+    "class": "Anomaly",
+    "voidhunter": false,
+    "height": "174 cm (5'8.5\")",
+    "faction": "Krampus Compliance Authority",
+    "color": [
+        "#6B9DBB",
+        "#A7D1E5",
+        "#416A86"
+    ],
+    "traits": [],
+    "bio": "Background: Listed as an Agent of the Krampus Compliance Authority. Detailed public biography information is limited in accessible profile material.\n\nPersonality: Not sufficiently established in accessible profile material.\n\nAppearance: Character design associated with the faction.\n\nProfile hook: A formidable Krampus operative whose history is still unfolding.",
+    "image": "assets/CharacterImage/Portraits/Promeia · Portrait · Zenless Zone Zero.png",
+    "icon": "assets/CharacterIcons/Promeia · Select icon · Zenless Zone Zero.png",
+    "created": 1796731200
+}

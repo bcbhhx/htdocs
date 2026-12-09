@@ -2,12 +2,10 @@
     "slug":  "hugo-vlad",
     "name":  "Hugo Vlad",
     "title":  "The greatest brick of all time",
-    "tagline":  "Give me children to be with and Mindscape 2 and i shall clear your shiyu with exactly 25k score ",
     "element":  "Ice",
     "class":  "Attack",
     "voidhunter":  false,
-    "age":  "Unknown",
-    "height":  "Unknown",
+    "height":  "185 cm (6'1\")",
     "faction":  "Mockingbird",
     "color":  [
                   "#47526C",
@@ -20,11 +18,8 @@
                    "Playful",
                    "Brick"
                ],
-    "bio":  "Will reach T0 but never Did,always an If but never Is, His signature gimmick and it got stolen by a free character, his BIS are children and needs Mindscape 2 to be used properly. The minor finder, the Mindscape merchant, the brick of all time, the one and only Hugo Vlad.",
+    "bio":  "Background: A former member of Victoria Housekeeping Co. who is connected to the criminal organization Mockingbird.\n\nPersonality: Refined, theatrical, calculating, and dangerous. He often treats conflict as a performance and enjoys maintaining control of a situation.\n\nAppearance: Pale-haired gentleman with a formal, aristocratic style and a large scythe-like weapon.\n\nProfile hook: A charming gentleman whose elegance conceals a dangerous edge.",
     "image":  "assets/CharacterImage/Portraits/Hugo · Portrait · Zenless Zone Zero.png",
-    "music":  null,
-    "voicelines":  [
-
-                   ],
+    "icon":  "assets/CharacterIcons/Hugo · Select icon · Zenless Zone Zero.png",
     "created":  1795930080
 }

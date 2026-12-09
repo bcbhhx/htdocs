@@ -2,12 +2,10 @@
     "slug":  "astra-yao",
     "name":  "Astra Yao",
     "title":  "New Eridu Popstar",
-    "tagline":  "One melody can move a city.",
     "element":  "Ether",
     "class":  "Support",
     "voidhunter":  false,
-    "age":  "Unknown",
-    "height":  "Unknown",
+    "height":  "176 cm (5'9\")",
     "faction":  "Stars of Lyra",
     "color":  [
                   "#DEAFC7",
@@ -19,11 +17,14 @@
                    "Perceptive",
                    "Warm"
                ],
-    "bio":  "A world-famous singer whose schedule is tightly managed, Astra uses her influence and music to connect with people across New Eridu. Behind the glamour, she is thoughtful and attentive to those around her.",
+    "bio":  "Background: A celebrated singer and major entertainment figure in New Eridu. Evelyn serves as her bodyguard and manager-like protector.\n\nPersonality: Charismatic, warm, confident, and accustomed to public attention, while also showing a more personal side away from the spotlight.\n\nAppearance: Glamorous performer with a stage-ready outfit and elegant styling.\n\nProfile hook: A famous voice whose life is more complicated than the spotlight suggests.",
     "image":  "assets/CharacterImage/Portraits/Astra Yao · Portrait · Zenless Zone Zero.png",
-    "music":  null,
-    "voicelines":  [
-
-                   ],
+    "image_variants": [
+        {
+            "label": "Chandelier Skin",
+            "image": "assets/CharacterImage/Portrait Skins/Astra Yao (Chandelier Skin) · Zenless Zone Zero.webp"
+        }
+    ],
+    "icon":  "assets/CharacterIcons/Astra Yao · Select icon · Zenless Zone Zero.png",
     "created":  1795930080
 }

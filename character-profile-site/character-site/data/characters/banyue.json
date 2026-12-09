@@ -1,0 +1,20 @@
+{
+    "slug": "banyue",
+    "name": "Banyue",
+    "title": "Unknown",
+    "element": "Fire",
+    "class": "Rupture",
+    "voidhunter": false,
+    "height": "200 cm (6'7\")",
+    "faction": "Krampus Compliance Authority",
+    "color": [
+        "#C76B45",
+        "#E99A68",
+        "#87452F"
+    ],
+    "traits": [],
+    "bio": "Background: Listed among the Krampus Compliance Authority Agents. Publicly available character information is limited.\n\nPersonality: Not sufficiently established in the currently accessible profile material.\n\nAppearance: Martial, imposing character design.\n\nProfile hook: A formidable presence operating under the authority of Krampus.",
+    "image": "assets/CharacterImage/Portraits/Banyue · Portrait · Zenless Zone Zero.png",
+    "icon": "assets/CharacterIcons/Banyue · Select icon · Zenless Zone Zero.png",
+    "created": 1796731200
+}

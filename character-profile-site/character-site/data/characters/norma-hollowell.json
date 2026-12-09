@@ -1,0 +1,20 @@
+{
+    "slug": "norma-hollowell",
+    "name": "Norma Hollowell",
+    "title": "Unknown",
+    "element": "Fire",
+    "class": "Stun",
+    "voidhunter": false,
+    "height": "150 cm (5'0\")",
+    "faction": "External Strategy Department",
+    "color": [
+        "#C76B45",
+        "#E99A68",
+        "#87452F"
+    ],
+    "traits": [],
+    "bio": "Background: Listed as an Agent associated with the External Strategy Department. Detailed public biography information is limited.\n\nPersonality: Not sufficiently established in accessible profile material.\n\nAppearance: Character design associated with the department.\n\nProfile hook: A strategic operator whose full story is still emerging.",
+    "image": "assets/CharacterImage/Portraits/Norma · Portrait · Zenless Zone Zero.png",
+    "icon": "assets/CharacterIcons/Norma · Select icon · Zenless Zone Zero.png",
+    "created": 1796731200
+}

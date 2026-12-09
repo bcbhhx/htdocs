@@ -1,0 +1,26 @@
+{
+    "slug": "pan-yinhu",
+    "name": "Pan Yinhu",
+    "title": "Unknown",
+    "element": "Physical",
+    "class": "Defense",
+    "voidhunter": false,
+    "height": "192 cm (6'4\")",
+    "faction": "Yunkui Summit",
+    "color": [
+        "#B96B78",
+        "#D99AA2",
+        "#814A55"
+    ],
+    "traits": [],
+    "bio": "Background: A member of Yunkui Summit who serves as the group's cook while also practicing martial arts.\n\nPersonality: Patient, practical, warm, and dedicated to food and training. He often takes a grounded, supportive role.\n\nAppearance: Panda Thiren with a chef-inspired look and martial-arts equipment.\n\nProfile hook: A skilled cook whose discipline is matched by his martial arts.",
+    "image": "assets/CharacterImage/Portraits/Pan Yinhu · Portrait · Zenless Zone Zero.png",
+    "image_variants": [
+        {
+            "label": "Culinary Jewel Skin",
+            "image": "assets/CharacterImage/Portrait Skins/Pan Yinhu (Culinary Jewel Skin) · Zenless Zone Zero.webp"
+        }
+    ],
+    "icon": "assets/CharacterIcons/Pan Yinhu · Select icon · Zenless Zone Zero.png",
+    "created": 1796731200
+}

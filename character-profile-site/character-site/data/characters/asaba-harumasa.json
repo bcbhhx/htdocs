@@ -1,0 +1,20 @@
+{
+    "slug": "asaba-harumasa",
+    "name": "Asaba Harumasa",
+    "title": "Unknown",
+    "element": "Electric",
+    "class": "Attack",
+    "voidhunter": false,
+    "height": "173 cm (5'8\")",
+    "faction": "Hollow Special Operations Section 6",
+    "color": [
+        "#9A78C8",
+        "#C2A9E4",
+        "#684C91"
+    ],
+    "traits": [],
+    "bio": "Background: An operative of Section 6 who handles Hollow operations with a relaxed attitude. He is known to manage a serious health condition while continuing his duties.\n\nPersonality: Easygoing, witty, laid-back, and fond of coffee. Beneath his casual attitude is a capable and observant operative.\n\nAppearance: Young man with light hair, a modern uniform, and a bow-and-blade combat style.\n\nProfile hook: A laid-back Section 6 archer who hides his burdens behind a smile.",
+    "image": "assets/CharacterImage/Portraits/Harumasa · Portrait · Zenless Zone Zero.png",
+    "icon": "assets/CharacterIcons/Harumasa · Select icon · Zenless Zone Zero.png",
+    "created": 1796731200
+}

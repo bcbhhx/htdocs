@@ -1,0 +1,30 @@
+{
+    "slug": "nangong-yu",
+    "name": "Nangong Yu",
+    "title": "Unknown",
+    "element": "Ether",
+    "class": "Stun",
+    "voidhunter": false,
+    "height": "156 cm (5'1\")",
+    "faction": "Angels of Delusion",
+    "color": [
+        "#786BB8",
+        "#A69BE0",
+        "#50477F"
+    ],
+    "traits": [],
+    "bio": "Background: A member of the idol group Angels of Delusion. The group combines entertainment work with activity connected to the Hollows.\n\nPersonality: Public personality details are still limited in accessible profile sources.\n\nAppearance: Idol-inspired styling and performance-focused presentation.\n\nProfile hook: An idol whose work extends beyond the stage.",
+    "image": "assets/CharacterImage/Portraits/Nangong Yu · Portrait · Zenless Zone Zero.png",
+    "image_variants": [
+        {
+            "label": "Rhapsody's Muse Skin",
+            "image": "assets/CharacterImage/Portrait Skins/Nangong Yu (Rhapsody's Muse Skin) · Zenless Zone Zero.png"
+        },
+        {
+            "label": "Heartfelt Support",
+            "image": "assets/CharacterImage/Portrait Skins/Nangong Yu · Outfit 2 portrait · Zenless Zone Zero.png"
+        }
+    ],
+    "icon": "assets/CharacterIcons/Nangong Yu · Select icon · Zenless Zone Zero.png",
+    "created": 1796731200
+}

@@ -2,12 +2,10 @@
     "slug":  "koleda-belobog",
     "name":  "Koleda Belobog",
     "title":  "President of Belobog Heavy Industries",
-    "tagline":  "Small frame. Big explosions.",
     "element":  "Fire",
     "class":  "Stunner",
     "voidhunter":  false,
-    "age":  "Unknown",
-    "height":  "Unknown",
+    "height":  "150 cm (4'11\")",
     "faction":  "Belobog Heavy Industries",
     "color":  [
                   "#D85B40",
@@ -19,11 +17,8 @@
                    "Proud",
                    "Determined"
                ],
-    "bio":  "The young president of Belobog Heavy Industries, Koleda works to restore her company\u0027s reputation and carry on her father\u0027s legacy. Her short temper is matched by fierce determination and hands-on leadership.",
+    "bio":  "Background: President of Belobog Heavy Industries. She inherited leadership during a difficult period and works to preserve the company and its reputation.\n\nPersonality: Hot-tempered, determined, stubborn, and hardworking. Despite her small stature, she has a strong sense of responsibility and cares deeply about her employees.\n\nAppearance: Short red-haired woman in workwear, carrying a large hammer and using heavy machinery.\n\nProfile hook: A fiery young president determined to keep her company standing.",
     "image":  "assets/CharacterImage/Portraits/Koleda · Portrait · Zenless Zone Zero.png",
-    "music":  null,
-    "voicelines":  [
-
-                   ],
+    "icon":  "assets/CharacterIcons/Koleda · Select icon · Zenless Zone Zero.png",
     "created":  1795930080
 }

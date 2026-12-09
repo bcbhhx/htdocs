@@ -1,0 +1,20 @@
+{
+    "slug": "dialyn",
+    "name": "Dialyn",
+    "title": "Unknown",
+    "element": "Physical",
+    "class": "Stun",
+    "voidhunter": false,
+    "height": "145 cm (4'9\")",
+    "faction": "Krampus Compliance Authority",
+    "color": [
+        "#B96B78",
+        "#D99AA2",
+        "#814A55"
+    ],
+    "traits": [],
+    "bio": "Background: Listed as an Agent of the Krampus Compliance Authority. More detailed biography information is limited in the currently accessible public material.\n\nPersonality: Not sufficiently established in accessible profile material.\n\nAppearance: Distinctive formal character styling associated with the faction.\n\nProfile hook: A composed authority figure with an unfinished story.",
+    "image": "assets/CharacterImage/Portraits/Dialyn · Portrait · Zenless Zone Zero.png",
+    "icon": "assets/CharacterIcons/Dialyn · Select icon · Zenless Zone Zero.png",
+    "created": 1796731200
+}

@@ -1,0 +1,20 @@
+{
+    "slug": "nekomiya-mana",
+    "name": "Nekomiya Mana",
+    "title": "Unknown",
+    "element": "Physical",
+    "class": "Attack",
+    "voidhunter": false,
+    "height": "148 cm (4'10\")",
+    "faction": "Cunning Hares",
+    "color": [
+        "#B96B78",
+        "#D99AA2",
+        "#814A55"
+    ],
+    "traits": [],
+    "bio": "Background: A cat Thiren who joined the Cunning Hares after losing the people she once considered family. Her past is tied to the criminal underworld.\n\nPersonality: Mischievous, playful, quick-witted, and occasionally deceptive. Beneath her teasing behavior, she values companionship and belonging.\n\nAppearance: Cat Thiren with red hair, feline ears and tail, and claw-based weapons.\n\nProfile hook: A mischievous cat who found a new home among unlikely friends.",
+    "image": "assets/CharacterImage/Portraits/Nekomata · Portrait · Zenless Zone Zero.png",
+    "icon": "assets/CharacterIcons/Nekomata · Select icon · Zenless Zone Zero.png",
+    "created": 1796731200
+}

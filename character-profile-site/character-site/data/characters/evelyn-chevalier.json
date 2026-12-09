@@ -1,0 +1,20 @@
+{
+    "slug": "evelyn-chevalier",
+    "name": "Evelyn Chevalier",
+    "title": "Unknown",
+    "element": "Fire",
+    "class": "Attack",
+    "voidhunter": false,
+    "height": "173 cm (5'8\")",
+    "faction": "Stars of Lyra",
+    "color": [
+        "#C76B45",
+        "#E99A68",
+        "#87452F"
+    ],
+    "traits": [],
+    "bio": "Background: Astra Yao's trusted bodyguard and close professional partner. She protects the singer while managing the complications of celebrity life.\n\nPersonality: Focused, composed, observant, and fiercely protective. She is more reserved than Astra and rarely lets her guard down.\n\nAppearance: Elegant dark-haired woman with a sleek combat outfit and a whip-like weapon.\n\nProfile hook: The quiet guardian standing between a star and danger.",
+    "image": "assets/CharacterImage/Portraits/Evelyn · Portrait · Zenless Zone Zero.png",
+    "icon": "assets/CharacterIcons/Evelyn · Select icon · Zenless Zone Zero.png",
+    "created": 1796731200
+}

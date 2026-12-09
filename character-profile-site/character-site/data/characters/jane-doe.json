@@ -2,12 +2,10 @@
     "slug":  "jane-doe",
     "name":  "Jane Doe",
     "title":  "identity unknown",
-    "tagline":  "Trust is just another disguise.",
     "element":  "Physical",
     "class":  "Anomaly",
     "voidhunter":  false,
-    "age":  "Unknown",
-    "height":  "Unknown",
+    "height":  "170 cm (5'7\")",
     "faction":  "Criminal Investigation Special Response Team",
     "color":  [
                   "#A66AA8",
@@ -19,11 +17,14 @@
                    "Observant",
                    "Manipulative"
                ],
-    "bio":  "An undercover specialist known for her adaptability, Jane can blend into almost any environment. She uses charm, quick thinking, and carefully crafted identities to get close to the truth.",
+    "bio":  "Background: A criminal behavior specialist and undercover operative working with New Eridu Public Security. She infiltrates criminal groups and uses psychological insight to dismantle them.\n\nPersonality: Clever, playful, perceptive, adaptable, and manipulative when a mission requires it. She enjoys reading people and staying several steps ahead.\n\nAppearance: Rat Thiren with a distinctive tail, stylish clothing, and agile close-combat weapons.\n\nProfile hook: An undercover specialist who can turn an enemy's assumptions against them.",
     "image":  "assets/CharacterImage/Portraits/Jane · Portrait · Zenless Zone Zero.png",
-    "music":  null,
-    "voicelines":  [
-
-                   ],
+    "image_variants": [
+        {
+            "label": "Nocturne of Light Skin",
+            "image": "assets/CharacterImage/Portrait Skins/Jane Doe (Nocturne of Light Skin) · Zenless Zone Zero.webp"
+        }
+    ],
+    "icon":  "assets/CharacterIcons/Jane · Select icon · Zenless Zone Zero.png",
     "created":  1795930080
 }

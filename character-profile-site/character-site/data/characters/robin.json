@@ -1,0 +1,26 @@
+{
+    "slug": "robin",
+    "name": "Robin",
+    "title": "Unknown",
+    "element": "Ether",
+    "class": "Defense",
+    "voidhunter": false,
+    "height": "Not officially listed (Honkai: Star Rail crossover Agent)",
+    "faction": "Unknown Realm",
+    "color": [
+        "#786BB8",
+        "#A69BE0",
+        "#50477F"
+    ],
+    "traits": [],
+    "bio": "Background: Listed as an Agent associated with Unknown Realm. Detailed public biography information is limited in accessible sources.\n\nPersonality: Not sufficiently established in accessible profile material.\n\nAppearance: Distinctive character design; consult official art for reliable visual details.\n\nProfile hook: An Unknown Realm character whose role is not yet clear.",
+    "image": "assets/CharacterImage/Portraits/Robin · Portrait · Zenless Zone Zero.png",
+    "image_variants": [
+        {
+            "label": "Outfit",
+            "image": "assets/CharacterImage/Portrait Skins/Robin · Outfit portrait · Zenless Zone Zero.png"
+        }
+    ],
+    "icon": "assets/CharacterIcons/Robin · Select icon · Zenless Zone Zero.png",
+    "created": 1796731200
+}

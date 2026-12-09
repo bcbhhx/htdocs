@@ -1,0 +1,20 @@
+{
+    "slug": "soldier-0-anby",
+    "name": "Soldier 0 - Anby",
+    "title": "Unknown",
+    "element": "Electric",
+    "class": "Attack",
+    "voidhunter": false,
+    "height": "156 cm (5'1\")",
+    "faction": "Defense Force - Silver Squad",
+    "color": [
+        "#9A78C8",
+        "#C2A9E4",
+        "#684C91"
+    ],
+    "traits": [],
+    "bio": "Background: An alternate combat identity/version of Anby associated with the Defense Force and Silver Squad. Her connection to Anby's past is important to understanding the character.\n\nPersonality: More closely tied to her military identity and combat role; avoid assuming every detail is identical to Anby Demara's current personality.\n\nAppearance: Anby in a distinct combat design associated with the Silver Squad.\n\nProfile hook: A different chapter of Anby's life shaped by military service.",
+    "image": "assets/CharacterImage/Portraits/Soldier 0 - Anby · Portrait · Zenless Zone Zero.png",
+    "icon": "assets/CharacterIcons/Soldier 0 - Anby · Select icon · Zenless Zone Zero.png",
+    "created": 1796731200
+}

@@ -1,0 +1,20 @@
+{
+    "slug": "seth-lowell",
+    "name": "Seth Lowell",
+    "title": "Unknown",
+    "element": "Electric",
+    "class": "Defense",
+    "voidhunter": false,
+    "height": "174 cm (5'8\")",
+    "faction": "Criminal Investigation Special Response Team",
+    "color": [
+        "#9A78C8",
+        "#C2A9E4",
+        "#684C91"
+    ],
+    "traits": [],
+    "bio": "Background: A rookie officer in New Eridu Public Security and younger brother of Severian Lowell. He works to prove himself as a capable law-enforcement officer.\n\nPersonality: Earnest, idealistic, straightforward, and protective. He has a strong sense of justice and sometimes acts before thinking.\n\nAppearance: Lynx Thiren with light hair, a police uniform, and a shield-and-baton fighting style.\n\nProfile hook: An earnest rookie determined to protect people and earn his place.",
+    "image": "assets/CharacterImage/Portraits/Seth · Portrait · Zenless Zone Zero.png",
+    "icon": "assets/CharacterIcons/Seth · Select icon · Zenless Zone Zero.png",
+    "created": 1796731200
+}

@@ -1,0 +1,20 @@
+{
+    "slug": "von-lycaon",
+    "name": "Von Lycaon",
+    "title": "Unknown",
+    "element": "Ice",
+    "class": "Stun",
+    "voidhunter": false,
+    "height": "198 cm (6'5\")",
+    "faction": "Victoria Housekeeping Co.",
+    "color": [
+        "#6B9DBB",
+        "#A7D1E5",
+        "#416A86"
+    ],
+    "traits": [],
+    "bio": "Background: Head butler of Victoria Housekeeping Co. and a former member of Mockingbird. He brings exceptional combat skill and professionalism to the housekeeping team.\n\nPersonality: Courteous, disciplined, loyal, and highly dependable. He values proper conduct and takes his duties seriously.\n\nAppearance: Tall wolf Thiren with white hair, formal butler attire, and mechanical legs.\n\nProfile hook: A gentlemanly wolf whose service is matched by formidable strength.",
+    "image": "assets/CharacterImage/Portraits/Lycaon · Portrait · Zenless Zone Zero.png",
+    "icon": "assets/CharacterIcons/Lycaon · Select icon · Zenless Zone Zero.png",
+    "created": 1796731200
+}

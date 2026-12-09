@@ -1,0 +1,27 @@
+{
+    "slug": "yixuan",
+    "name": "Yixuan",
+    "title": "Unknown",
+    "element": "Auric Ink",
+    "class": "Rupture",
+    "voidhunter": false,
+    "special_roles": ["Grandmaster"],
+    "height": "172 cm (5'8\")",
+    "faction": "Yunkui Summit",
+    "color": [
+        "#B58A45",
+        "#E2C47D",
+        "#7D5C2D"
+    ],
+    "traits": [],
+    "bio": "Background: The 13th High Preceptor of Yunkui Summit and a respected martial arts master. She guides disciples such as Ju Fufu.\n\nPersonality: Wise, composed, observant, and confident in her abilities. She often takes a mentor's perspective.\n\nAppearance: Mature woman with refined traditional-inspired clothing and a martial-arts weapon style.\n\nProfile hook: A seasoned master whose guidance shapes the next generation.",
+    "image": "assets/CharacterImage/Portraits/Yixuan · Portrait · Zenless Zone Zero.png",
+    "image_variants": [
+        {
+            "label": "Trails of Ink Skin",
+            "image": "assets/CharacterImage/Portrait Skins/Yixuan (Trails of Ink Skin) · Zenless Zone Zero.webp"
+        }
+    ],
+    "icon": "assets/CharacterIcons/Yixuan · Select icon · Zenless Zone Zero.png",
+    "created": 1796731200
+}

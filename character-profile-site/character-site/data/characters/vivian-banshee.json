@@ -1,0 +1,26 @@
+{
+    "slug": "vivian-banshee",
+    "name": "Vivian Banshee",
+    "title": "Unknown",
+    "element": "Ether",
+    "class": "Anomaly",
+    "voidhunter": false,
+    "height": "162 cm (5'4\")",
+    "faction": "Mockingbird",
+    "color": [
+        "#786BB8",
+        "#A69BE0",
+        "#50477F"
+    ],
+    "traits": [],
+    "bio": "Background: A member of Mockingbird, an organization associated with elaborate schemes and criminal activity. She is connected to Hugo's circle.\n\nPersonality: Refined, mysterious, composed, and intensely devoted to her own interests. Her politeness can conceal a calculating nature.\n\nAppearance: Elegant woman with a gothic, aristocratic aesthetic and a distinctive umbrella.\n\nProfile hook: A graceful figure whose courtesy may conceal dangerous intentions.",
+    "image": "assets/CharacterImage/Portraits/Vivian · Portrait · Zenless Zone Zero.png",
+    "image_variants": [
+        {
+            "label": "Iris of the Shore Skin",
+            "image": "assets/CharacterImage/Portrait Skins/Vivian (Skin Iris of the Shore) · Zenless Zone Zero.webp"
+        }
+    ],
+    "icon": "assets/CharacterIcons/Vivian · Select icon · Zenless Zone Zero.png",
+    "created": 1796731200
+}

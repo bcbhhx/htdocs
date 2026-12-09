@@ -1,0 +1,30 @@
+{
+    "slug": "sunna",
+    "name": "Sunna",
+    "title": "Unknown",
+    "element": "Physical",
+    "class": "Support",
+    "voidhunter": false,
+    "height": "154 cm (5'1\")",
+    "faction": "Angels of Delusion",
+    "color": [
+        "#B96B78",
+        "#D99AA2",
+        "#814A55"
+    ],
+    "traits": [],
+    "bio": "Background: A member of the idol group Angels of Delusion.\n\nPersonality: Public personality details are limited in accessible profile sources.\n\nAppearance: Idol-inspired stage styling.\n\nProfile hook: An Angel of Delusion whose performance is only part of her story.",
+    "image": "assets/CharacterImage/Portraits/Sunna · Portrait · Zenless Zone Zero.png",
+    "image_variants": [
+        {
+            "label": "Afternoon Tea Break Skin",
+            "image": "assets/CharacterImage/Portrait Skins/Sunna (Afternoon Tea Break Skin) · Zenless Zone Zero.png"
+        },
+        {
+            "label": "Delusions in Business",
+            "image": "assets/CharacterImage/Portrait Skins/Sunna · Outfit 2 portrait · Zenless Zone Zero.png"
+        }
+    ],
+    "icon": "assets/CharacterIcons/Sunna · Select icon · Zenless Zone Zero.png",
+    "created": 1796731200
+}

@@ -1,0 +1,20 @@
+{
+    "slug": "soukaku",
+    "name": "Soukaku",
+    "title": "Unknown",
+    "element": "Ice",
+    "class": "Support",
+    "voidhunter": false,
+    "height": "145 cm (4'9\")",
+    "faction": "Hollow Special Operations Section 6",
+    "color": [
+        "#6B9DBB",
+        "#A7D1E5",
+        "#416A86"
+    ],
+    "traits": [],
+    "bio": "Background: A member of Section 6 who was taken in and raised under Yanagi's care. She participates in Hollow operations as a frontline fighter.\n\nPersonality: Cheerful, straightforward, energetic, and constantly hungry. She has a simple outlook and values food, friends, and her team.\n\nAppearance: Blue oni with horns, a large appetite, and a heavy weapon.\n\nProfile hook: A hungry oni who brings wholehearted energy to every mission.",
+    "image": "assets/CharacterImage/Portraits/Soukaku · Portrait · Zenless Zone Zero.png",
+    "icon": "assets/CharacterIcons/Soukaku · Select icon · Zenless Zone Zero.png",
+    "created": 1796731200
+}

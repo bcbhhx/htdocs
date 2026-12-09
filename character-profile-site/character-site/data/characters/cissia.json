@@ -1,0 +1,20 @@
+{
+    "slug": "cissia",
+    "name": "Cissia",
+    "title": "Unknown",
+    "element": "Electric",
+    "class": "Attack",
+    "voidhunter": false,
+    "height": "156 cm (5'1\")",
+    "faction": "Metropolitan Order Division",
+    "color": [
+        "#9A78C8",
+        "#C2A9E4",
+        "#684C91"
+    ],
+    "traits": [],
+    "bio": "Background: A case specialist associated with the Metropolitan Order Division and New Eridu Public Security. Her Thiren senses make her useful in investigations.\n\nPersonality: Street-smart, confident, sharp, and practical. She approaches cases with the instincts of an experienced investigator.\n\nAppearance: Rattlesnake Thiren features and a distinctive law-enforcement-inspired outfit.\n\nProfile hook: A sharp-nosed investigator who can follow clues others never notice.",
+    "image": "assets/CharacterImage/Portraits/Cissia · Portrait · Zenless Zone Zero.png",
+    "icon": "assets/CharacterIcons/Cissia · Select icon · Zenless Zone Zero.png",
+    "created": 1796731200
+}

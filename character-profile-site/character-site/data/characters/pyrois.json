@@ -1,0 +1,20 @@
+{
+    "slug": "pyrois",
+    "name": "Pyrois",
+    "title": "Unknown",
+    "element": "Ether",
+    "class": "Attack",
+    "voidhunter": false,
+    "height": "Approx. 185-198 cm (Size 03 Male model; no official height listed)",
+    "faction": "Phaethon",
+    "color": [
+        "#786BB8",
+        "#A69BE0",
+        "#50477F"
+    ],
+    "traits": [],
+    "bio": "Background: Listed as an Agent associated with Phaethon. Detailed public biography information is limited in accessible profile material.\n\nPersonality: Not sufficiently established in accessible profile material.\n\nAppearance: Character design associated with Phaethon.\n\nProfile hook: A Phaethon-associated figure with an unfinished profile.",
+    "image": "assets/CharacterImage/Portraits/Pyrois · Portrait · Zenless Zone Zero.png",
+    "icon": "assets/CharacterIcons/Pyrois · Select icon · Zenless Zone Zero.png",
+    "created": 1796731200
+}

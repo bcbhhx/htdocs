@@ -1,0 +1,26 @@
+{
+    "slug": "alice-thymefield",
+    "name": "Alice Thymefield",
+    "title": "Unknown",
+    "element": "Physical",
+    "class": "Anomaly",
+    "voidhunter": false,
+    "height": "163 cm (5'4\", ears included)",
+    "faction": "Spook Shack",
+    "color": [
+        "#B96B78",
+        "#D99AA2",
+        "#814A55"
+    ],
+    "traits": [],
+    "bio": "Background: A member of the Spook Shack circle, associated with the strange investigations and supernatural oddities that surround the group.\n\nPersonality: Curious and spirited, with an adventurous streak. Her refined presentation contrasts with the unusual work she gets involved in.\n\nAppearance: A young woman with a distinctive, polished outfit and an elegant, storybook-inspired look.\n\nProfile hook: A curious investigator drawn toward the strange corners of New Eridu.",
+    "image": "assets/CharacterImage/Portraits/Alice · Portrait · Zenless Zone Zero.png",
+    "image_variants": [
+        {
+            "label": "Sea of Thyme Skin",
+            "image": "assets/CharacterImage/Portrait Skins/Alice Thymefield (Sea of Thyme Skin) · Zenless Zone Zero.webp"
+        }
+    ],
+    "icon": "assets/CharacterIcons/Alice · Select icon · Zenless Zone Zero.png",
+    "created": 1796731200
+}

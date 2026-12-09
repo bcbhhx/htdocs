@@ -13,7 +13,7 @@ unset($_SESSION['flash']);
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title><?= e($title ?? 'Characters') ?> &ndash; Character Profiles</title>
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
-  <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;700&family=Rajdhani:wght@500;600;700&display=swap" rel="stylesheet">
   <link href="assets/style.css?v=<?= filemtime(__DIR__ . '/../assets/style.css') ?>" rel="stylesheet">
 </head>
 <body class="d-flex flex-column min-vh-100<?= $profilePalette ? ' character-theme' : '' ?>"<?php if ($profilePalette): ?>

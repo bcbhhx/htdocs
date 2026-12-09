@@ -1,0 +1,26 @@
+{
+    "slug": "sigrid-de-l-azur",
+    "name": "Sigrid de L'Azur",
+    "title": "Unknown",
+    "element": "Ice",
+    "class": "Attack",
+    "voidhunter": false,
+    "height": "175 cm (5'9\")",
+    "faction": "Airspace Patrol Department",
+    "color": [
+        "#6B9DBB",
+        "#A7D1E5",
+        "#416A86"
+    ],
+    "traits": [],
+    "bio": "Background: Listed as an Agent associated with the Airspace Patrol Department. Detailed public biography information is limited.\n\nPersonality: Not sufficiently established in accessible profile material.\n\nAppearance: Aviation- or patrol-associated character design.\n\nProfile hook: A patrol specialist whose story is still taking shape.",
+    "image": "assets/CharacterImage/Portraits/Sigrid · Portrait · Zenless Zone Zero.png",
+    "image_variants": [
+        {
+            "label": "Majestic Wavechaser Skin",
+            "image": "assets/CharacterImage/Portrait Skins/Sigrid de L'Azur (Majestic Wavechaser Skin) · Zenless Zone Zero.webp"
+        }
+    ],
+    "icon": "assets/CharacterIcons/Sigrid · Select icon · Zenless Zone Zero.png",
+    "created": 1796731200
+}

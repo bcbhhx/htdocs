@@ -2,12 +2,10 @@
     "slug":  "caesar-king",
     "name":  "Caesar King",
     "title":  "Leader of the Sons of Calydon",
-    "tagline":  "The road belongs to the brave.",
     "element":  "Physical",
     "class":  "Defence",
     "voidhunter":  false,
-    "age":  "Unknown",
-    "height":  "Unknown",
+    "height":  "176 cm (5'9\")",
     "faction":  "Sons of Calydon",
     "color":  [
                   "#D5A34F",
@@ -19,11 +17,8 @@
                    "Straightforward",
                    "Protective"
                ],
-    "bio":  "The head of the Sons of Calydon, Caesar leads her crew across the Outer Ring with a strong sense of loyalty. She prefers to face trouble head-on and puts the safety of her people above personal gain.",
+    "bio":  "Background: Leader of the Sons of Calydon, a motorcycle crew operating beyond the safest parts of New Eridu. She carries the responsibility of keeping her people together.\n\nPersonality: Bold, direct, loyal, protective, and guided by a strong sense of honor. She can be rough around the edges but takes her leadership seriously.\n\nAppearance: Blonde-haired woman with biker gear, armor, and a large shield.\n\nProfile hook: A fearless biker leader who puts her crew before herself.",
     "image":  "assets/CharacterImage/Portraits/Caesar · Portrait · Zenless Zone Zero.png",
-    "music":  null,
-    "voicelines":  [
-
-                   ],
+    "icon":  "assets/CharacterIcons/Caesar · Select icon · Zenless Zone Zero.png",
     "created":  1795930080
 }

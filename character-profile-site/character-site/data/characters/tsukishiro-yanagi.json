@@ -1,0 +1,20 @@
+{
+    "slug": "tsukishiro-yanagi",
+    "name": "Tsukishiro Yanagi",
+    "title": "Unknown",
+    "element": "Electric",
+    "class": "Anomaly",
+    "voidhunter": false,
+    "height": "169 cm (5'7\")",
+    "faction": "Hollow Special Operations Section 6",
+    "color": [
+        "#9A78C8",
+        "#C2A9E4",
+        "#684C91"
+    ],
+    "traits": [],
+    "bio": "Background: Deputy Chief of Section 6. She helps coordinate the unit's work and acts as a guardian figure to Soukaku.\n\nPersonality: Methodical, intelligent, responsible, and patient. She is often the voice of reason when the rest of the team becomes unpredictable.\n\nAppearance: Woman with dark hair, glasses, a formal uniform, and a polearm.\n\nProfile hook: The dependable strategist keeping Section 6 on course.",
+    "image": "assets/CharacterImage/Portraits/Yanagi · Portrait · Zenless Zone Zero.png",
+    "icon": "assets/CharacterIcons/Yanagi · Select icon · Zenless Zone Zero.png",
+    "created": 1796731200
+}

@@ -1,0 +1,20 @@
+{
+    "slug": "corin-wickes",
+    "name": "Corin Wickes",
+    "title": "Unknown",
+    "element": "Physical",
+    "class": "Attack",
+    "voidhunter": false,
+    "height": "141 cm (4'8\")",
+    "faction": "Victoria Housekeeping Co.",
+    "color": [
+        "#B96B78",
+        "#D99AA2",
+        "#814A55"
+    ],
+    "traits": [],
+    "bio": "Background: A maid employed by Victoria Housekeeping Co., where she takes on domestic duties and dangerous Hollow-related assignments.\n\nPersonality: Timid, anxious, apologetic, and hardworking. She doubts herself but can show extraordinary determination when someone needs help.\n\nAppearance: Young maid with pale hair, a chainsaw-like weapon, and a Victorian-inspired uniform.\n\nProfile hook: A nervous maid whose courage appears when it matters most.",
+    "image": "assets/CharacterImage/Portraits/Corin · Portrait · Zenless Zone Zero.png",
+    "icon": "assets/CharacterIcons/Corin · Select icon · Zenless Zone Zero.png",
+    "created": 1796731200
+}

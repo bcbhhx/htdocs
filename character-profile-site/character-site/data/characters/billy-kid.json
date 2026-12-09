@@ -1,0 +1,20 @@
+{
+    "slug": "billy-kid",
+    "name": "Billy Kid",
+    "title": "Unknown",
+    "element": "Physical",
+    "class": "Attack",
+    "voidhunter": false,
+    "height": "188 cm (6'2\")",
+    "faction": "Cunning Hares",
+    "color": [
+        "#B96B78",
+        "#D99AA2",
+        "#814A55"
+    ],
+    "traits": [],
+    "bio": "Background: A former member of the biker gang known as the Calydon Riders who now works as a mercenary with the Cunning Hares.\n\nPersonality: Playful, theatrical, enthusiastic about tokusatsu heroes, and fond of dramatic poses. He is more capable and loyal than his antics initially suggest.\n\nAppearance: Red-and-black combat android with a cowboy-inspired design and dual pistols.\n\nProfile hook: A dramatic gunslinger android with a hero's heart.",
+    "image": "assets/CharacterImage/Portraits/Billy · Portrait · Zenless Zone Zero.png",
+    "icon": "assets/CharacterIcons/Billy · Select icon · Zenless Zone Zero.png",
+    "created": 1796731200
+}

@@ -1,0 +1,20 @@
+{
+    "slug": "trigger",
+    "name": "Trigger",
+    "title": "Unknown",
+    "element": "Electric",
+    "class": "Stun",
+    "voidhunter": false,
+    "height": "173 cm (5'8\")",
+    "faction": "Obol Squad",
+    "color": [
+        "#9A78C8",
+        "#C2A9E4",
+        "#684C91"
+    ],
+    "traits": [],
+    "bio": "Background: An operative associated with Obol Squad. More detailed personal history is limited in the currently accessible profile material.\n\nPersonality: Not sufficiently established in accessible profile material.\n\nAppearance: Military-inspired character design.\n\nProfile hook: A specialist of Obol Squad whose complete story is still emerging.",
+    "image": "assets/CharacterImage/Portraits/Trigger · Portrait · Zenless Zone Zero.png",
+    "icon": "assets/CharacterIcons/Trigger · Select icon · Zenless Zone Zero.png",
+    "created": 1796731200
+}

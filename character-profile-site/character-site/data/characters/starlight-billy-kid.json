@@ -1,0 +1,20 @@
+{
+    "slug": "starlight-billy-kid",
+    "name": "Starlight - Billy Kid",
+    "title": "Unknown",
+    "element": "Physical",
+    "class": "Rupture",
+    "voidhunter": false,
+    "height": "188 cm (6'2\")",
+    "faction": "Cunning Hares",
+    "color": [
+        "#B96B78",
+        "#D99AA2",
+        "#814A55"
+    ],
+    "traits": [],
+    "bio": "Background: A special Starlight-themed version of Billy Kid, reflecting his love of heroic performances and tokusatsu-style theatrics.\n\nPersonality: Still theatrical, enthusiastic, and hero-minded; the alternate presentation emphasizes his larger-than-life persona.\n\nAppearance: Billy in a distinct Starlight-themed design.\n\nProfile hook: Billy's heroic showmanship turned up to maximum volume.",
+    "image": "assets/CharacterImage/Portraits/Starlight - Billy · Portrait · Zenless Zone Zero.png",
+    "icon": "assets/CharacterIcons/Starlight - Billy · Select icon · Zenless Zone Zero.png",
+    "created": 1796731200
+}

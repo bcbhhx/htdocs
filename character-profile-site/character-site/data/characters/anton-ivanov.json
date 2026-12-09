@@ -1,0 +1,20 @@
+{
+    "slug": "anton-ivanov",
+    "name": "Anton Ivanov",
+    "title": "Unknown",
+    "element": "Electric",
+    "class": "Attack",
+    "voidhunter": false,
+    "height": "190 cm (6'3\")",
+    "faction": "Belobog Heavy Industries",
+    "color": [
+        "#9A78C8",
+        "#C2A9E4",
+        "#684C91"
+    ],
+    "traits": [],
+    "bio": "Background: A senior member of Belobog Heavy Industries who works on construction projects and handles dangerous field operations.\n\nPersonality: Loud, energetic, optimistic, and intensely motivated. He values teamwork and tries to inspire people around him.\n\nAppearance: Muscular man with a rugged worksite look, heavy equipment, and a powerful drill-based weapon.\n\nProfile hook: A high-energy construction foreman who tackles every problem head-on.",
+    "image": "assets/CharacterImage/Portraits/Anton · Portrait · Zenless Zone Zero.png",
+    "icon": "assets/CharacterIcons/Anton · Select icon · Zenless Zone Zero.png",
+    "created": 1796731200
+}

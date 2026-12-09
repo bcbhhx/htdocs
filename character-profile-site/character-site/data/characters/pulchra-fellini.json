@@ -1,0 +1,20 @@
+{
+    "slug": "pulchra-fellini",
+    "name": "Pulchra Fellini",
+    "title": "Unknown",
+    "element": "Physical",
+    "class": "Stun",
+    "voidhunter": false,
+    "height": "173 cm (5'8\")",
+    "faction": "Sons of Calydon",
+    "color": [
+        "#B96B78",
+        "#D99AA2",
+        "#814A55"
+    ],
+    "traits": [],
+    "bio": "Background: A feline Thiren and former adversary connected to the outer-ring underworld who later becomes associated with the Sons of Calydon.\n\nPersonality: Tough, self-assured, pragmatic, and independent. She has a guarded attitude shaped by her past.\n\nAppearance: Cat Thiren with a sharp, athletic look and close-combat equipment.\n\nProfile hook: A hardened outsider who chooses where her loyalties belong.",
+    "image": "assets/CharacterImage/Portraits/Pulchra · Portrait · Zenless Zone Zero.png",
+    "icon": "assets/CharacterIcons/Pulchra · Select icon · Zenless Zone Zero.png",
+    "created": 1796731200
+}

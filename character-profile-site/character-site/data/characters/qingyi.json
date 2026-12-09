@@ -1,0 +1,20 @@
+{
+    "slug": "qingyi",
+    "name": "Qingyi",
+    "title": "Unknown",
+    "element": "Electric",
+    "class": "Stun",
+    "voidhunter": false,
+    "height": "142 cm (4'7\")",
+    "faction": "Criminal Investigation Special Response Team",
+    "color": [
+        "#9A78C8",
+        "#C2A9E4",
+        "#684C91"
+    ],
+    "traits": [],
+    "bio": "Background: An advanced android officer working with New Eridu Public Security. Her designation and construction connect her to an older generation of artificial beings.\n\nPersonality: Calm, perceptive, philosophical, and fond of old sayings. She often speaks with the air of someone who has seen much more than her youthful appearance suggests.\n\nAppearance: Green-haired android with a traditional-inspired outfit and an extendable staff.\n\nProfile hook: An experienced artificial officer who sees the world through old wisdom.",
+    "image": "assets/CharacterImage/Portraits/Qingyi · Portrait · Zenless Zone Zero.png",
+    "icon": "assets/CharacterIcons/Qingyi · Select icon · Zenless Zone Zero.png",
+    "created": 1796731200
+}

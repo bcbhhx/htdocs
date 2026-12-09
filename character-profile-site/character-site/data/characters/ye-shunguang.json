@@ -1,0 +1,26 @@
+{
+    "slug": "ye-shunguang",
+    "name": "Ye Shunguang",
+    "title": "Void Hunter: Qingming Arbiter",
+    "element": "Honed Edge",
+    "class": "Attack",
+    "voidhunter": true,
+    "height": "162 cm (5'4\")",
+    "faction": "Yunkui Summit",
+    "color": [
+        "#9C8A58",
+        "#D4C58E",
+        "#6E603B"
+    ],
+    "traits": [],
+    "bio": "Background: A martial artist associated with Yunkui Summit who earns the title of Void Hunter after confronting a major threat connected to the Exaltists.\n\nPersonality: Determined, disciplined, and focused on her path. Her sense of duty is shaped by the weight of her achievements.\n\nAppearance: Elegant martial-arts-inspired design with a sword-focused combat style.\n\nProfile hook: A rising swordmaster whose resolve carries the weight of a Void Hunter.",
+    "image": "assets/CharacterImage/Portraits/Ye Shunguang · Portrait · Zenless Zone Zero.png",
+    "image_variants": [
+        {
+            "label": "Touch of Dawnlight Skin",
+            "image": "assets/CharacterImage/Portrait Skins/Ye Shunguang (Touch of Dawnlight Skin) · Zenless Zone Zero.webp"
+        }
+    ],
+    "icon": "assets/CharacterIcons/Ye Shunguang · Select icon · Zenless Zone Zero.png",
+    "created": 1796731200
+}

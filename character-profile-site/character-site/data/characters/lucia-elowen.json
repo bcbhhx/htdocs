@@ -1,0 +1,20 @@
+{
+    "slug": "lucia-elowen",
+    "name": "Lucia Elowen",
+    "title": "Unknown",
+    "element": "Ether",
+    "class": "Support",
+    "voidhunter": false,
+    "height": "160 cm (5'3\")",
+    "faction": "Spook Shack",
+    "color": [
+        "#786BB8",
+        "#A69BE0",
+        "#50477F"
+    ],
+    "traits": [],
+    "bio": "Background: Listed as an Agent of Spook Shack. Detailed public biography information is limited.\n\nPersonality: Not sufficiently established in accessible profile material.\n\nAppearance: Spook Shack-associated character design.\n\nProfile hook: A member of Spook Shack with an as-yet-unrevealed story.",
+    "image": "assets/CharacterImage/Portraits/Lucia · Portrait · Zenless Zone Zero.png",
+    "icon": "assets/CharacterIcons/Lucia · Select icon · Zenless Zone Zero.png",
+    "created": 1796731200
+}

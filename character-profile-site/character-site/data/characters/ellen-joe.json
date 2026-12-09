@@ -2,12 +2,10 @@
     "slug":  "ellen-joe",
     "name":  "Ellen Joe",
     "title":  "Nom Nom Shark",
-    "tagline":  "Don't make me work overtime.",
     "element":  "Ice",
     "class":  "Attack",
     "voidhunter":  false,
-    "age":  "Unknown",
-    "height":  "Unknown",
+    "height":  "161 cm (5'3\")",
     "faction":  "Victoria Housekeeping Co.",
     "color":  [
                   "#69BDE5",
@@ -19,11 +17,14 @@
                    "Blunt",
                    "Hardworking"
                ],
-    "bio":  "A shark Thiren and student who works part-time for Victoria Housekeeping, Ellen prefers to finish jobs quickly so she can return to her break. Beneath her lazy attitude is a capable and dependable combatant.",
+    "bio":  "Background: A student and part-time maid at Victoria Housekeeping Co. She balances school life with the company's dangerous work.\n\nPersonality: Deadpan, relaxed, sarcastic, and often sleepy. She prefers spending time with friends over taking on extra responsibilities.\n\nAppearance: Shark Thiren with a maid-inspired outfit, shark tail, and oversized scissor-like weapon.\n\nProfile hook: A sleepy shark maid who would rather relax than work overtime.",
     "image":  "assets/CharacterImage/Portraits/Ellen · Portrait · Zenless Zone Zero.png",
-    "music":  null,
-    "voicelines":  [
-
-                   ],
+    "image_variants": [
+        {
+            "label": "On Campus Skin",
+            "image": "assets/CharacterImage/Portrait Skins/Ellen Joe (On Campus Skin) · Zenless Zone Zero.webp"
+        }
+    ],
+    "icon":  "assets/CharacterIcons/Ellen · Select icon · Zenless Zone Zero.png",
     "created":  1795930080
 }
