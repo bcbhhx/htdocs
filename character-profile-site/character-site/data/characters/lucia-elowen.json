@@ -1,0 +1,25 @@
+{
+    "slug": "lucia-elowen",
+    "name": "Lucia Elowen",
+    "title": "Unknown",
+    "element": "Ether",
+    "class": "Support",
+    "voidhunter": false,
+    "height": "160 cm (5'3\")",
+    "faction": "Spook Shack",
+    "color": [
+        "#786BB8",
+        "#A69BE0",
+        "#50477F"
+    ],
+    "traits": [
+        "Friendly",
+        "Curious",
+        "Sociable",
+        "Unfamiliar with city customs"
+    ],
+    "bio": "\"Wanna hear a story about Ethereals?\"\n\"If you listen, we'll be friends! Listen to one more, and we'll be best friends!\"\nLucia\n\n\"My tribe lives on the edge of the Hollow, far from civilization.\"\n\"For us, the ever-changing city feels more distant than the wild cosmos.\"\n\"Though, just because we don't have all your fancy metal boxes from the city doesn't mean we're writing on turtle shells!\"\n\"What did you say? Parch...ment?!\"\n\"What kind of horrifying creation is that?!\"",
+    "image": "assets/CharacterImage/Portraits/Lucia · Portrait · Zenless Zone Zero.png",
+    "icon": "assets/CharacterIcons/Lucia · Select icon · Zenless Zone Zero.png",
+    "created": 1796731200
+}

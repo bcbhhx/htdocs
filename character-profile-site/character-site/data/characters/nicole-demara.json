@@ -1,29 +1,30 @@
 {
-    "slug":  "nicole-demara",
-    "name":  "Nicole Demara",
-    "title":  "Boss of the Cunning Hares",
-    "tagline":  "Every problem has a price.",
-    "element":  "Ether",
-    "class":  "Support",
-    "voidhunter":  false,
-    "age":  "Unknown",
-    "height":  "Unknown",
-    "faction":  "Cunning Hares",
-    "color":  [
-                  "#E95783",
-                  "#F089A8",
-                  "#AF4162"
-              ],
-    "traits":  [
-                   "Cunning",
-                   "Persuasive",
-                   "Money-minded"
-               ],
-    "bio":  "The resourceful leader of the Cunning Hares, Nicole is always chasing the next commission and a way out of debt. Her schemes can be chaotic, but she genuinely cares about the people working under her.",
-    "image":  "assets/CharacterImage/Portraits/Nicole · Portrait · Zenless Zone Zero.png",
-    "music":  null,
-    "voicelines":  [
-
-                   ],
-    "created":  1795930080
+  "slug": "nicole-demara",
+  "name": "Nicole Demara",
+  "title": "Boss of the Cunning Hares",
+  "element": "Ether",
+  "class": "Support",
+  "voidhunter": false,
+  "height": "165 cm (5'5\")",
+  "faction": "Cunning Hares",
+  "color": [
+    "#E95783",
+    "#F089A8",
+    "#AF4162"
+  ],
+  "traits": [
+    "Cunning",
+    "Persuasive",
+    "Money-minded"
+  ],
+  "bio": "Nicole is the founder of the New Eridu Odd-Job Agency the Cunning Hares.\n\nAfter years on the streets, Nicole's crafty and cunning behavior has earned her a reputation among her peers as \"Even more cunning than a hare\".\n\nDespite the agency's high commission fee, the Cunning Hares financial situation is constantly in the red...\n\nTime is money — so even if I don't do anything, you better pay well~\n\n178, 179, 180... What am I counting, you ask? My appearance fee, of course, 10 Dennies per second~",
+  "image": "assets/CharacterImage/Portraits/Nicole · Portrait · Zenless Zone Zero.png",
+  "image_variants": [
+    {
+      "label": "Cunning Cutie Skin",
+      "image": "assets/CharacterImage/Portrait Skins/Nicole (Cunning Cutie Skin) · Zenless Zone Zero.webp"
+    }
+  ],
+  "icon": "assets/CharacterIcons/Nicole · Select icon · Zenless Zone Zero.png",
+  "created": 1795930080
 }

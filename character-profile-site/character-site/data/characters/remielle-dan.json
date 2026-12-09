@@ -1,0 +1,39 @@
+{
+    "slug": "remielle-dan",
+    "name": "Remielle Dan",
+    "title": "First-Generation Void Hunter",
+    "element": "Lumiflux",
+    "class": "Anomaly",
+    "voidhunter": true,
+    "height": "167 cm (5'6\")",
+    "faction": "Covenant of Dayat",
+    "color": [
+        "#8C79B9",
+        "#C1B3E0",
+        "#5B4C82"
+    ],
+    "traits": [
+        "Mysterious",
+        "Playful",
+        "Teasing",
+        "Enigmatic"
+    ],
+    "bio": "\"So that makes us... 'accomplices'? Somehow that gets my heart racing way more than 'dance partners' ever could~\"\nRemielle Dan\n\n\"What a shame, here's where today's little Q&A game ends~\"\n\"Being mysterious just leaves something to look forward to for the next reunion. Doesn't that make you happy?\"",
+    "image": "assets/CharacterImage/Portraits/Remielle · Portrait · Zenless Zone Zero.png",
+    "image_variants": [
+        {
+            "label": "Moonlight Whispers Skin",
+            "image": "assets/CharacterImage/Portrait Skins/Remielle Dan (Moonlight Whispers Skin) · Zenless Zone Zero.webp"
+        },
+        {
+            "label": "Moonlight Whispers Skin Veil",
+            "image": "assets/CharacterImage/Portrait Skins/Remielle Dan (Moonlight Whispers SkinVeil) · Zenless Zone Zero.webp"
+        },
+        {
+            "label": "Seashade Pas Seul Skin",
+            "image": "assets/CharacterImage/Portrait Skins/Remielle Dan (Seashade Pas Seul Skin) · Zenless Zone Zero.webp"
+        }
+    ],
+    "icon": "assets/CharacterIcons/Remielle · Select icon · Zenless Zone Zero.png",
+    "created": 1796731200
+}

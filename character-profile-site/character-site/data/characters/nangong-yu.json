@@ -1,0 +1,35 @@
+{
+    "slug": "nangong-yu",
+    "name": "Nangong Yu",
+    "title": "Unknown",
+    "element": "Ether",
+    "class": "Stun",
+    "voidhunter": false,
+    "height": "156 cm (5'1\")",
+    "faction": "Angels of Delusion",
+    "color": [
+        "#786BB8",
+        "#A69BE0",
+        "#50477F"
+    ],
+    "traits": [
+        "Teasing",
+        "Flirtatious",
+        "Playful",
+        "Provocative"
+    ],
+    "bio": "\"Next, it's punishment time, reserved only for well-behaved kids~ Oh my, looks like someone's already getting excited?\"\nNangong Yu\n\n\"It's just a meet-and-greet, why so nervous? Worried you'll fall for me?\"\n\"Okay, okay. I'll stop messing with ya~\"\n\"I'll let it slide this time. But we'll be 'old pals' the next time we meet, so when that happens, try to loosen up a bit!\"\n\"Otherwise... I could make things even more 'tense' for you too~\"",
+    "image": "assets/CharacterImage/Portraits/Nangong Yu · Portrait · Zenless Zone Zero.png",
+    "image_variants": [
+        {
+            "label": "Rhapsody's Muse Skin",
+            "image": "assets/CharacterImage/Portrait Skins/Nangong Yu (Rhapsody's Muse Skin) · Zenless Zone Zero.png"
+        },
+        {
+            "label": "Heartfelt Support",
+            "image": "assets/CharacterImage/Portrait Skins/Nangong Yu · Outfit 2 portrait · Zenless Zone Zero.png"
+        }
+    ],
+    "icon": "assets/CharacterIcons/Nangong Yu · Select icon · Zenless Zone Zero.png",
+    "created": 1796731200
+}

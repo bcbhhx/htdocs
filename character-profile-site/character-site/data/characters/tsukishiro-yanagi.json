@@ -1,0 +1,25 @@
+{
+    "slug": "tsukishiro-yanagi",
+    "name": "Tsukishiro Yanagi",
+    "title": "Unknown",
+    "element": "Electric",
+    "class": "Anomaly",
+    "voidhunter": false,
+    "height": "169 cm (5'7\")",
+    "faction": "Hollow Special Operations Section 6",
+    "color": [
+        "#9A78C8",
+        "#C2A9E4",
+        "#684C91"
+    ],
+    "traits": [
+        "Responsible",
+        "Diligent",
+        "Organized",
+        "Dry-humored"
+    ],
+    "bio": "It’s Tsukishiro Yanagi from Hollow Special Operations Section 6! I’ve heard that Section 6 is the cream of the crop. What kind of work does Miss Yanagi, as the Deputy Chief, do on a daily basis? Everyone must be very curious!\n\"Well... it's hard to say. Sometimes, I end up working into the next day without even realizing it.\"\n\n\"Hello, I'm Tsukishiro Yanagi, Deputy Chief of Section 6.\"\nTsukishiro Yanagi\n\n\"One day, I was so hungry from working overtime that I nearly passed out, but luckily Asaba tossed me a 'lifeline,' and I managed to pull through.\"\n\"Because this 'lifeline' was actually a donut.\"\n\"That was a joke. Why aren't you laughing...?\"\n\"Wait, Asaba probably never works overtime.\"",
+    "image": "assets/CharacterImage/Portraits/Yanagi · Portrait · Zenless Zone Zero.png",
+    "icon": "assets/CharacterIcons/Yanagi · Select icon · Zenless Zone Zero.png",
+    "created": 1796731200
+}

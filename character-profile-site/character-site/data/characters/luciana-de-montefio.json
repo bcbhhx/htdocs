@@ -1,0 +1,31 @@
+{
+    "slug": "luciana-de-montefio",
+    "name": "Luciana de Montefio",
+    "title": "Unknown",
+    "element": "Fire",
+    "class": "Support",
+    "voidhunter": false,
+    "height": "152 cm (5'0\")",
+    "faction": "Sons of Calydon",
+    "color": [
+        "#C76B45",
+        "#E99A68",
+        "#87452F"
+    ],
+    "traits": [
+        "Refined",
+        "Dramatic",
+        "Proud",
+        "Hospitable"
+    ],
+    "bio": "Dear Proxy, we have news... [Weh! Waah-weh!]\nBoars? Just as expected from members of the Sons of Calydon, their boars are wearing their distinct attire! But they aren't the focus for today~\nLucy: \"Oh? Looks like we have a guest. Allow me to entertain you myself.\"\n\n\"An honored guest just arrived. Allow me, Lady Lucy, to entertain you!\"\nLuciana Auxesis Theodoro de Montefio\n\n\"Good day. What can one do for you?\"\n\"Scandalous! They shall feel my wrath!\"\n\"Grassy, Woody, Bricky! Get it together!\"",
+    "image": "assets/CharacterImage/Portraits/Lucy · Portrait · Zenless Zone Zero.png",
+    "image_variants": [
+        {
+            "label": "Princess on Holiday",
+            "image": "assets/CharacterImage/Portrait Skins/Lucy · Outfit portrait · Zenless Zone Zero.png"
+        }
+    ],
+    "icon": "assets/CharacterIcons/Lucy · Select icon · Zenless Zone Zero.png",
+    "created": 1796731200
+}

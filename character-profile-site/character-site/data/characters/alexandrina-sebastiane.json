@@ -1,0 +1,25 @@
+{
+    "slug": "alexandrina-sebastiane",
+    "name": "Alexandrina Sebastiane",
+    "title": "Unknown",
+    "element": "Electric",
+    "class": "Support",
+    "voidhunter": false,
+    "height": "173 cm (5'8\")",
+    "faction": "Victoria Housekeeping Co.",
+    "color": [
+        "#9A78C8",
+        "#C2A9E4",
+        "#684C91"
+    ],
+    "traits": [
+        "Polite",
+        "Nurturing",
+        "Composed",
+        "Considerate"
+    ],
+    "bio": "Are you the new master? Rina from Victoria Housekeeping, at your service.\"\n\n\"Oh my, would you look at the time? I just prepared some snacks~\"\n\"Allow me to bring them over for everyone~\"\n\"Ah! No, no thanks!!!\"\n\"W—We still have another interview next... We'll be going now!\"",
+    "image": "assets/CharacterImage/Portraits/Rina · Portrait · Zenless Zone Zero.png",
+    "icon": "assets/CharacterIcons/Rina · Select icon · Zenless Zone Zero.png",
+    "created": 1796731200
+}

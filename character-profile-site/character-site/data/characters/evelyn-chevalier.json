@@ -1,0 +1,25 @@
+{
+    "slug": "evelyn-chevalier",
+    "name": "Evelyn Chevalier",
+    "title": "Unknown",
+    "element": "Fire",
+    "class": "Attack",
+    "voidhunter": false,
+    "height": "173 cm (5'8\")",
+    "faction": "Stars of Lyra",
+    "color": [
+        "#C76B45",
+        "#E99A68",
+        "#87452F"
+    ],
+    "traits": [
+        "Vigilant",
+        "Professional",
+        "Protective",
+        "Dedicated"
+    ],
+    "bio": "\"Ms. Yao is currently enjoying her private time and will not be taking any interviews.\"\nEvelyn Chevalier\n\n\"10 o'clock, guy in black. He's suspicious. I'll take care of him.\"\n\"You watch the perimeter. Don't let any suspicious individuals near Ms. Yao.\"\n\"No one gets closer to Ms. Yao than my position.\"",
+    "image": "assets/CharacterImage/Portraits/Evelyn · Portrait · Zenless Zone Zero.png",
+    "icon": "assets/CharacterIcons/Evelyn · Select icon · Zenless Zone Zero.png",
+    "created": 1796731200
+}

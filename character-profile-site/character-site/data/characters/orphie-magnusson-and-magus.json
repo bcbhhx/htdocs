@@ -1,0 +1,25 @@
+{
+    "slug": "orphie-magnusson-and-magus",
+    "name": "Orphie Magnusson & Magus",
+    "title": "Unknown",
+    "element": "Fire",
+    "class": "Attack",
+    "voidhunter": false,
+    "height": "158 cm (5'2\")",
+    "faction": "Obol Squad",
+    "color": [
+        "#C76B45",
+        "#E99A68",
+        "#87452F"
+    ],
+    "traits": [
+        "Disciplined",
+        "Tactical",
+        "Playful",
+        "Easily distracted"
+    ],
+    "bio": "\"Tactical strategy: Annihilation-Delta!\"\"Yes, Captain Magus!\"\nOrphie Magnusson & \"Magus\"\n\n\"Stop staring at those flashy action figure ads! Or I'll confiscate all those ones you've got stashed in your drawer!\"\n\"That won't do, Captain! Unless you want to wake up tomorrow with pink holsters!\"\n\"Tch... Get me two boxes of gun oil and I'll pretend I didn't see anything.\"\n\"Thanks Captain! You want the Nitro-Fuel flavored ones again, right?\"",
+    "image": "assets/CharacterImage/Portraits/Orphie & Magus · Portrait · Zenless Zone Zero.png",
+    "icon": "assets/CharacterIcons/Orphie & Magus · Select icon · Zenless Zone Zero.png",
+    "created": 1796731200
+}

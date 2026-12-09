@@ -1,0 +1,31 @@
+{
+    "slug": "sigrid-de-l-azur",
+    "name": "Sigrid de L'Azur",
+    "title": "Unknown",
+    "element": "Ice",
+    "class": "Attack",
+    "voidhunter": false,
+    "height": "175 cm (5'9\")",
+    "faction": "Airspace Patrol Department",
+    "color": [
+        "#6B9DBB",
+        "#A7D1E5",
+        "#416A86"
+    ],
+    "traits": [
+        "Honorable",
+        "Curious",
+        "Earnest",
+        "Practical"
+    ],
+    "bio": "\"Glory guides us onward!\"\nSigrid de L'Azur\n\n\"This thing's called an air fryer...? You can bake without an open flame?\"\n\"A container that can generate high temperatures...\"\n\"It reminds me of Researcher Norma's hat... Hmm, maybe I'll stuff some dough in there next time and see what happens.\"",
+    "image": "assets/CharacterImage/Portraits/Sigrid · Portrait · Zenless Zone Zero.png",
+    "image_variants": [
+        {
+            "label": "Majestic Wavechaser Skin",
+            "image": "assets/CharacterImage/Portrait Skins/Sigrid de L'Azur (Majestic Wavechaser Skin) · Zenless Zone Zero.webp"
+        }
+    ],
+    "icon": "assets/CharacterIcons/Sigrid · Select icon · Zenless Zone Zero.png",
+    "created": 1796731200
+}

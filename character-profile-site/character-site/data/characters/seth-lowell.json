@@ -1,0 +1,25 @@
+{
+    "slug": "seth-lowell",
+    "name": "Seth Lowell",
+    "title": "Unknown",
+    "element": "Electric",
+    "class": "Defense",
+    "voidhunter": false,
+    "height": "174 cm (5'8\")",
+    "faction": "Criminal Investigation Special Response Team",
+    "color": [
+        "#9A78C8",
+        "#C2A9E4",
+        "#684C91"
+    ],
+    "traits": [
+        "Enthusiastic",
+        "Hardworking",
+        "Earnest",
+        "Protective"
+    ],
+    "bio": "Seth is a member of the Criminal Investigation Special Response Team. According to the archive, Seth is currently learning the ropes in Zhu Yuan's team. He is full of passion, is hardworking, and looks forward to the day that he'll be able to hold his own in his job~\n\n\"\"Captain, I'll apprehend the perp!\"\nSeth Lowell\n\n\"First, gotta pretend to be completely harmless...\"\n\"Ah... saw right through me, huh?\"\n\"Well, whatever, guess it's time we talk with our fists instead!\"",
+    "image": "assets/CharacterImage/Portraits/Seth · Portrait · Zenless Zone Zero.png",
+    "icon": "assets/CharacterIcons/Seth · Select icon · Zenless Zone Zero.png",
+    "created": 1796731200
+}

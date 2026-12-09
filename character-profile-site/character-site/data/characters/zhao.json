@@ -1,0 +1,25 @@
+{
+    "slug": "zhao",
+    "name": "Zhao",
+    "title": "Unknown",
+    "element": "Ice",
+    "class": "Defense",
+    "voidhunter": false,
+    "height": "118 cm (3'10\")",
+    "faction": "Krampus Compliance Authority",
+    "color": [
+        "#6B9DBB",
+        "#A7D1E5",
+        "#416A86"
+    ],
+    "traits": [
+        "Calculating",
+        "Cynical",
+        "Transactional",
+        "Self-assured"
+    ],
+    "bio": "\"Since you're here, how about we cut a deal?\"\nZhao\n\n\"You're calling these shady Dennies of unknown origins a 'gift of destiny'?\"\n\"How romantic, but destiny ain't some poor fool you can push around and take what you want from.\"\n\"It only gazes upon worthy souls to bestow its rewards. On the contrary, it will also reclaim everything from the unworthy.\"\n\"Do you think you have enough chips to face judgment?\"",
+    "image": "assets/CharacterImage/Portraits/Zhao · Portrait · Zenless Zone Zero.png",
+    "icon": "assets/CharacterIcons/Zhao · Select icon · Zenless Zone Zero.png",
+    "created": 1796731200
+}

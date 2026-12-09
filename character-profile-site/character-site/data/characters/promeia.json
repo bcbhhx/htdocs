@@ -1,0 +1,25 @@
+{
+    "slug": "promeia",
+    "name": "Promeia",
+    "title": "Unknown",
+    "element": "Ice",
+    "class": "Anomaly",
+    "voidhunter": false,
+    "height": "174 cm (5'8.5\")",
+    "faction": "Krampus Compliance Authority",
+    "color": [
+        "#6B9DBB",
+        "#A7D1E5",
+        "#416A86"
+    ],
+    "traits": [
+        "Fatalistic",
+        "Stoic",
+        "Introspective",
+        "Resigned"
+    ],
+    "bio": "\"I've been prepared to crash and burn for a long time now.\"\nPromeia\n\n\"Moths are destined to fade away in a lightless night... but I don't see that as tragic.\"\n\"I'm waiting... for judgment.\"\n\"Death isn't my enemy, it's... my salvation.\"",
+    "image": "assets/CharacterImage/Portraits/Promeia · Portrait · Zenless Zone Zero.png",
+    "icon": "assets/CharacterIcons/Promeia · Select icon · Zenless Zone Zero.png",
+    "created": 1796731200
+}

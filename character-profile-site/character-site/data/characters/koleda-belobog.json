@@ -1,29 +1,24 @@
 {
-    "slug":  "koleda-belobog",
-    "name":  "Koleda Belobog",
-    "title":  "President of Belobog Heavy Industries",
-    "tagline":  "Small frame. Big explosions.",
-    "element":  "Fire",
-    "class":  "Stunner",
-    "voidhunter":  false,
-    "age":  "Unknown",
-    "height":  "Unknown",
-    "faction":  "Belobog Heavy Industries",
-    "color":  [
-                  "#D85B40",
-                  "#E48C79",
-                  "#A24430"
-              ],
-    "traits":  [
-                   "Hot-headed",
-                   "Proud",
-                   "Determined"
-               ],
-    "bio":  "The young president of Belobog Heavy Industries, Koleda works to restore her company\u0027s reputation and carry on her father\u0027s legacy. Her short temper is matched by fierce determination and hands-on leadership.",
-    "image":  "assets/CharacterImage/Portraits/Koleda · Portrait · Zenless Zone Zero.png",
-    "music":  null,
-    "voicelines":  [
-
-                   ],
-    "created":  1795930080
+  "slug": "koleda-belobog",
+  "name": "Koleda Belobog",
+  "title": "President of Belobog Heavy Industries",
+  "element": "Fire",
+  "class": "Stunner",
+  "voidhunter": false,
+  "height": "150 cm (4'11\")",
+  "faction": "Belobog Heavy Industries",
+  "color": [
+    "#D85B40",
+    "#E48C79",
+    "#A24430"
+  ],
+  "traits": [
+    "Hot-headed",
+    "Proud",
+    "Determined"
+  ],
+  "bio": "Journalist: Congratulations on getting Belobog Industries back on its feet. It's quite surprising to many. What's your comment on it?\nKoleda: Hmph, isn't it a matter of course? Since everyone's been working so hard.\nJournalist: So what's Belobog's next goal?\nKoleda: There's only one goal: to be the best in the industry.\nJournalist: Very ambitious! Anything else you want to tell our audience?\nKoleda: I won't accept your interview if you put the mic so high up next time.\n\nVoice Actor Announcement\n\nI'm busy managing a huge company, so I don't have time to waste on you like some kid.\n\nWhatever. Failure doesn't mean anything, it's just a step towards success.\n\nVA: Iguchi Yuka",
+  "image": "assets/CharacterImage/Portraits/Koleda · Portrait · Zenless Zone Zero.png",
+  "icon": "assets/CharacterIcons/Koleda · Select icon · Zenless Zone Zero.png",
+  "created": 1795930080
 }

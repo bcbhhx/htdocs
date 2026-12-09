@@ -1,0 +1,25 @@
+{
+    "slug": "pulchra-fellini",
+    "name": "Pulchra Fellini",
+    "title": "Unknown",
+    "element": "Physical",
+    "class": "Stun",
+    "voidhunter": false,
+    "height": "173 cm (5'8\")",
+    "faction": "Sons of Calydon",
+    "color": [
+        "#B96B78",
+        "#D99AA2",
+        "#814A55"
+    ],
+    "traits": [
+        "Cunning",
+        "Self-assured",
+        "Opportunistic",
+        "Independent"
+    ],
+    "bio": "\"My loyalty lies with the winner. And the winner? That's always me.\"\nPulchra Fellini\n\n\"I, Pulchra, might just consider joining your little Sons of Calydon.\"\n\"Betrayal? No need to make it sound so harsh.\"\n\"I just made a reasonable choice.\"\n\"Don't celebrate just yet. You're still on probation. Whether you make the cut or not? That's up to me.\"",
+    "image": "assets/CharacterImage/Portraits/Pulchra · Portrait · Zenless Zone Zero.png",
+    "icon": "assets/CharacterIcons/Pulchra · Select icon · Zenless Zone Zero.png",
+    "created": 1796731200
+}

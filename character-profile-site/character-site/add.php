@@ -2,11 +2,11 @@
 require __DIR__ . '/includes/init.php';
 $title = 'Add character';
 $errors = [];
-$old = array_fill_keys(['name', 'title', 'tagline', 'element', 'class', 'age', 'origin', 'traits', 'bio'], '');
+$old = array_fill_keys(['name', 'title', 'element', 'class', 'traits', 'bio'], '');
 $defaultPalette = accent_palette(['color' => '#0b6e69']);
 $defaultColors = [$defaultPalette['primary'], $defaultPalette['secondary'], $defaultPalette['tertiary']];
 $colors = $defaultColors;
-$voidhunter = false;
+$specialRoles = [];
 $admin = $_SESSION['admin'] ?? false;
 
 if ($_SERVER['REQUEST_METHOD'] === 'POST') {
@@ -20,7 +20,11 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
             $errors[] = 'Wrong password.';
         }
     } else {
-        $voidhunter = ($_POST['voidhunter'] ?? '') === '1';
+        $specialRoles = normalize_special_roles($_POST['special_roles'] ?? []);
+        if ($specialRoles === null) {
+            $specialRoles = [];
+            $errors[] = 'Choose valid special roles from the list.';
+        }
         $postedColors = $_POST['color'] ?? null;
         $invalidColors = !is_array($postedColors) || count($postedColors) !== 3;
         if (is_array($postedColors)) {
@@ -53,8 +57,8 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
         if (mb_strlen($old['bio']) < 10 || mb_strlen($old['bio']) > 2000) {
             $errors[] = 'Bio must be 10–2000 characters.';
         }
-        if (mb_strlen($old['title']) > 80 || mb_strlen($old['tagline']) > 120 || mb_strlen($old['age']) > 20 || mb_strlen($old['origin']) > 60) {
-            $errors[] = 'One of the short fields is too long.';
+        if (mb_strlen($old['title']) > 80) {
+            $errors[] = 'Title is too long.';
         }
         if ($element === null || $class === null) {
             $errors[] = 'Choose a valid element and class from the lists.';
@@ -64,20 +68,17 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
         }
         if (!$errors) {
             [$image, $e1] = store_upload($_FILES['image'] ?? [], $slug, IMAGE_TYPES, 'images', 'image', 3000000);
-            [$music, $e2] = store_upload($_FILES['music'] ?? [], $slug, MUSIC_TYPES, 'music', 'music', 12000000);
-            $errors = array_values(array_filter([$e1, $e2]));
-            $voicelines = [];
-            if (!$errors) {
-                [$voicelines, $errors] = store_multiple_uploads($_FILES['voicelines'] ?? [], $slug, MUSIC_TYPES, 'voice-lines', 'voice line', 12000000);
-            }
+            [$icon, $eIcon] = store_upload($_FILES['icon'] ?? [], $slug, IMAGE_TYPES, 'icons', 'character icon', 3000000);
+            $errors = array_values(array_filter([$e1, $eIcon]));
         }
         if (!$errors) {
             save_character([
-                'slug' => $slug, 'name' => $old['name'], 'title' => $old['title'], 'tagline' => $old['tagline'],
+                'slug' => $slug, 'name' => $old['name'], 'title' => $old['title'],
                 'element' => $element, 'class' => $class,
-                'voidhunter' => $voidhunter,
-                'age' => $old['age'], 'origin' => $old['origin'], 'color' => $colors, 'traits' => $traits,
-                'bio' => $old['bio'], 'image' => $image, 'music' => $music, 'voicelines' => $voicelines, 'created' => time(),
+                'special_roles' => $specialRoles,
+                'voidhunter' => in_array('Void Hunter', $specialRoles, true),
+                'color' => $colors, 'traits' => $traits,
+                'bio' => $old['bio'], 'image' => $image, 'icon' => $icon, 'created' => time(),
             ]);
             $_SESSION['flash'] = 'Saved ' . $old['name'] . '.';
             header('Location: character.php?c=' . $slug);
@@ -106,12 +107,10 @@ require __DIR__ . '/includes/header.php';
       <input class="form-control" id="name" name="name" maxlength="50" required value="<?= e($old['name']) ?>"></div>
     <div class="col-md-6"><label class="form-label" for="title">Title or role</label>
       <input class="form-control" id="title" name="title" maxlength="80" value="<?= e($old['title']) ?>"></div>
-    <div class="col-12"><label class="form-label" for="tagline">Tagline</label>
-      <input class="form-control" id="tagline" name="tagline" maxlength="120" value="<?= e($old['tagline']) ?>"></div>
     <div class="col-md-6"><label class="form-label" for="element">Element</label>
       <select class="form-select" id="element" name="element" required>
         <option value="" disabled <?= $old['element'] === '' ? 'selected' : '' ?>>Choose an element</option>
-        <?php foreach (CHARACTER_ELEMENTS as $elementOption): ?>
+        <?php foreach (CHARACTER_ELEMENT_CHOICES as $elementOption): ?>
           <option value="<?= e($elementOption) ?>" <?= $old['element'] === $elementOption ? 'selected' : '' ?>><?= e($elementOption) ?></option>
         <?php endforeach; ?>
       </select></div>
@@ -122,16 +121,15 @@ require __DIR__ . '/includes/header.php';
           <option value="<?= e($classOption) ?>" <?= $old['class'] === $classOption ? 'selected' : '' ?>><?= e($classOption) ?></option>
         <?php endforeach; ?>
       </select></div>
-    <div class="col-12">
-      <div class="form-check">
-        <input class="form-check-input" type="checkbox" id="voidhunter" name="voidhunter" value="1" <?= $voidhunter ? 'checked' : '' ?>>
-        <label class="form-check-label" for="voidhunter">Void Hunter</label>
-      </div>
+    <div class="col-md-6">
+      <label class="form-label" for="special-roles">Special roles</label>
+      <select class="form-select" id="special-roles" name="special_roles[]" multiple size="3">
+        <?php foreach (CHARACTER_SPECIAL_ROLES as $specialRole): ?>
+          <option value="<?= e($specialRole) ?>" <?= in_array($specialRole, $specialRoles, true) ? 'selected' : '' ?>><?= e($specialRole) ?></option>
+        <?php endforeach; ?>
+      </select>
+      <div class="form-text">Select all that apply.</div>
     </div>
-    <div class="col-md-4"><label class="form-label" for="age">Age</label>
-      <input class="form-control" id="age" name="age" maxlength="20" value="<?= e($old['age']) ?>"></div>
-    <div class="col-md-5"><label class="form-label" for="origin">Origin</label>
-      <input class="form-control" id="origin" name="origin" maxlength="60" value="<?= e($old['origin']) ?>"></div>
     <div class="col-md-4"><label class="form-label" for="color-primary">Primary accent</label>
       <input type="color" class="form-control form-control-color w-100" id="color-primary" name="color[]" required value="<?= e($colors[0]) ?>"></div>
     <div class="col-md-4"><label class="form-label" for="color-secondary">Secondary accent</label>
@@ -144,10 +142,8 @@ require __DIR__ . '/includes/header.php';
       <textarea class="form-control" id="bio" name="bio" rows="5" maxlength="2000" required><?= e($old['bio']) ?></textarea></div>
     <div class="col-md-6"><label class="form-label" for="image">Portrait (JPG, PNG, or WebP, up to 3 MB)</label>
       <input type="file" class="form-control" id="image" name="image" accept="image/jpeg,image/png,image/webp"></div>
-    <div class="col-md-6"><label class="form-label" for="music">Theme music (MP3, OGG, or WAV, up to 12 MB)</label>
-      <input type="file" class="form-control" id="music" name="music" accept="audio/mpeg,audio/ogg,audio/wav"></div>
-    <div class="col-md-6"><label class="form-label" for="voicelines">Voice lines (select multiple files, MP3, OGG, or WAV, up to 12 MB each)</label>
-      <input type="file" class="form-control" id="voicelines" name="voicelines[]" accept="audio/mpeg,audio/ogg,audio/wav" multiple></div>
+    <div class="col-md-6"><label class="form-label" for="icon">Card icon (optional; JPG, PNG, or WebP, up to 3 MB)</label>
+      <input type="file" class="form-control" id="icon" name="icon" accept="image/jpeg,image/png,image/webp"></div>
     <div class="col-12"><button class="btn btn-primary">Save character</button></div>
   </form>
 <?php endif; ?>

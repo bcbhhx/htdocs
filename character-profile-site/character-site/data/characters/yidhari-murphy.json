@@ -1,0 +1,25 @@
+{
+    "slug": "yidhari-murphy",
+    "name": "Yidhari Murphy",
+    "title": "Unknown",
+    "element": "Ice",
+    "class": "Rupture",
+    "voidhunter": false,
+    "height": "171 cm (5'7\")",
+    "faction": "Spook Shack",
+    "color": [
+        "#6B9DBB",
+        "#A7D1E5",
+        "#416A86"
+    ],
+    "traits": [
+        "Thoughtful",
+        "Imaginative",
+        "Literary",
+        "Reflective"
+    ],
+    "bio": "\"I wish stories never end — then I'd have the courage to keep turning pages forever.\"\nYidhari\n\n\"A story is the author's romantic corruption of reality.\"\n\"Whether it's cold, hard facts or a wildly imaginative fairy tale, the distance from truth doesn't determine if a story's good or bad.\"\n\"Don't worry about that out-of-place feeling, it'll fade away as the story unfolds. Just dive into my narrative without any worries.\"",
+    "image": "assets/CharacterImage/Portraits/Yidhari · Portrait · Zenless Zone Zero.png",
+    "icon": "assets/CharacterIcons/Yidhari · Select icon · Zenless Zone Zero.png",
+    "created": 1796731200
+}

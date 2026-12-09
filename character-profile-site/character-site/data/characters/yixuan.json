@@ -1,0 +1,34 @@
+{
+    "slug": "yixuan",
+    "name": "Yixuan",
+    "title": "Unknown",
+    "element": "Auric Ink",
+    "class": "Rupture",
+    "voidhunter": false,
+    "special_roles": [
+        "Grandmaster"
+    ],
+    "height": "172 cm (5'8\")",
+    "faction": "Yunkui Summit",
+    "color": [
+        "#B58A45",
+        "#E2C47D",
+        "#7D5C2D"
+    ],
+    "traits": [
+        "Wise",
+        "Laid-back",
+        "Practical",
+        "Playful"
+    ],
+    "bio": "\"Once you enter these gates, leave your worldly concerns and formalities at the foot of the mountain.\"\nYixuan\n\n\"You want to learn how to read celestial omens and predict the weather?\"\n\"Got it. Just take these hastily-sketched talismans and use them as you need.\"\n\"Take a picture of it and set it as your wallpaper. Then just tap the weather app — it'll tell you if tomorrow's gonna be sunny, cloudy, or rainy.\"\n\"Also, keep your network connection stable.\"",
+    "image": "assets/CharacterImage/Portraits/Yixuan · Portrait · Zenless Zone Zero.png",
+    "image_variants": [
+        {
+            "label": "Trails of Ink Skin",
+            "image": "assets/CharacterImage/Portrait Skins/Yixuan (Trails of Ink Skin) · Zenless Zone Zero.webp"
+        }
+    ],
+    "icon": "assets/CharacterIcons/Yixuan · Select icon · Zenless Zone Zero.png",
+    "created": 1796731200
+}

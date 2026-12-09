@@ -1,0 +1,31 @@
+{
+    "slug": "vivian-banshee",
+    "name": "Vivian Banshee",
+    "title": "Unknown",
+    "element": "Ether",
+    "class": "Anomaly",
+    "voidhunter": false,
+    "height": "162 cm (5'4\")",
+    "faction": "Mockingbird",
+    "color": [
+        "#786BB8",
+        "#A69BE0",
+        "#50477F"
+    ],
+    "traits": [
+        "Devoted",
+        "Dramatic",
+        "Arrogant",
+        "Possessive"
+    ],
+    "bio": "\"Do not close the window, for the birds will bring love and carry away death.\"\nVivian\n\n\"Robbers? Thieves? Call us whatever you want, for we do not bother with the opinions of worthless trash.\"\n\"My parasol shall only be shared with Lord Phaethon.\"\n\"I truly wish Lord Phaethon's gaze would linger only on me.\"",
+    "image": "assets/CharacterImage/Portraits/Vivian · Portrait · Zenless Zone Zero.png",
+    "image_variants": [
+        {
+            "label": "Iris of the Shore Skin",
+            "image": "assets/CharacterImage/Portrait Skins/Vivian (Skin Iris of the Shore) · Zenless Zone Zero.webp"
+        }
+    ],
+    "icon": "assets/CharacterIcons/Vivian · Select icon · Zenless Zone Zero.png",
+    "created": 1796731200
+}

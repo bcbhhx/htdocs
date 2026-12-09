@@ -1,0 +1,31 @@
+{
+    "slug": "ye-shunguang",
+    "name": "Ye Shunguang",
+    "title": "Void Hunter: Qingming Arbiter",
+    "element": "Honed Edge",
+    "class": "Attack",
+    "voidhunter": true,
+    "height": "162 cm (5'4\")",
+    "faction": "Yunkui Summit",
+    "color": [
+        "#9C8A58",
+        "#D4C58E",
+        "#6E603B"
+    ],
+    "traits": [
+        "Helpful",
+        "Disciplined",
+        "Humble",
+        "Protective"
+    ],
+    "bio": "\"I shall wield my blade and shatter every thread of fate.\"\nYe Shunguang\n\n\"So, you're Shifu's new apprentice.\"\n\"Since senior Fufu is your most senior sister, that makes me your second senior sister.\"\n\"Among all our fellow disciples, you're the only one who calls me senior sister!\"\n\"If you need any help, I'll be more than happy to lend a hand!\"",
+    "image": "assets/CharacterImage/Portraits/Ye Shunguang · Portrait · Zenless Zone Zero.png",
+    "image_variants": [
+        {
+            "label": "Touch of Dawnlight Skin",
+            "image": "assets/CharacterImage/Portrait Skins/Ye Shunguang (Touch of Dawnlight Skin) · Zenless Zone Zero.webp"
+        }
+    ],
+    "icon": "assets/CharacterIcons/Ye Shunguang · Select icon · Zenless Zone Zero.png",
+    "created": 1796731200
+}

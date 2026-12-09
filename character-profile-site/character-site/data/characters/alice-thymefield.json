@@ -1,0 +1,31 @@
+{
+    "slug": "alice-thymefield",
+    "name": "Alice Thymefield",
+    "title": "Unknown",
+    "element": "Physical",
+    "class": "Anomaly",
+    "voidhunter": false,
+    "height": "163 cm (5'4\", ears included)",
+    "faction": "Spook Shack",
+    "color": [
+        "#B96B78",
+        "#D99AA2",
+        "#814A55"
+    ],
+    "traits": [
+        "Proud",
+        "Scholarly",
+        "Easily startled",
+        "Determined"
+    ],
+    "bio": "\"T—This... A Thymefield descendant would never back down from a challenge of this level!\"\nAlice Thymefield\n\n\"Ah!! W—What is that thing?!\"\n\"My apologies. Coming from a scholarly family, I shouldn't have lost my composure like this...\"\n\"Fear stems from the limits of our understanding, so...\"\n\"While I swing my sword, I'm counting on you to track those anomalous parameters and identify the enemy's true form!\"",
+    "image": "assets/CharacterImage/Portraits/Alice · Portrait · Zenless Zone Zero.png",
+    "image_variants": [
+        {
+            "label": "Sea of Thyme Skin",
+            "image": "assets/CharacterImage/Portrait Skins/Alice Thymefield (Sea of Thyme Skin) · Zenless Zone Zero.webp"
+        }
+    ],
+    "icon": "assets/CharacterIcons/Alice · Select icon · Zenless Zone Zero.png",
+    "created": 1796731200
+}

@@ -1,0 +1,25 @@
+{
+    "slug": "cissia",
+    "name": "Cissia",
+    "title": "Unknown",
+    "element": "Electric",
+    "class": "Attack",
+    "voidhunter": false,
+    "height": "156 cm (5'1\")",
+    "faction": "Metropolitan Order Division",
+    "color": [
+        "#9A78C8",
+        "#C2A9E4",
+        "#684C91"
+    ],
+    "traits": [
+        "Impulsive",
+        "Possessive",
+        "Playful",
+        "Self-indulgent"
+    ],
+    "bio": "\"You guys and your whole 'love' and 'responsibility' and whatnot... How complicated. I just know one thing — if I like it, I sink my teeth in and don't let go~\"\nCissia\n\n\"Lemme take a quick whiff to see if you got any snacks on you. If not, I can just take a little bite to tide me over~\"\n\"...All of this is for me? What a generous suspect! I hereby declare you're off the hook!\"\n\"But once we're in the Hollow, don't count on me to bail you out.\"\n\"If things go south, you can bet I'll be the first one outta here!\"",
+    "image": "assets/CharacterImage/Portraits/Cissia · Portrait · Zenless Zone Zero.png",
+    "icon": "assets/CharacterIcons/Cissia · Select icon · Zenless Zone Zero.png",
+    "created": 1796731200
+}

@@ -1,29 +1,24 @@
 {
-    "slug":  "zhu-yuan",
-    "name":  "Zhu Yuan",
-    "title":  "Bigger than Neptune",
-    "tagline":  "Justice doesn't clock out.",
-    "element":  "Ether",
-    "class":  "Attack",
-    "voidhunter":  false,
-    "age":  "Unknown",
-    "height":  "Unknown",
-    "faction":  "Criminal Investigation Special Response Team",
-    "color":  [
-                  "#5578C9",
-                  "#88A1D9",
-                  "#405A97"
-              ],
-    "traits":  [
-                   "Disciplined",
-                   "Righteous",
-                   "Responsible"
-               ],
-    "bio":  "A dedicated officer of the Criminal Investigation Special Response Team, Zhu Yuan takes her duty to protect New Eridu seriously. She follows procedure, stays focused under pressure, and strives to do what\u0027s right.",
-    "image":  "assets/CharacterImage/Portraits/Zhu Yuan · Portrait · Zenless Zone Zero.png",
-    "music":  null,
-    "voicelines":  [
-
-                   ],
-    "created":  1795930080
+  "slug": "zhu-yuan",
+  "name": "Zhu Yuan",
+  "title": "Bigger than Neptune",
+  "element": "Ether",
+  "class": "Attack",
+  "voidhunter": false,
+  "height": "175 cm (5'8\")",
+  "faction": "Criminal Investigation Special Response Team",
+  "color": [
+    "#5578C9",
+    "#88A1D9",
+    "#405A97"
+  ],
+  "traits": [
+    "Disciplined",
+    "Righteous",
+    "Responsible"
+  ],
+  "bio": "Dear Proxies, it's Miss Zhu Yuan from the Criminal Investigation Team!\nI heard that no matter what kind of trouble you run into in New Eridu, she can sort it out!\nZhu Yuan: \"Break time. Perfect for some aiming practice.\"\n\n\"Leader of Public Security's Criminal Investigation team, Zhu Yuan, standing by. You can come to me if you need any help.\"\n\n\"Sorry, but have you given prior notification of and obtained approval for this interview?\"\n\n\"Yes, here are the documents signed by PR.\"\n\n\"Right. Well, we have five minutes, then~\"",
+  "image": "assets/CharacterImage/Portraits/Zhu Yuan · Portrait · Zenless Zone Zero.png",
+  "icon": "assets/CharacterIcons/Zhu Yuan · Select icon · Zenless Zone Zero.png",
+  "created": 1795930080
 }

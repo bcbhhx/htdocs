@@ -1,0 +1,20 @@
+{
+    "slug": "roxy-ifrita-pryce",
+    "name": "Roxy Ifrita Pryce",
+    "title": "Unknown",
+    "element": "Wind",
+    "class": "Stun",
+    "voidhunter": false,
+    "height": "144 cm (4'9\")",
+    "faction": "Flint Workshop",
+    "color": [
+        "#719D87",
+        "#A8CDB8",
+        "#496E5B"
+    ],
+    "traits": [],
+    "bio": "Background: Listed as an Agent associated with Flint Workshop. Detailed public biography information is limited.\n\nPersonality: Not sufficiently established in accessible profile material.\n\nAppearance: Workshop-associated character design.\n\nProfile hook: A Flint Workshop specialist with more of her story yet to come.",
+    "image": "assets/CharacterImage/Portraits/Roxy · Portrait · Zenless Zone Zero.png",
+    "icon": "assets/CharacterIcons/Roxy · Select icon · Zenless Zone Zero.png",
+    "created": 1796731200
+}

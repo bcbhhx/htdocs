@@ -1,0 +1,25 @@
+{
+    "slug": "qingyi",
+    "name": "Qingyi",
+    "title": "Unknown",
+    "element": "Electric",
+    "class": "Stun",
+    "voidhunter": false,
+    "height": "142 cm (4'7\")",
+    "faction": "Criminal Investigation Special Response Team",
+    "color": [
+        "#9A78C8",
+        "#C2A9E4",
+        "#684C91"
+    ],
+    "traits": [
+        "Wise",
+        "Witty",
+        "Curious",
+        "Adaptable"
+    ],
+    "bio": "Oh, it's Qingyi from the Criminal Investigation Special Response Team! I've heard Qingyi has a wealth of experience, and it seems justified just by looking at this vast amount of data. Our elders are so composed in everything they do precisely because of the wisdom accumulated over the years. Is there anything you would like to say to the Proxies, Qingyi?\nQingyi: \"Drink more hot water.\"\n\n\"A chance encounter, just as I had hoped.\"\nQingyi\n\n\"Slacking off? I don't get it... There's still so much I have yet to learn about youth slang.\"\n\"I may be on autopilot, but I'm still making progress at work.\"\n\"Well, since there's nothing left to do, I shall take my leave.\"",
+    "image": "assets/CharacterImage/Portraits/Qingyi · Portrait · Zenless Zone Zero.png",
+    "icon": "assets/CharacterIcons/Qingyi · Select icon · Zenless Zone Zero.png",
+    "created": 1796731200
+}

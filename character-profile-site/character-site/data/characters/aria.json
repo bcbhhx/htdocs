@@ -1,0 +1,52 @@
+{
+    "slug": "aria",
+    "name": "Aria",
+    "title": "Unknown",
+    "element": "Ether",
+    "class": "Anomaly",
+    "voidhunter": false,
+    "height": "150 cm (4'11\")",
+    "faction": "Angels of Delusion",
+    "color": [
+        "#786BB8",
+        "#A69BE0",
+        "#50477F"
+    ],
+    "traits": [
+        "Enthusiastic",
+        "Expressive",
+        "Idealistic",
+        "Passionate"
+    ],
+    "bio": "\"Together, let's create the most bea~utiful stage in the world!\"\nAria\n\n\"When delusion spreads, everything around you turns into a hazy kaleidoscope of colors...\"\n\"So leave your worries at the door! Follow me, and let's dive into the world of music~\"\n\"Lights, music! 3, 2, 1... Angels of Delusion!\"",
+    "image": "assets/CharacterImage/Portraits/Aria 1 · Zenless Zone Zero.webp",
+    "label": "Aria",
+    "image_variants": [
+        {
+            "label": "Idol Form",
+            "image": "assets/CharacterImage/Portraits/Aria · Portrait · Zenless Zone Zero.png"
+        },
+        {
+            "label": "Robot Form",
+            "image": "assets/CharacterImage/Portraits/Aria 3 · Zenless Zone Zero.webp"
+        },
+        {
+            "label": "Aria - Discordant Notes Skin",
+            "image": "assets/CharacterImage/Portrait Skins/Aria 2 (Discordant Notes Skin) · Zenless Zone Zero.png"
+        },
+        {
+            "label": "Idol Form - Discordant Notes Skin",
+            "image": "assets/CharacterImage/Portrait Skins/Aria (Discordant Note Skin) · Zenless Zone Zero.png"
+        },
+        {
+            "label": "Robot Form - Discordant Note Skin",
+            "image": "assets/CharacterImage/Portrait Skins/Aria 3 (Discordant Note Skin) · Zenless Zone Zero.png"
+        },
+        {
+            "label": "Cuteness Loading",
+            "image": "assets/CharacterImage/Portrait Skins/Aria · Outfit 2 portrait · Zenless Zone Zero.png"
+        }
+    ],
+    "icon": "assets/CharacterIcons/Aria · Select icon · Zenless Zone Zero.png",
+    "created": 1796731200
+}

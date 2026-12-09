@@ -2,18 +2,23 @@
   "slug": "anby-demara",
   "name": "Anby Demara",
   "title": "Hamburger with a side of fries",
-  "tagline": "A quiet strike, perfectly timed.",
   "element": "Electric",
   "class": "Stunner",
   "voidhunter": false,
-  "age": "Unknown",
-  "height": "Unknown",
+  "height": "156 cm (5'1\")",
   "faction": "Cunning Hares",
-  "color": ["#B9C9E8", "#CED9EF", "#8B97AE"],
-  "traits": ["Calm", "Literal-minded", "Combat-focused"],
-  "bio": "A composed member of the Cunning Hares, Anby approaches every job with disciplined efficiency. Her unusual gaps in personal history and fascination with movies make her more mysterious than she first appears.",
+  "color": [
+    "#B9C9E8",
+    "#CED9EF",
+    "#8B97AE"
+  ],
+  "traits": [
+    "Calm",
+    "Literal-minded",
+    "Combat-focused"
+  ],
+  "bio": "\"Target confirmed. Commencing the operation.\" — Anby Demara\n\nAnby Demara is a young girl whose age and past are a mystery, as is where she learned her highly efficient fighting style. She was taken in by Nicole and joined the Cunning Hares, she gradually became a strong, most trusted companion responsible for combat. Anby loves movies, but due to a lack of common sense, she often believes them real and follows their example...\n\nAnby: This isn't true, I never take fictional stories seriously. For example, I know the Starlight Knight isn't real, putting on his belt and shouting \"Transform!\" to gain superpowers... Obviously you'd need to be bitten by a mutant insect for that.\n\n*ahem*\n\"This is Anby Demara, a member of the Odd-Job Agency, the 'Cunning Hares'.\"\nCV: Atsumi Tanezaki\n\"Anby's Hollow survival rule No. 100: Constant concentration while in a Hollow...\"",
   "image": "assets/CharacterImage/Portraits/Anby · Portrait · Zenless Zone Zero.png",
-  "music": null,
-  "voicelines": [],
+  "icon": "assets/CharacterIcons/Anby · Select icon · Zenless Zone Zero.png",
   "created": 1795930080
 }

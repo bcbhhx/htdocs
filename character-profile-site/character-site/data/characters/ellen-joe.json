@@ -1,29 +1,30 @@
 {
-    "slug":  "ellen-joe",
-    "name":  "Ellen Joe",
-    "title":  "Nom Nom Shark",
-    "tagline":  "Don't make me work overtime.",
-    "element":  "Ice",
-    "class":  "Attack",
-    "voidhunter":  false,
-    "age":  "Unknown",
-    "height":  "Unknown",
-    "faction":  "Victoria Housekeeping Co.",
-    "color":  [
-                  "#69BDE5",
-                  "#96D1ED",
-                  "#4F8EAC"
-              ],
-    "traits":  [
-                   "Sleepy",
-                   "Blunt",
-                   "Hardworking"
-               ],
-    "bio":  "A shark Thiren and student who works part-time for Victoria Housekeeping, Ellen prefers to finish jobs quickly so she can return to her break. Beneath her lazy attitude is a capable and dependable combatant.",
-    "image":  "assets/CharacterImage/Portraits/Ellen · Portrait · Zenless Zone Zero.png",
-    "music":  null,
-    "voicelines":  [
-
-                   ],
-    "created":  1795930080
+  "slug": "ellen-joe",
+  "name": "Ellen Joe",
+  "title": "Nom Nom Shark",
+  "element": "Ice",
+  "class": "Attack",
+  "voidhunter": false,
+  "height": "161 cm (5'3\")",
+  "faction": "Victoria Housekeeping Co.",
+  "color": [
+    "#69BDE5",
+    "#96D1ED",
+    "#4F8EAC"
+  ],
+  "traits": [
+    "Sleepy",
+    "Blunt",
+    "Hardworking"
+  ],
+  "bio": "''\n\"Let's end it here. I'm tired.\"\n\"Just a moment, let me check... there's still... two questions left!\"\n\"...zzz...\"\n\"Miss Ellen? Miss Ellen? She's already asleep...\"''",
+  "image": "assets/CharacterImage/Portraits/Ellen · Portrait · Zenless Zone Zero.png",
+  "image_variants": [
+    {
+      "label": "On Campus Skin",
+      "image": "assets/CharacterImage/Portrait Skins/Ellen Joe (On Campus Skin) · Zenless Zone Zero.webp"
+    }
+  ],
+  "icon": "assets/CharacterIcons/Ellen · Select icon · Zenless Zone Zero.png",
+  "created": 1795930080
 }

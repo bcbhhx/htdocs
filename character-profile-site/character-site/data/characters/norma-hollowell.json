@@ -1,0 +1,25 @@
+{
+    "slug": "norma-hollowell",
+    "name": "Norma Hollowell",
+    "title": "Unknown",
+    "element": "Fire",
+    "class": "Stun",
+    "voidhunter": false,
+    "height": "150 cm (5'0\")",
+    "faction": "External Strategy Department",
+    "color": [
+        "#C76B45",
+        "#E99A68",
+        "#87452F"
+    ],
+    "traits": [
+        "Inventive",
+        "Curious",
+        "Playful",
+        "Technically minded"
+    ],
+    "bio": "\"If a Hollow Raider and a Bangboo with the same mass both fell from Roscaelifer at the same time, which one would hit the ground first?\"\nNorma Hollowell\n\n\"I'll just need to swap out one more part, and we're done~ I'll hook you up with the latest Ether Battery as a reward!\"\n\"That time when you spun around like a top for three days straight was just a rare occurrence!\"\n\"And that one time you walked around all day with your ears! Isn't that cool?!\"",
+    "image": "assets/CharacterImage/Portraits/Norma · Portrait · Zenless Zone Zero.png",
+    "icon": "assets/CharacterIcons/Norma · Select icon · Zenless Zone Zero.png",
+    "created": 1796731200
+}

@@ -1,0 +1,25 @@
+{
+    "slug": "soukaku",
+    "name": "Soukaku",
+    "title": "Unknown",
+    "element": "Ice",
+    "class": "Support",
+    "voidhunter": false,
+    "height": "145 cm (4'9\")",
+    "faction": "Hollow Special Operations Section 6",
+    "color": [
+        "#6B9DBB",
+        "#A7D1E5",
+        "#416A86"
+    ],
+    "traits": [
+        "Cheerful",
+        "Gluttonous",
+        "Energetic",
+        "Straightforward"
+    ],
+    "bio": "\"Glutton\" — the name Soukaku's been called the most.\n\nFew people know her full nickname is: The cute little one who always gobbles down everything she can and is super happy when full but can't reed or rite.\n\nAre you slacking off! I won't tell if you give me some treats, 'kay?\n\nYanagi says time is precious, more precious than the TASTIEST food in the world. So we should never waste time, get it?",
+    "image": "assets/CharacterImage/Portraits/Soukaku · Portrait · Zenless Zone Zero.png",
+    "icon": "assets/CharacterIcons/Soukaku · Select icon · Zenless Zone Zero.png",
+    "created": 1796731200
+}

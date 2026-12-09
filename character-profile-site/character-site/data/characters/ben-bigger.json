@@ -1,0 +1,25 @@
+{
+    "slug": "ben-bigger",
+    "name": "Ben Bigger",
+    "title": "Unknown",
+    "element": "Fire",
+    "class": "Defense",
+    "voidhunter": false,
+    "height": "192 cm (6'4\")",
+    "faction": "Belobog Heavy Industries",
+    "color": [
+        "#C76B45",
+        "#E99A68",
+        "#87452F"
+    ],
+    "traits": [
+        "Analytical",
+        "Responsible",
+        "Gentle",
+        "By-the-book"
+    ],
+    "bio": "\"I'm kind of a math nerd, but that doesn't stop me from beating on some thugs.\"— Ben Bigger\n\n\"Ahem, hello, I was invited to represent Belobog Industries' management in this interview. I'm Ben Bigger. Oh... I won't eat you, there's no need to play dead.\"\n\nWho gave you permission to enter the construction site without a helmet? Huh?! Put one on!\n\nOh right, I still have some caviar left over today, you can have a bite.",
+    "image": "assets/CharacterImage/Portraits/Ben · Portrait · Zenless Zone Zero.png",
+    "icon": "assets/CharacterIcons/Ben · Select icon · Zenless Zone Zero.png",
+    "created": 1796731200
+}

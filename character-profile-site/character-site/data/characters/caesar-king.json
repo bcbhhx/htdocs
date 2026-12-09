@@ -1,29 +1,24 @@
 {
-    "slug":  "caesar-king",
-    "name":  "Caesar King",
-    "title":  "Leader of the Sons of Calydon",
-    "tagline":  "The road belongs to the brave.",
-    "element":  "Physical",
-    "class":  "Defence",
-    "voidhunter":  false,
-    "age":  "Unknown",
-    "height":  "Unknown",
-    "faction":  "Sons of Calydon",
-    "color":  [
-                  "#D5A34F",
-                  "#E2BF84",
-                  "#A07A3B"
-              ],
-    "traits":  [
-                   "Brave",
-                   "Straightforward",
-                   "Protective"
-               ],
-    "bio":  "The head of the Sons of Calydon, Caesar leads her crew across the Outer Ring with a strong sense of loyalty. She prefers to face trouble head-on and puts the safety of her people above personal gain.",
-    "image":  "assets/CharacterImage/Portraits/Caesar · Portrait · Zenless Zone Zero.png",
-    "music":  null,
-    "voicelines":  [
-
-                   ],
-    "created":  1795930080
+  "slug": "caesar-king",
+  "name": "Caesar King",
+  "title": "Leader of the Sons of Calydon",
+  "element": "Physical",
+  "class": "Defence",
+  "voidhunter": false,
+  "height": "176 cm (5'9\")",
+  "faction": "Sons of Calydon",
+  "color": [
+    "#D5A34F",
+    "#E2BF84",
+    "#A07A3B"
+  ],
+  "traits": [
+    "Brave",
+    "Straightforward",
+    "Protective"
+  ],
+  "bio": "Yes! It's the formidable leader of the Sons of Calydon, Caesar! She must have faced many difficulties as the leader of the Sons of Calydon to bring the gang to where it is today, right?\n\"Huh? Not at all! The Sons of Calydon of today is a testament to everyone's hard work!\"\n\n\"I'm Caesar herself, the leader of Sons of Calydon.\"\nCaesar King\n\n\"Take a seat anywhere you like. Make yourself at home.\"\n\"As you've come all the way to the Outer Ring, consider yourself a guest of the Sons of Calydon!\"\n\"Uhh... Big Daddy, what does she mean by 'the exchange of gifts'?\"",
+  "image": "assets/CharacterImage/Portraits/Caesar · Portrait · Zenless Zone Zero.png",
+  "icon": "assets/CharacterIcons/Caesar · Select icon · Zenless Zone Zero.png",
+  "created": 1795930080
 }

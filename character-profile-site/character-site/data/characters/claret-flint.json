@@ -1,0 +1,20 @@
+{
+    "slug": "claret-flint",
+    "name": "Claret Flint",
+    "title": "Unknown",
+    "element": "Electric",
+    "class": "Armorer",
+    "voidhunter": false,
+    "height": "166 cm (5'5\")",
+    "faction": "Flint Workshop",
+    "color": [
+        "#9A78C8",
+        "#C2A9E4",
+        "#684C91"
+    ],
+    "traits": [],
+    "bio": "Background: Associated with Flint Workshop. Detailed story information is limited in the currently accessible public profile material.\n\nPersonality: Not sufficiently established in accessible profile material.\n\nAppearance: Workshop-associated character design.\n\nProfile hook: A specialist from Flint Workshop with more to reveal.",
+    "image": "assets/CharacterImage/Portraits/Claret · Portrait · Zenless Zone Zero.png",
+    "icon": "assets/CharacterIcons/Claret · Select icon · Zenless Zone Zero.png",
+    "created": 1796731200
+}

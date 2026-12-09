@@ -1,0 +1,31 @@
+{
+    "slug": "ukinami-yuzuha",
+    "name": "Ukinami Yuzuha",
+    "title": "Unknown",
+    "element": "Physical",
+    "class": "Support",
+    "voidhunter": false,
+    "height": "162 cm (5'4\")",
+    "faction": "Spook Shack",
+    "color": [
+        "#B96B78",
+        "#D99AA2",
+        "#814A55"
+    ],
+    "traits": [
+        "Shrewd",
+        "Persuasive",
+        "Playful",
+        "Business-savvy"
+    ],
+    "bio": "\"Feeling down on your luck? Why not... ask the tanuki for some advice?\"\nUkinami Yuzuha\n\n\"After all, you've been a regular at the Porcelume Market for over a decade...\"\n\"As you should know, besides the quality of Porcelume, the 'story' behind these collectibles is what also drives their exceptional value.\"\n\"Wanna make a bet?\"\n\"While you were busy hesitating, someone else has already offered a sweet price for this juicy bit of gossip~\"",
+    "image": "assets/CharacterImage/Portraits/Yuzuha · Portrait · Zenless Zone Zero.png",
+    "image_variants": [
+        {
+            "label": "In Broad Daylight Skin",
+            "image": "assets/CharacterImage/Portrait Skins/Ukinami Yuzuha (In Broad Daylight Skin) · Zenless Zone Zero.webp"
+        }
+    ],
+    "icon": "assets/CharacterIcons/Yuzuha · Select icon · Zenless Zone Zero.png",
+    "created": 1796731200
+}

@@ -1,0 +1,25 @@
+{
+    "slug": "billy-kid",
+    "name": "Billy Kid",
+    "title": "Unknown",
+    "element": "Physical",
+    "class": "Attack",
+    "voidhunter": false,
+    "height": "188 cm (6'2\")",
+    "faction": "Cunning Hares",
+    "color": [
+        "#B96B78",
+        "#D99AA2",
+        "#814A55"
+    ],
+    "traits": [
+        "Carefree",
+        "Enthusiastic",
+        "Dramatic",
+        "Dependable"
+    ],
+    "bio": "\"The Starlight Knights never lose!\" — Billy Kid\n\nThis handsome cyborg with a cool and carefree personality is an avid fan of the Starlight Knight show, not only referring to himself as one of the Starlight Knights, but repeating many classic lines from the show.\n\nHe may look unreliable, but once he gets serious, Billy can take on any challenge...\n\nHe seems carefree, but his strength can be relied on..\n\nHahahaha! This is the power of the Starlight Knights!\n\nAs usual, you take the front, I'll provide fire support from behind!",
+    "image": "assets/CharacterImage/Portraits/Billy · Portrait · Zenless Zone Zero.png",
+    "icon": "assets/CharacterIcons/Billy · Select icon · Zenless Zone Zero.png",
+    "created": 1796731200
+}

@@ -1,0 +1,25 @@
+{
+    "slug": "trigger",
+    "name": "Trigger",
+    "title": "Unknown",
+    "element": "Electric",
+    "class": "Stun",
+    "voidhunter": false,
+    "height": "173 cm (5'8\")",
+    "faction": "Obol Squad",
+    "color": [
+        "#9A78C8",
+        "#C2A9E4",
+        "#684C91"
+    ],
+    "traits": [
+        "Resolute",
+        "Vengeful",
+        "Self-sacrificing",
+        "Protective"
+    ],
+    "bio": "\"I will find the true culprit behind the fall of the old capital and make them pay for what they've done.\"\n\"If the ferrier guiding me to the truth demands a price... I am willing to stake my very life.\"\n\"By letting the will to protect steer my hatred, I gain the crosshairs fixed on the truth.\"",
+    "image": "assets/CharacterImage/Portraits/Trigger · Portrait · Zenless Zone Zero.png",
+    "icon": "assets/CharacterIcons/Trigger · Select icon · Zenless Zone Zero.png",
+    "created": 1796731200
+}

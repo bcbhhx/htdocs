@@ -1,30 +1,25 @@
 {
-    "slug":  "hugo-vlad",
-    "name":  "Hugo Vlad",
-    "title":  "The greatest brick of all time",
-    "tagline":  "Give me children to be with and Mindscape 2 and i shall clear your shiyu with exactly 25k score ",
-    "element":  "Ice",
-    "class":  "Attack",
-    "voidhunter":  false,
-    "age":  "Unknown",
-    "height":  "Unknown",
-    "faction":  "Mockingbird",
-    "color":  [
-                  "#47526C",
-                  "#7E8698",
-                  "#353E51"
-              ],
-    "traits":  [
-                   "Elegant",
-                   "Calculating",
-                   "Playful",
-                   "Brick"
-               ],
-    "bio":  "Will reach T0 but never Did,always an If but never Is, His signature gimmick and it got stolen by a free character, his BIS are children and needs Mindscape 2 to be used properly. The minor finder, the Mindscape merchant, the brick of all time, the one and only Hugo Vlad.",
-    "image":  "assets/CharacterImage/Portraits/Hugo · Portrait · Zenless Zone Zero.png",
-    "music":  null,
-    "voicelines":  [
-
-                   ],
-    "created":  1795930080
+  "slug": "hugo-vlad",
+  "name": "Hugo Vlad",
+  "title": "The greatest brick of all time",
+  "element": "Ice",
+  "class": "Attack",
+  "voidhunter": false,
+  "height": "185 cm (6'1\")",
+  "faction": "Mockingbird",
+  "color": [
+    "#47526C",
+    "#7E8698",
+    "#353E51"
+  ],
+  "traits": [
+    "Elegant",
+    "Calculating",
+    "Playful",
+    "Brick"
+  ],
+  "bio": "\"My dear friend, I'll be back, like an avalanche.\"\n\n\"This world isn't fair. That's precisely why we must take certain necessary measures...\"\n\n\"Haha, I was just joking around. A gentleman as powerless as myself would naturally never do anything improper... wouldn't you agree?\"",
+  "image": "assets/CharacterImage/Portraits/Hugo · Portrait · Zenless Zone Zero.png",
+  "icon": "assets/CharacterIcons/Hugo · Select icon · Zenless Zone Zero.png",
+  "created": 1795930080
 }

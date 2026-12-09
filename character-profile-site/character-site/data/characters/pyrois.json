@@ -1,0 +1,24 @@
+{
+    "slug": "pyrois",
+    "name": "Pyrois",
+    "title": "Unknown",
+    "element": "Ether",
+    "class": "Attack",
+    "voidhunter": false,
+    "height": "Approx. 185-198 cm (Size 03 Male model; no official height listed)",
+    "faction": "Phaethon",
+    "color": [
+        "#786BB8",
+        "#A69BE0",
+        "#50477F"
+    ],
+    "traits": [
+        "Resolute",
+        "Mysterious",
+        "Purpose-driven"
+    ],
+    "bio": "Grip tight the reins tempered by the light of dawn.\nWhat's scorched never fades beneath the skin —\nUntil they step onto the promised golden chariot once more.",
+    "image": "assets/CharacterImage/Portraits/Pyrois · Portrait · Zenless Zone Zero.png",
+    "icon": "assets/CharacterIcons/Pyrois · Select icon · Zenless Zone Zero.png",
+    "created": 1796731200
+}

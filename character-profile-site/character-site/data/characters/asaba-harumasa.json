@@ -1,0 +1,25 @@
+{
+    "slug": "asaba-harumasa",
+    "name": "Asaba Harumasa",
+    "title": "Unknown",
+    "element": "Electric",
+    "class": "Attack",
+    "voidhunter": false,
+    "height": "173 cm (5'8\")",
+    "faction": "Hollow Special Operations Section 6",
+    "color": [
+        "#9A78C8",
+        "#C2A9E4",
+        "#684C91"
+    ],
+    "traits": [
+        "Laid-back",
+        "Witty",
+        "Perceptive",
+        "Work-averse"
+    ],
+    "bio": "It's Mr. Asaba Harumasa from Hollow Special Operations Section 6! Proxies are surely aware of Mr. Asaba's laid-back, easy-going nature~\n\"Laid-back? It's called work-life balance! Work-life balance~\"\n\n\"Ahem... I feel like my condition has worsened...\"\n\"I've got bags under my eyes, my body aches all over, and I feel so out of it that I’m about to mutate into an Ethereal.\"\n\"Deputy, are you not going to give me a sick leave note?\"",
+    "image": "assets/CharacterImage/Portraits/Harumasa · Portrait · Zenless Zone Zero.png",
+    "icon": "assets/CharacterIcons/Harumasa · Select icon · Zenless Zone Zero.png",
+    "created": 1796731200
+}

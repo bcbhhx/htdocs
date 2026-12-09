@@ -1,0 +1,25 @@
+{
+    "slug": "banyue",
+    "name": "Banyue",
+    "title": "Unknown",
+    "element": "Fire",
+    "class": "Rupture",
+    "voidhunter": false,
+    "height": "200 cm (6'7\")",
+    "faction": "Krampus Compliance Authority",
+    "color": [
+        "#C76B45",
+        "#E99A68",
+        "#87452F"
+    ],
+    "traits": [
+        "Protective",
+        "Righteous",
+        "Hot-blooded",
+        "Compassionate"
+    ],
+    "bio": "\"How dare you vile creatures tread upon the lands under my protection!\"\nBanyue\n\n\"What?! Citizens are getting totally scammed at that new dessert shop in Failume Heights?!\"\n\"Are there any casualties? Take me there ASAP!!\"\n\"How can we let these thugs run wild like this in broad daylight?!\"",
+    "image": "assets/CharacterImage/Portraits/Banyue · Portrait · Zenless Zone Zero.png",
+    "icon": "assets/CharacterIcons/Banyue · Select icon · Zenless Zone Zero.png",
+    "created": 1796731200
+}

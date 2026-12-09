@@ -1,0 +1,35 @@
+{
+    "slug": "sunna",
+    "name": "Sunna",
+    "title": "Unknown",
+    "element": "Physical",
+    "class": "Support",
+    "voidhunter": false,
+    "height": "154 cm (5'1\")",
+    "faction": "Angels of Delusion",
+    "color": [
+        "#B96B78",
+        "#D99AA2",
+        "#814A55"
+    ],
+    "traits": [
+        "Shy",
+        "Nervous",
+        "Persistent",
+        "Determined"
+    ],
+    "bio": "\"Aaaaaah! I'm so—so nervous... I just wish I could find a way... to make the entire audience disappear!\"\nSunna\n\n\"Step left, spin to the right, raise my hand... Huh? Where did I start falling behind the beat again—\"\n\"Ugh, stop laughing! My arms and legs just have a mind of their own...\"\n\"I'll practice it one more time... no, ten more times! I can definitely do this!\"",
+    "image": "assets/CharacterImage/Portraits/Sunna · Portrait · Zenless Zone Zero.png",
+    "image_variants": [
+        {
+            "label": "Afternoon Tea Break Skin",
+            "image": "assets/CharacterImage/Portrait Skins/Sunna (Afternoon Tea Break Skin) · Zenless Zone Zero.png"
+        },
+        {
+            "label": "Delusions in Business",
+            "image": "assets/CharacterImage/Portrait Skins/Sunna · Outfit 2 portrait · Zenless Zone Zero.png"
+        }
+    ],
+    "icon": "assets/CharacterIcons/Sunna · Select icon · Zenless Zone Zero.png",
+    "created": 1796731200
+}

@@ -1,0 +1,25 @@
+{
+    "slug": "anton-ivanov",
+    "name": "Anton Ivanov",
+    "title": "Unknown",
+    "element": "Electric",
+    "class": "Attack",
+    "voidhunter": false,
+    "height": "190 cm (6'3\")",
+    "faction": "Belobog Heavy Industries",
+    "color": [
+        "#9A78C8",
+        "#C2A9E4",
+        "#684C91"
+    ],
+    "traits": [
+        "Energetic",
+        "Boisterous",
+        "Hardworking",
+        "Encouraging"
+    ],
+    "bio": "\"Sorry, I got held up by this strange guy asking if I wanted to play cards or something on my way here... Hm? You haven't started interviewing our president yet, have you? Don't forget to lower the mic stand a bit.\"\n\nHey! What are you staring at? Get moving! This isn't a break room!\n\nYou good? Okay, well I'm gonna use this time to do 100 push-ups — starting now!\n\nVA: Kamio Shinichiro",
+    "image": "assets/CharacterImage/Portraits/Anton · Portrait · Zenless Zone Zero.png",
+    "icon": "assets/CharacterIcons/Anton · Select icon · Zenless Zone Zero.png",
+    "created": 1796731200
+}

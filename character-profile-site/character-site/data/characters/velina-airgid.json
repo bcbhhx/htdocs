@@ -1,0 +1,31 @@
+{
+    "slug": "velina-airgid",
+    "name": "Velina Airgid",
+    "title": "Unknown",
+    "element": "Wind",
+    "class": "Anomaly",
+    "voidhunter": false,
+    "height": "172 cm (5'8\")",
+    "faction": "External Strategy Department",
+    "color": [
+        "#719D87",
+        "#A8CDB8",
+        "#496E5B"
+    ],
+    "traits": [
+        "Composed",
+        "Diplomatic",
+        "Capable",
+        "Sociable"
+    ],
+    "bio": "\"Welcome to Roscaelifer. I'm Velina, head of the External Strategy Department. I'll be your guide.\"\nVelina Airgid\n\n\"So these Bangboo are refusing their routine annual inspection again...\"\n\"Don't worry, I'll handle it accordingly.\"\n\"After all, it's about time we threw another tea party.\"",
+    "image": "assets/CharacterImage/Portraits/Velina · Portrait · Zenless Zone Zero.png",
+    "image_variants": [
+        {
+            "label": "Shade of Leisure Skin",
+            "image": "assets/CharacterImage/Portrait Skins/Velina (Shade of Leisure Skin) · Zenless Zone Zero.png"
+        }
+    ],
+    "icon": "assets/CharacterIcons/Velina · Select icon · Zenless Zone Zero.png",
+    "created": 1796731200
+}

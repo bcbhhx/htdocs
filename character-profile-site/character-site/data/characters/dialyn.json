@@ -1,0 +1,25 @@
+{
+    "slug": "dialyn",
+    "name": "Dialyn",
+    "title": "Unknown",
+    "element": "Physical",
+    "class": "Stun",
+    "voidhunter": false,
+    "height": "145 cm (4'9\")",
+    "faction": "Krampus Compliance Authority",
+    "color": [
+        "#B96B78",
+        "#D99AA2",
+        "#814A55"
+    ],
+    "traits": [
+        "Teasing",
+        "Sharp-witted",
+        "Resourceful",
+        "Mischievous"
+    ],
+    "bio": "\"A complaint? Hey, don't get too worked up~\"\n\"Considering you looked a bit pale, that was a special service to get some color back in your face~\"\nDialyn\n\n\"Ha! You've managed to find the super hidden customer service portal!\"\n\"There's an old saying in Waifei Peninsula: 'Rats are born to burrow.' Ever heard of it?\"\n\"If you ask me, even the craftiest rat can't dig as deep as you can ~~(･ω<)☆\"",
+    "image": "assets/CharacterImage/Portraits/Dialyn · Portrait · Zenless Zone Zero.png",
+    "icon": "assets/CharacterIcons/Dialyn · Select icon · Zenless Zone Zero.png",
+    "created": 1796731200
+}

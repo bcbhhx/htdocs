@@ -1,0 +1,25 @@
+{
+    "slug": "piper-wheel",
+    "name": "Piper Wheel",
+    "title": "Unknown",
+    "element": "Physical",
+    "class": "Anomaly",
+    "voidhunter": false,
+    "height": "151 cm (4'11\")",
+    "faction": "Sons of Calydon",
+    "color": [
+        "#B96B78",
+        "#D99AA2",
+        "#814A55"
+    ],
+    "traits": [
+        "Easygoing",
+        "Fearless",
+        "Practical",
+        "Laid-back"
+    ],
+    "bio": "We're behind schedule! Today's the day that we need to share the new archive with the Proxies!\nA petrolhead and a driver who often leaves her passengers feeling scared, that can only be Pi—\nPiper: \"Buckled up? Then let's go!\"\n\n\"Ya need a lift? Then buckle up, buddy.\"\nPiper Wheel\n\n\"If you get carsick, look out the window at the view, and you'll feel better.\"\n\"Next, it's time for lil ol' me to clock in and get to work.\"\n\"Buckle~ Up~!\"",
+    "image": "assets/CharacterImage/Portraits/Piper · Portrait · Zenless Zone Zero.png",
+    "icon": "assets/CharacterIcons/Piper · Select icon · Zenless Zone Zero.png",
+    "created": 1796731200
+}

@@ -1,0 +1,57 @@
+{
+    "slug": "sunbringer",
+    "name": "Sunbringer",
+    "title": "Void Hunter",
+    "element": "Genesis Flare",
+    "class": "Armorer",
+    "voidhunter": true,
+    "special_roles": [
+        "Void Hunter",
+        "Enchainer"
+    ],
+    "height": "Eldreda: 176 cm (5'9\")\nDracaene: 140 cm (4'7\")\nLindverne: 155 cm (5'1\")",
+    "faction": "Roscaelifer",
+    "color": [
+        "#B46B50",
+        "#E3A58B",
+        "#7A4536"
+    ],
+    "traits": [],
+    "bio": "Background: Listed as an Agent associated with Roscaelifer. Detailed public biography information is limited in accessible profile material.\n\nPersonality: Not sufficiently established in accessible profile material.\n\nAppearance: Distinctive character design associated with Roscaelifer.\n\nProfile hook: A Roscaelifer figure whose importance is still unfolding.",
+    "image": "assets/CharacterImage/Portraits/Sunbringer Portrait · Zenless Zone Zero.webp",
+    "image_label": "Sunbringers",
+    "image_variants": [
+        {
+            "label": "Eldreda Default",
+            "image": "assets/CharacterImage/Portraits/Sunbringer · Portrait · Zenless Zone Zero.png",
+            "height": "176 cm (5'9\")"
+        },
+        {
+            "label": "Eldreda Skin",
+            "image": "assets/CharacterImage/Portrait Skins/Sunbringer · Outfit portrait · Zenless Zone Zero.png",
+            "height": "176 cm (5'9\")"
+        },
+        {
+            "label": "Dracaene Default",
+            "image": "assets/CharacterImage/Portraits/Dracaene Sunbringer · Portrait · Zenless Zone Zero.png",
+            "height": "140 cm (4'7\")"
+        },
+        {
+            "label": "Dracaene Skin",
+            "image": "assets/CharacterImage/Portrait Skins/Dracaene Sunbringer · Outfit portrait · Zenless Zone Zero.png",
+            "height": "140 cm (4'7\")"
+        },
+        {
+            "label": "Lindverne Default",
+            "image": "assets/CharacterImage/Portraits/Lindverne Sunbringer · Portrait · Zenless Zone Zero.png",
+            "height": "155 cm (5'1\")"
+        },
+        {
+            "label": "Lindverne Skin",
+            "image": "assets/CharacterImage/Portrait Skins/Lindverne Sunbringer · Outfit portrait · Zenless Zone Zero.png",
+            "height": "155 cm (5'1\")"
+        }
+    ],
+    "icon": "assets/CharacterIcons/Sunbringer · Select icon · Zenless Zone Zero.png",
+    "created": 1796731200
+}

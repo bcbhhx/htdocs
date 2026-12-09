@@ -1,0 +1,25 @@
+{
+    "slug": "corin-wickes",
+    "name": "Corin Wickes",
+    "title": "Unknown",
+    "element": "Physical",
+    "class": "Attack",
+    "voidhunter": false,
+    "height": "141 cm (4'8\")",
+    "faction": "Victoria Housekeeping Co.",
+    "color": [
+        "#B96B78",
+        "#D99AA2",
+        "#814A55"
+    ],
+    "traits": [
+        "Shy",
+        "Nervous",
+        "Conscientious",
+        "Diligent"
+    ],
+    "bio": "Double ponytails, a maid uniform —\n(En-nu en-nah, looks like a sweet child.)\n\nA teddy bear backpack—\n(The backpack is probably packed with housekeeping supplies, right? So professional!)\n\nA mop — Eh? A vacuum cleaner...? No, this outlandish-looking \"housekeeping tool\" seems to be an electric...chainsaw?\n...A chainsaw?!\n\nCorin: Excuse me... Is it you who booked the domestic cleaning service with Victoria Housekeeping? Um... My name's Corin, Gemini; Rh negative blood type...",
+    "image": "assets/CharacterImage/Portraits/Corin · Portrait · Zenless Zone Zero.png",
+    "icon": "assets/CharacterIcons/Corin · Select icon · Zenless Zone Zero.png",
+    "created": 1796731200
+}

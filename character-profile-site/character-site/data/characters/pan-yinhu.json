@@ -1,0 +1,31 @@
+{
+    "slug": "pan-yinhu",
+    "name": "Pan Yinhu",
+    "title": "Unknown",
+    "element": "Physical",
+    "class": "Defense",
+    "voidhunter": false,
+    "height": "192 cm (6'4\")",
+    "faction": "Yunkui Summit",
+    "color": [
+        "#B96B78",
+        "#D99AA2",
+        "#814A55"
+    ],
+    "traits": [
+        "Disciplined",
+        "Nurturing",
+        "Practical",
+        "Food-loving"
+    ],
+    "bio": "\"Even plants know to feed from the soil and drink dew — there's no way we can practice on an empty stomach!\"\nPan Yinhu\n\n\"Fiber clears the murky air, protein guards the primal spirit.\"\n\"Being picky with your food will mess up your breathing and make your training twice as hard for half the results.\"\n\"I've learned a new technique that can help reduce the ingredients' nutrient loss when cooking. Skip the takeout and come help me test these dishes!\"",
+    "image": "assets/CharacterImage/Portraits/Pan Yinhu · Portrait · Zenless Zone Zero.png",
+    "image_variants": [
+        {
+            "label": "Culinary Jewel Skin",
+            "image": "assets/CharacterImage/Portrait Skins/Pan Yinhu (Culinary Jewel Skin) · Zenless Zone Zero.webp"
+        }
+    ],
+    "icon": "assets/CharacterIcons/Pan Yinhu · Select icon · Zenless Zone Zero.png",
+    "created": 1796731200
+}

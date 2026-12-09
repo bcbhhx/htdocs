@@ -1,0 +1,24 @@
+{
+    "slug": "severian-lowell",
+    "name": "Severian Lowell",
+    "title": "Unknown",
+    "element": "Wind",
+    "class": "Attack",
+    "voidhunter": false,
+    "height": "196 cm (6'5\")",
+    "faction": "Metropolitan Order Division",
+    "color": [
+        "#719D87",
+        "#A8CDB8",
+        "#496E5B"
+    ],
+    "traits": [
+        "Composed",
+        "Authoritative",
+        "Duty-bound"
+    ],
+    "bio": "Background: A senior public-security figure and older brother of Seth Lowell. He holds an important position within New Eridu's law-enforcement structure.\n\nPersonality: Publicly composed and authoritative; finer personal traits are not fully established in accessible profile material.\n\nAppearance: Mature, formal character design associated with public security.\n\nProfile hook: A senior officer carrying the responsibilities of public order.",
+    "image": "assets/CharacterImage/Portraits/Severian · Portrait · Zenless Zone Zero.png",
+    "icon": "assets/CharacterIcons/Severian · Select icon · Zenless Zone Zero.png",
+    "created": 1796731200
+}

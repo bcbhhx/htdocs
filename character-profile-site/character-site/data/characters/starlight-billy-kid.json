@@ -1,0 +1,25 @@
+{
+    "slug": "starlight-billy-kid",
+    "name": "Starlight - Billy Kid",
+    "title": "Unknown",
+    "element": "Physical",
+    "class": "Rupture",
+    "voidhunter": false,
+    "height": "188 cm (6'2\")",
+    "faction": "Cunning Hares",
+    "color": [
+        "#B96B78",
+        "#D99AA2",
+        "#814A55"
+    ],
+    "traits": [
+        "Boisterous",
+        "Theatrical",
+        "Enthusiastic",
+        "Dependable"
+    ],
+    "bio": "\"Just a Starlight Knight passing through!\"\nStarlight - Billy\n\n\"I bet you're dying to know who's riding this absolutely sick, insanely cool, straight-up illegal-levels-of-awesome motorcycle?\"\n\n\"That's right — it's me! Billy Kid!\"\nUgh, Wait a sec, this intro's kinda cringe... I was tryna go for something way cooler and more hype with like explosions and AHHHHH is my time almost up?!\nO—Okay, I gotta strike my coolest pose!",
+    "image": "assets/CharacterImage/Portraits/Starlight - Billy · Portrait · Zenless Zone Zero.png",
+    "icon": "assets/CharacterIcons/Starlight - Billy · Select icon · Zenless Zone Zero.png",
+    "created": 1796731200
+}
