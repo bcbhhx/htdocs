@@ -1,31 +1,31 @@
 {
-    "slug":  "hoshimi-miyabi",
-    "name":  "Hoshimi Miyabi",
-    "title":  "Void Hunter: Isshin Muga",
-    "element":  "Frost",
-    "class":  "Anomaly",
-    "voidhunter":  true,
-    "height":  "170 cm (5'7\", ears included)",
-    "faction":  "Hollow Special Operations Section 6",
-    "color":  [
-                  "#83CBE8",
-                  "#A8DBEF",
-                  "#6298AE"
-              ],
-    "traits":  [
-                   "Stoic",
-                   "Disciplined",
-                   "Ambitious",
-                   "Melon Muncher"
-               ],
-    "bio":  "Background: Chief of Section 6 and heir to the Hoshimi family sword tradition. She is a highly respected Hollow operative.\n\nPersonality: Serious, disciplined, formal, and devoted to her responsibilities. She holds herself to a demanding standard and expects the same dedication from others.\n\nAppearance: Fox Thiren with long hair, a traditional-inspired uniform, and a katana.\n\nProfile hook: A disciplined swordmaster carrying the weight of her family's legacy.",
-    "image":  "assets/CharacterImage/Portraits/Miyabi · Zenless Zone Zero.webp",
-    "image_variants": [
-        {
-            "label": "Dignified Blossom Skin",
-            "image": "assets/CharacterImage/Portrait Skins/Miyabi (Dignified Blossom Skin) · Zenless Zone Zero.webp"
-        }
-    ],
-    "icon":  "assets/CharacterIcons/Miyabi · Select icon · Zenless Zone Zero.png",
-    "created":  1795930080
+  "slug": "hoshimi-miyabi",
+  "name": "Hoshimi Miyabi",
+  "title": "Void Hunter: Isshin Muga",
+  "element": "Frost",
+  "class": "Anomaly",
+  "voidhunter": true,
+  "height": "170 cm (5'7\", ears included)",
+  "faction": "Hollow Special Operations Section 6",
+  "color": [
+    "#83CBE8",
+    "#A8DBEF",
+    "#6298AE"
+  ],
+  "traits": [
+    "Stoic",
+    "Disciplined",
+    "Ambitious",
+    "Melon Muncher"
+  ],
+  "bio": "It’s Chief Hoshimi Miyabi from Hollow Special Operations Section 6! As the youngest Void Hunter in history, I wonder if Ms. Miyabi has any tips on how to get stronger that she'd like to share with everyone?\n\n\"As a warrior, only through continuous training can one achieve true mastery, regardless the type of training.\"\n\n\"Order cannot be broken.\"\nHoshimi Miyabi\n\n\"Simply imitating the swordsmanship of the strong will ultimately not lead to greatness.\"\n\"It's like the newly bought photocopier in the office. It may be energy-efficient and eco-friendly, but its impassionate replications only add meaningless noise and distortion.\"\n\"This noise will become your weakness. You must not get careless.\"",
+  "image": "assets/CharacterImage/Portraits/Miyabi · Zenless Zone Zero.webp",
+  "image_variants": [
+    {
+      "label": "Dignified Blossom Skin",
+      "image": "assets/CharacterImage/Portrait Skins/Miyabi (Dignified Blossom Skin) · Zenless Zone Zero.webp"
+    }
+  ],
+  "icon": "assets/CharacterIcons/Miyabi · Select icon · Zenless Zone Zero.png",
+  "created": 1795930080
 }

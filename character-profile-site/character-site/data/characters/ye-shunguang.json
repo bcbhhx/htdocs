@@ -12,8 +12,13 @@
         "#D4C58E",
         "#6E603B"
     ],
-    "traits": [],
-    "bio": "Background: A martial artist associated with Yunkui Summit who earns the title of Void Hunter after confronting a major threat connected to the Exaltists.\n\nPersonality: Determined, disciplined, and focused on her path. Her sense of duty is shaped by the weight of her achievements.\n\nAppearance: Elegant martial-arts-inspired design with a sword-focused combat style.\n\nProfile hook: A rising swordmaster whose resolve carries the weight of a Void Hunter.",
+    "traits": [
+        "Helpful",
+        "Disciplined",
+        "Humble",
+        "Protective"
+    ],
+    "bio": "\"I shall wield my blade and shatter every thread of fate.\"\nYe Shunguang\n\n\"So, you're Shifu's new apprentice.\"\n\"Since senior Fufu is your most senior sister, that makes me your second senior sister.\"\n\"Among all our fellow disciples, you're the only one who calls me senior sister!\"\n\"If you need any help, I'll be more than happy to lend a hand!\"",
     "image": "assets/CharacterImage/Portraits/Ye Shunguang · Portrait · Zenless Zone Zero.png",
     "image_variants": [
         {

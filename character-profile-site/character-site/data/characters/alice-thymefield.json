@@ -12,8 +12,13 @@
         "#D99AA2",
         "#814A55"
     ],
-    "traits": [],
-    "bio": "Background: A member of the Spook Shack circle, associated with the strange investigations and supernatural oddities that surround the group.\n\nPersonality: Curious and spirited, with an adventurous streak. Her refined presentation contrasts with the unusual work she gets involved in.\n\nAppearance: A young woman with a distinctive, polished outfit and an elegant, storybook-inspired look.\n\nProfile hook: A curious investigator drawn toward the strange corners of New Eridu.",
+    "traits": [
+        "Proud",
+        "Scholarly",
+        "Easily startled",
+        "Determined"
+    ],
+    "bio": "\"T—This... A Thymefield descendant would never back down from a challenge of this level!\"\nAlice Thymefield\n\n\"Ah!! W—What is that thing?!\"\n\"My apologies. Coming from a scholarly family, I shouldn't have lost my composure like this...\"\n\"Fear stems from the limits of our understanding, so...\"\n\"While I swing my sword, I'm counting on you to track those anomalous parameters and identify the enemy's true form!\"",
     "image": "assets/CharacterImage/Portraits/Alice · Portrait · Zenless Zone Zero.png",
     "image_variants": [
         {

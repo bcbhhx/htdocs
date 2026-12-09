@@ -12,8 +12,13 @@
         "#C2A9E4",
         "#684C91"
     ],
-    "traits": [],
-    "bio": "Background: A rookie officer in New Eridu Public Security and younger brother of Severian Lowell. He works to prove himself as a capable law-enforcement officer.\n\nPersonality: Earnest, idealistic, straightforward, and protective. He has a strong sense of justice and sometimes acts before thinking.\n\nAppearance: Lynx Thiren with light hair, a police uniform, and a shield-and-baton fighting style.\n\nProfile hook: An earnest rookie determined to protect people and earn his place.",
+    "traits": [
+        "Enthusiastic",
+        "Hardworking",
+        "Earnest",
+        "Protective"
+    ],
+    "bio": "Seth is a member of the Criminal Investigation Special Response Team. According to the archive, Seth is currently learning the ropes in Zhu Yuan's team. He is full of passion, is hardworking, and looks forward to the day that he'll be able to hold his own in his job~\n\n\"\"Captain, I'll apprehend the perp!\"\nSeth Lowell\n\n\"First, gotta pretend to be completely harmless...\"\n\"Ah... saw right through me, huh?\"\n\"Well, whatever, guess it's time we talk with our fists instead!\"",
     "image": "assets/CharacterImage/Portraits/Seth · Portrait · Zenless Zone Zero.png",
     "icon": "assets/CharacterIcons/Seth · Select icon · Zenless Zone Zero.png",
     "created": 1796731200

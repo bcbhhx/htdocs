@@ -12,8 +12,13 @@
         "#D99AA2",
         "#814A55"
     ],
-    "traits": [],
-    "bio": "Background: Listed as an Agent of Spook Shack. Detailed public biography information is limited in accessible profile material.\n\nPersonality: Not sufficiently established in accessible profile material.\n\nAppearance: Character design associated with Spook Shack.\n\nProfile hook: A Spook Shack member whose personal story is still unfolding.",
+    "traits": [
+        "Shrewd",
+        "Persuasive",
+        "Playful",
+        "Business-savvy"
+    ],
+    "bio": "\"Feeling down on your luck? Why not... ask the tanuki for some advice?\"\nUkinami Yuzuha\n\n\"After all, you've been a regular at the Porcelume Market for over a decade...\"\n\"As you should know, besides the quality of Porcelume, the 'story' behind these collectibles is what also drives their exceptional value.\"\n\"Wanna make a bet?\"\n\"While you were busy hesitating, someone else has already offered a sweet price for this juicy bit of gossip~\"",
     "image": "assets/CharacterImage/Portraits/Yuzuha · Portrait · Zenless Zone Zero.png",
     "image_variants": [
         {

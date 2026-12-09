@@ -12,8 +12,13 @@
         "#A7D1E5",
         "#416A86"
     ],
-    "traits": [],
-    "bio": "Background: Listed as an Agent associated with the Airspace Patrol Department. Detailed public biography information is limited.\n\nPersonality: Not sufficiently established in accessible profile material.\n\nAppearance: Aviation- or patrol-associated character design.\n\nProfile hook: A patrol specialist whose story is still taking shape.",
+    "traits": [
+        "Honorable",
+        "Curious",
+        "Earnest",
+        "Practical"
+    ],
+    "bio": "\"Glory guides us onward!\"\nSigrid de L'Azur\n\n\"This thing's called an air fryer...? You can bake without an open flame?\"\n\"A container that can generate high temperatures...\"\n\"It reminds me of Researcher Norma's hat... Hmm, maybe I'll stuff some dough in there next time and see what happens.\"",
     "image": "assets/CharacterImage/Portraits/Sigrid · Portrait · Zenless Zone Zero.png",
     "image_variants": [
         {

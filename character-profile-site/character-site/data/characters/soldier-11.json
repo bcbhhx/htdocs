@@ -12,8 +12,13 @@
         "#E99A68",
         "#87452F"
     ],
-    "traits": [],
-    "bio": "Background: A soldier assigned to Obol Squad, a military unit that handles dangerous missions. Her identity and past are deliberately guarded.\n\nPersonality: Strict, disciplined, competitive, and committed to her mission. She can be blunt and struggles with ordinary social interactions.\n\nAppearance: Young woman with dark hair, a military outfit, and a fire-based blade.\n\nProfile hook: A dedicated soldier whose guarded identity hides a more personal side.",
+    "traits": [
+        "Disciplined",
+        "Loyal",
+        "Efficient",
+        "Mission-focused"
+    ],
+    "bio": "\"Whatever the case, I await my orders.\" — Soldier 11\n\n██ File:\nName: ███ ██\nGender: Female\nAge: ██\nCodename: Soldier 11\nFaction: ████\nNotes:\nFollows orders, loyal to the mission, efficient and calm... The perfect soldier. At least that's what the tests have shown so far.\nrecommended to be assigned to ████ squad, as she is a suitable match with the other members.\n\n...My name? I gave it up long ago.\nIt's only a reminder of my past.\nI don't care where you've been, but whatever the case, I await my orders.\n\nCV: Fujii Yukiyo",
     "image": "assets/CharacterImage/Portraits/Soldier 11 · Portrait · Zenless Zone Zero.png",
     "icon": "assets/CharacterIcons/Soldier 11 · Select icon · Zenless Zone Zero.png",
     "created": 1796731200

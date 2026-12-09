@@ -1,30 +1,30 @@
 {
-    "slug":  "astra-yao",
-    "name":  "Astra Yao",
-    "title":  "New Eridu Popstar",
-    "element":  "Ether",
-    "class":  "Support",
-    "voidhunter":  false,
-    "height":  "176 cm (5'9\")",
-    "faction":  "Stars of Lyra",
-    "color":  [
-                  "#DEAFC7",
-                  "#E8C7D8",
-                  "#A78395"
-              ],
-    "traits":  [
-                   "Charismatic",
-                   "Perceptive",
-                   "Warm"
-               ],
-    "bio":  "Background: A celebrated singer and major entertainment figure in New Eridu. Evelyn serves as her bodyguard and manager-like protector.\n\nPersonality: Charismatic, warm, confident, and accustomed to public attention, while also showing a more personal side away from the spotlight.\n\nAppearance: Glamorous performer with a stage-ready outfit and elegant styling.\n\nProfile hook: A famous voice whose life is more complicated than the spotlight suggests.",
-    "image":  "assets/CharacterImage/Portraits/Astra Yao · Portrait · Zenless Zone Zero.png",
-    "image_variants": [
-        {
-            "label": "Chandelier Skin",
-            "image": "assets/CharacterImage/Portrait Skins/Astra Yao (Chandelier Skin) · Zenless Zone Zero.webp"
-        }
-    ],
-    "icon":  "assets/CharacterIcons/Astra Yao · Select icon · Zenless Zone Zero.png",
-    "created":  1795930080
+  "slug": "astra-yao",
+  "name": "Astra Yao",
+  "title": "New Eridu Popstar",
+  "element": "Ether",
+  "class": "Support",
+  "voidhunter": false,
+  "height": "176 cm (5'9\")",
+  "faction": "Stars of Lyra",
+  "color": [
+    "#DEAFC7",
+    "#E8C7D8",
+    "#A78395"
+  ],
+  "traits": [
+    "Charismatic",
+    "Perceptive",
+    "Warm"
+  ],
+  "bio": "\"This next song is dedicated to the world!\"\nAstra Yao\n\n\"It's too late! You're now officially invited to join me on my one-day escape plan. I'm gonna ditch work, run away, and make my way to Reverb Arena!\"\n\"You know, I actually think that being recognized is kinda cool~\"\n\"Every era needs an iconic artist, someone who bears the people's aspirations of that era and brings them hope.\"\n\"Good evening, New Eridu! Are you ready? I'm about to hit you with some incredible magic!\"",
+  "image": "assets/CharacterImage/Portraits/Astra Yao · Portrait · Zenless Zone Zero.png",
+  "image_variants": [
+    {
+      "label": "Chandelier Skin",
+      "image": "assets/CharacterImage/Portrait Skins/Astra Yao (Chandelier Skin) · Zenless Zone Zero.webp"
+    }
+  ],
+  "icon": "assets/CharacterIcons/Astra Yao · Select icon · Zenless Zone Zero.png",
+  "created": 1795930080
 }

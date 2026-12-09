@@ -12,8 +12,13 @@
         "#E99A68",
         "#87452F"
     ],
-    "traits": [],
-    "bio": "Background: Members of Obol Squad, a military unit involved in high-risk operations. Orphie operates alongside Magus, whose presence is central to their identity and combat style.\n\nPersonality: Orphie is determined and mission-focused; their partnership is defined by coordination and trust.\n\nAppearance: Young woman accompanied by Magus, a distinctive mechanical or weapon-like partner.\n\nProfile hook: A two-part combat unit whose strength comes from working together.",
+    "traits": [
+        "Disciplined",
+        "Tactical",
+        "Playful",
+        "Easily distracted"
+    ],
+    "bio": "\"Tactical strategy: Annihilation-Delta!\"\"Yes, Captain Magus!\"\nOrphie Magnusson & \"Magus\"\n\n\"Stop staring at those flashy action figure ads! Or I'll confiscate all those ones you've got stashed in your drawer!\"\n\"That won't do, Captain! Unless you want to wake up tomorrow with pink holsters!\"\n\"Tch... Get me two boxes of gun oil and I'll pretend I didn't see anything.\"\n\"Thanks Captain! You want the Nitro-Fuel flavored ones again, right?\"",
     "image": "assets/CharacterImage/Portraits/Orphie & Magus · Portrait · Zenless Zone Zero.png",
     "icon": "assets/CharacterIcons/Orphie & Magus · Select icon · Zenless Zone Zero.png",
     "created": 1796731200

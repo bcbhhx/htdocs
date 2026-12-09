@@ -12,8 +12,13 @@
         "#A7D1E5",
         "#416A86"
     ],
-    "traits": [],
-    "bio": "Background: Listed as an Agent associated with the Krampus Compliance Authority. Detailed public biography information is limited in accessible profile material.\n\nPersonality: Not sufficiently established in accessible profile material.\n\nAppearance: Distinctive character design associated with the faction.\n\nProfile hook: A Krampus operative whose complete background is still to come.",
+    "traits": [
+        "Calculating",
+        "Cynical",
+        "Transactional",
+        "Self-assured"
+    ],
+    "bio": "\"Since you're here, how about we cut a deal?\"\nZhao\n\n\"You're calling these shady Dennies of unknown origins a 'gift of destiny'?\"\n\"How romantic, but destiny ain't some poor fool you can push around and take what you want from.\"\n\"It only gazes upon worthy souls to bestow its rewards. On the contrary, it will also reclaim everything from the unworthy.\"\n\"Do you think you have enough chips to face judgment?\"",
     "image": "assets/CharacterImage/Portraits/Zhao · Portrait · Zenless Zone Zero.png",
     "icon": "assets/CharacterIcons/Zhao · Select icon · Zenless Zone Zero.png",
     "created": 1796731200

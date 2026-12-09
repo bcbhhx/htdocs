@@ -12,8 +12,13 @@
         "#E99A68",
         "#87452F"
     ],
-    "traits": [],
-    "bio": "Background: A disciple of Yixuan at Yunkui Summit. She trains in martial arts and takes part in the group's work.\n\nPersonality: Energetic, competitive, impulsive, and eager to prove herself. She has a strong appetite and a lively personality.\n\nAppearance: Tiger Thiren with a youthful martial-arts-inspired outfit.\n\nProfile hook: A spirited martial artist hungry for both food and progress.",
+    "traits": [
+        "Boisterous",
+        "Confident",
+        "Playful",
+        "Helpful"
+    ],
+    "bio": "\"Fierce tigers prowl Yunkui Summit, where righteous heroes display their might!\"\nJu Fufu\n\n\"Mastering techniques ain't easy - let your dear senior lend you a paw!\"\n\"No, no... no need to be so formal!\nAnd fluffy catnip is definitely out of the question!\"\n\"I'm not an orange cat Thiren... and definitely not a tabby either!\"\n\"I'll devour the little ones, the naughty and the sly! Not a bone left behind, not a soul to deny!\"",
     "image": "assets/CharacterImage/Portraits/Ju Fufu · Portrait · Zenless Zone Zero.png",
     "icon": "assets/CharacterIcons/Ju Fufu · Select icon · Zenless Zone Zero.png",
     "created": 1796731200

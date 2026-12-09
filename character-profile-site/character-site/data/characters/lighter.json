@@ -12,8 +12,13 @@
         "#E99A68",
         "#87452F"
     ],
-    "traits": [],
-    "bio": "Background: A respected fighter and champion associated with the Sons of Calydon. He serves as a powerful combatant and a steady presence within the crew.\n\nPersonality: Cool-headed, confident, disciplined, and understated. He has a strong reputation but does not need to constantly boast about it.\n\nAppearance: Tall, red-haired man with a fighter's build, streetwear, and boxing-inspired equipment.\n\nProfile hook: A calm champion whose reputation speaks louder than his words.",
+    "traits": [
+        "Confident",
+        "Competitive",
+        "Protective",
+        "Blood-shy"
+    ],
+    "bio": "It’s Mr. Lighter from the Sons of Calydon. I’ve heard that Lighter is known as the \"The Champion\" of the Sons of Calydon. But what does that mean?\n\"The so-called 'The Champion' means I'm the strongest. So, who's up for challenging me next?\"\n\n\"Is anyone up for challenging the undefeated Champion?\"\nLighter\n\n\"You may not have the skill to defeat me, but could you not bleed so much?\"\n\"I know, fainting at the sight of blood isn't very impressive for 'The Champion.'\"\n\"Or is this your way of bringing us both down?\"",
     "image": "assets/CharacterImage/Portraits/Lighter · Portrait · Zenless Zone Zero.png",
     "icon": "assets/CharacterIcons/Lighter · Select icon · Zenless Zone Zero.png",
     "created": 1796731200

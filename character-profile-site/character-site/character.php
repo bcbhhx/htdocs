@@ -5,7 +5,7 @@ if (!$c) {
     http_response_code(404);
     $title = 'Not found';
     require __DIR__ . '/includes/header.php';
-    echo '<h1>Character not found</h1><p><a href="index.php">Back to all characters</a></p>';
+    echo '<h1>Character not found</h1><p><a class="btn btn-outline-light" href="index.php">Back to all characters</a></p>';
     require __DIR__ . '/includes/footer.php';
     exit;
 }
@@ -26,22 +26,15 @@ $baseImageLabel = is_string($c['image_label'] ?? null) && trim($c['image_label']
 $baseHeight = is_string($c['height'] ?? null) && trim($c['height']) !== ''
     ? trim($c['height'])
     : 'Unknown';
-$bioSections = [];
+$bioVoiceLines = [];
 $bioText = is_string($c['bio'] ?? null) ? trim($c['bio']) : '';
-foreach (preg_split('/\R\s*\R/u', $bioText, -1, PREG_SPLIT_NO_EMPTY) ?: [] as $bioParagraph) {
-    if (preg_match('/^(Background|Personality|Appearance|Profile hook):\s*(.*)$/s', trim($bioParagraph), $matches)) {
-        $label = $matches[1];
-        $bioSections[] = [
-            'key' => strtolower(str_replace(' ', '-', $label)),
-            'label' => $label,
-            'description' => trim($matches[2]),
-        ];
-    } else {
-        $bioSections[] = [
-            'key' => 'bio',
-            'label' => 'Bio',
-            'description' => trim($bioParagraph),
-        ];
+foreach (preg_split('/\R/u', $bioText, -1, PREG_SPLIT_NO_EMPTY) ?: [] as $bioLine) {
+    $bioLine = trim($bioLine);
+    if ($bioLine === '' || preg_match('/^(CV|VA|Voice Actor):/i', $bioLine)) {
+        continue;
+    }
+    if (preg_match('/^(?:["“‘]|[\p{L}][\p{L}\p{N} .&\'’()-]{0,35}:\s*\S)/u', $bioLine)) {
+        $bioVoiceLines[] = $bioLine;
     }
 }
 if ($baseImage !== '') {
@@ -70,7 +63,7 @@ require __DIR__ . '/includes/header.php';
 <div class="character-page" style="--accent: <?= e($palette['primary']) ?>; --accent-secondary: <?= e($palette['secondary']) ?>; --accent-tertiary: <?= e($palette['tertiary']) ?>">
   <div class="profile">
     <div class="d-flex justify-content-between align-items-center mb-3">
-      <p class="mb-0"><a href="index.php">Back to all characters</a></p>
+      <a class="btn btn-outline-light" href="index.php">Back to all characters</a>
       <?php if ($mindscapes): ?>
         <a class="btn btn-outline-light" href="#mindscapes">View Mindscapes</a>
       <?php endif; ?>
@@ -172,15 +165,17 @@ require __DIR__ . '/includes/header.php';
             <?php endif; ?>
           </dd>
         </dl>
-        <hr class="profile-bio-separator">
-        <div class="character-bio-sections" aria-label="Character biography">
-          <?php foreach ($bioSections as $bioSection): ?>
-            <section class="character-bio-section character-bio-section--<?= e($bioSection['key']) ?>">
-              <h2 class="h6"><?= e($bioSection['label']) ?></h2>
-              <p><?= nl2br(e($bioSection['description'])) ?></p>
+        <?php if ($bioVoiceLines): ?>
+          <hr class="profile-bio-separator">
+          <div class="character-bio-sections" aria-label="Character voicelines">
+            <section class="character-bio-section character-bio-section--voicelines">
+              <h2 class="h6">Voicelines</h2>
+              <?php foreach ($bioVoiceLines as $bioVoiceLine): ?>
+                <p><?= e($bioVoiceLine) ?></p>
+              <?php endforeach; ?>
             </section>
-          <?php endforeach; ?>
-        </div>
+          </div>
+        <?php endif; ?>
         <p class="d-flex flex-wrap gap-2 my-4">
           <?php foreach ($c['traits'] ?? [] as $t): ?><span class="trait"><?= e($t) ?></span><?php endforeach; ?>
         </p>

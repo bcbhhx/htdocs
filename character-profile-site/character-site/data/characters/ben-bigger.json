@@ -12,8 +12,13 @@
         "#E99A68",
         "#87452F"
     ],
-    "traits": [],
-    "bio": "Background: A senior Belobog Heavy Industries employee who handles accounting and field work. Despite his intimidating size, he is a dependable member of the company.\n\nPersonality: Gentle, careful, responsible, and surprisingly shy. He prefers to avoid conflict but will protect his coworkers when necessary.\n\nAppearance: Large bear Thiren with a businesslike outfit and a massive shield.\n\nProfile hook: A gentle giant who protects his coworkers as carefully as he manages the books.",
+    "traits": [
+        "Analytical",
+        "Responsible",
+        "Gentle",
+        "By-the-book"
+    ],
+    "bio": "\"I'm kind of a math nerd, but that doesn't stop me from beating on some thugs.\"— Ben Bigger\n\n\"Ahem, hello, I was invited to represent Belobog Industries' management in this interview. I'm Ben Bigger. Oh... I won't eat you, there's no need to play dead.\"\n\nWho gave you permission to enter the construction site without a helmet? Huh?! Put one on!\n\nOh right, I still have some caviar left over today, you can have a bite.",
     "image": "assets/CharacterImage/Portraits/Ben · Portrait · Zenless Zone Zero.png",
     "icon": "assets/CharacterIcons/Ben · Select icon · Zenless Zone Zero.png",
     "created": 1796731200

@@ -12,8 +12,13 @@
         "#A8CDB8",
         "#496E5B"
     ],
-    "traits": [],
-    "bio": "Background: Listed as an Agent associated with the External Strategy Department. Detailed public biography information is limited.\n\nPersonality: Not sufficiently established in accessible profile material.\n\nAppearance: Department-associated character design.\n\nProfile hook: A strategic department figure with more to reveal.",
+    "traits": [
+        "Composed",
+        "Diplomatic",
+        "Capable",
+        "Sociable"
+    ],
+    "bio": "\"Welcome to Roscaelifer. I'm Velina, head of the External Strategy Department. I'll be your guide.\"\nVelina Airgid\n\n\"So these Bangboo are refusing their routine annual inspection again...\"\n\"Don't worry, I'll handle it accordingly.\"\n\"After all, it's about time we threw another tea party.\"",
     "image": "assets/CharacterImage/Portraits/Velina · Portrait · Zenless Zone Zero.png",
     "image_variants": [
         {

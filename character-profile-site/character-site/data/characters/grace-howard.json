@@ -1,24 +1,24 @@
 {
-    "slug":  "grace-howard",
-    "name":  "Grace Howard",
-    "title":  "The Iron Witch",
-    "element":  "Electric",
-    "class":  "Anomaly",
-    "voidhunter":  false,
-    "height":  "170 cm (5'7\")",
-    "faction":  "Belobog Heavy Industries",
-    "color":  [
-                  "#5798C9",
-                  "#89B7D9",
-                  "#417297"
-              ],
-    "traits":  [
-                   "Curious",
-                   "Energetic",
-                   "Mechanically gifted"
-               ],
-    "bio":  "Background: An engineer at Belobog Heavy Industries who specializes in machinery and robotics. She is frequently involved in the company's technical work.\n\nPersonality: Brilliant, curious, eccentric, and intensely interested in machines. Her enthusiasm for engineering can make her oblivious to ordinary social cues.\n\nAppearance: Long-haired woman in industrially styled clothing, equipped with mechanical tools and robotic weaponry.\n\nProfile hook: An engineer whose curiosity is as powerful as her machines.",
-    "image":  "assets/CharacterImage/Portraits/Grace · Portrait · Zenless Zone Zero.png",
-    "icon":  "assets/CharacterIcons/Grace · Select icon · Zenless Zone Zero.png",
-    "created":  1795930080
+  "slug": "grace-howard",
+  "name": "Grace Howard",
+  "title": "The Iron Witch",
+  "element": "Electric",
+  "class": "Anomaly",
+  "voidhunter": false,
+  "height": "170 cm (5'7\")",
+  "faction": "Belobog Heavy Industries",
+  "color": [
+    "#5798C9",
+    "#89B7D9",
+    "#417297"
+  ],
+  "traits": [
+    "Curious",
+    "Energetic",
+    "Mechanically gifted"
+  ],
+  "bio": "\"Is there something odd going on with your microphone's audio?\"\n\"Hmm, it's possible that a stray hair got in...\"\n\"Mind if I check your inner parts for you?\"",
+  "image": "assets/CharacterImage/Portraits/Grace · Portrait · Zenless Zone Zero.png",
+  "icon": "assets/CharacterIcons/Grace · Select icon · Zenless Zone Zero.png",
+  "created": 1795930080
 }

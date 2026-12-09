@@ -12,9 +12,13 @@
         "#A69BE0",
         "#50477F"
     ],
-    "traits": [],
-    "bio": "Background: A member of the idol group Angels of Delusion. The group operates in the entertainment world while also taking on Hollow-related work.\n\nPersonality: Publicly expressive and performance-minded; individual details beyond the group's public identity are limited.\n\nAppearance: Idol-styled design with a polished stage presence.\n\nProfile hook: A performer whose spotlight reaches beyond the stage.",
-    
+    "traits": [
+        "Enthusiastic",
+        "Expressive",
+        "Idealistic",
+        "Passionate"
+    ],
+    "bio": "\"Together, let's create the most bea~utiful stage in the world!\"\nAria\n\n\"When delusion spreads, everything around you turns into a hazy kaleidoscope of colors...\"\n\"So leave your worries at the door! Follow me, and let's dive into the world of music~\"\n\"Lights, music! 3, 2, 1... Angels of Delusion!\"",
     "image": "assets/CharacterImage/Portraits/Aria 1 · Zenless Zone Zero.webp",
     "label": "Aria",
     "image_variants": [
@@ -34,7 +38,6 @@
             "label": "Idol Form - Discordant Notes Skin",
             "image": "assets/CharacterImage/Portrait Skins/Aria (Discordant Note Skin) · Zenless Zone Zero.png"
         },
-        
         {
             "label": "Robot Form - Discordant Note Skin",
             "image": "assets/CharacterImage/Portrait Skins/Aria 3 (Discordant Note Skin) · Zenless Zone Zero.png"

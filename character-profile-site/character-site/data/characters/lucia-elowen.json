@@ -12,8 +12,13 @@
         "#A69BE0",
         "#50477F"
     ],
-    "traits": [],
-    "bio": "Background: Listed as an Agent of Spook Shack. Detailed public biography information is limited.\n\nPersonality: Not sufficiently established in accessible profile material.\n\nAppearance: Spook Shack-associated character design.\n\nProfile hook: A member of Spook Shack with an as-yet-unrevealed story.",
+    "traits": [
+        "Friendly",
+        "Curious",
+        "Sociable",
+        "Unfamiliar with city customs"
+    ],
+    "bio": "\"Wanna hear a story about Ethereals?\"\n\"If you listen, we'll be friends! Listen to one more, and we'll be best friends!\"\nLucia\n\n\"My tribe lives on the edge of the Hollow, far from civilization.\"\n\"For us, the ever-changing city feels more distant than the wild cosmos.\"\n\"Though, just because we don't have all your fancy metal boxes from the city doesn't mean we're writing on turtle shells!\"\n\"What did you say? Parch...ment?!\"\n\"What kind of horrifying creation is that?!\"",
     "image": "assets/CharacterImage/Portraits/Lucia · Portrait · Zenless Zone Zero.png",
     "icon": "assets/CharacterIcons/Lucia · Select icon · Zenless Zone Zero.png",
     "created": 1796731200

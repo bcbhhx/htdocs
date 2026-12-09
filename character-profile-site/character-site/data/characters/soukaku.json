@@ -12,8 +12,13 @@
         "#A7D1E5",
         "#416A86"
     ],
-    "traits": [],
-    "bio": "Background: A member of Section 6 who was taken in and raised under Yanagi's care. She participates in Hollow operations as a frontline fighter.\n\nPersonality: Cheerful, straightforward, energetic, and constantly hungry. She has a simple outlook and values food, friends, and her team.\n\nAppearance: Blue oni with horns, a large appetite, and a heavy weapon.\n\nProfile hook: A hungry oni who brings wholehearted energy to every mission.",
+    "traits": [
+        "Cheerful",
+        "Gluttonous",
+        "Energetic",
+        "Straightforward"
+    ],
+    "bio": "\"Glutton\" — the name Soukaku's been called the most.\n\nFew people know her full nickname is: The cute little one who always gobbles down everything she can and is super happy when full but can't reed or rite.\n\nAre you slacking off! I won't tell if you give me some treats, 'kay?\n\nYanagi says time is precious, more precious than the TASTIEST food in the world. So we should never waste time, get it?",
     "image": "assets/CharacterImage/Portraits/Soukaku · Portrait · Zenless Zone Zero.png",
     "icon": "assets/CharacterIcons/Soukaku · Select icon · Zenless Zone Zero.png",
     "created": 1796731200

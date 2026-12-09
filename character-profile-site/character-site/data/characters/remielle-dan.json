@@ -12,8 +12,13 @@
         "#C1B3E0",
         "#5B4C82"
     ],
-    "traits": [],
-    "bio": "Background: Listed as an Agent associated with the Covenant of Dayat. Detailed public biography information is limited.\n\nPersonality: Not sufficiently established in accessible profile material.\n\nAppearance: Character design associated with the Covenant.\n\nProfile hook: A Covenant figure whose story remains to be fully told.",
+    "traits": [
+        "Mysterious",
+        "Playful",
+        "Teasing",
+        "Enigmatic"
+    ],
+    "bio": "\"So that makes us... 'accomplices'? Somehow that gets my heart racing way more than 'dance partners' ever could~\"\nRemielle Dan\n\n\"What a shame, here's where today's little Q&A game ends~\"\n\"Being mysterious just leaves something to look forward to for the next reunion. Doesn't that make you happy?\"",
     "image": "assets/CharacterImage/Portraits/Remielle · Portrait · Zenless Zone Zero.png",
     "image_variants": [
         {

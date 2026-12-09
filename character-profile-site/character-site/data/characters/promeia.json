@@ -12,8 +12,13 @@
         "#A7D1E5",
         "#416A86"
     ],
-    "traits": [],
-    "bio": "Background: Listed as an Agent of the Krampus Compliance Authority. Detailed public biography information is limited in accessible profile material.\n\nPersonality: Not sufficiently established in accessible profile material.\n\nAppearance: Character design associated with the faction.\n\nProfile hook: A formidable Krampus operative whose history is still unfolding.",
+    "traits": [
+        "Fatalistic",
+        "Stoic",
+        "Introspective",
+        "Resigned"
+    ],
+    "bio": "\"I've been prepared to crash and burn for a long time now.\"\nPromeia\n\n\"Moths are destined to fade away in a lightless night... but I don't see that as tragic.\"\n\"I'm waiting... for judgment.\"\n\"Death isn't my enemy, it's... my salvation.\"",
     "image": "assets/CharacterImage/Portraits/Promeia · Portrait · Zenless Zone Zero.png",
     "icon": "assets/CharacterIcons/Promeia · Select icon · Zenless Zone Zero.png",
     "created": 1796731200

@@ -12,8 +12,13 @@
         "#A69BE0",
         "#50477F"
     ],
-    "traits": [],
-    "bio": "Background: A member of Mockingbird, an organization associated with elaborate schemes and criminal activity. She is connected to Hugo's circle.\n\nPersonality: Refined, mysterious, composed, and intensely devoted to her own interests. Her politeness can conceal a calculating nature.\n\nAppearance: Elegant woman with a gothic, aristocratic aesthetic and a distinctive umbrella.\n\nProfile hook: A graceful figure whose courtesy may conceal dangerous intentions.",
+    "traits": [
+        "Devoted",
+        "Dramatic",
+        "Arrogant",
+        "Possessive"
+    ],
+    "bio": "\"Do not close the window, for the birds will bring love and carry away death.\"\nVivian\n\n\"Robbers? Thieves? Call us whatever you want, for we do not bother with the opinions of worthless trash.\"\n\"My parasol shall only be shared with Lord Phaethon.\"\n\"I truly wish Lord Phaethon's gaze would linger only on me.\"",
     "image": "assets/CharacterImage/Portraits/Vivian · Portrait · Zenless Zone Zero.png",
     "image_variants": [
         {

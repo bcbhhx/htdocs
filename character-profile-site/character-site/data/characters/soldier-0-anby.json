@@ -12,8 +12,13 @@
         "#C2A9E4",
         "#684C91"
     ],
-    "traits": [],
-    "bio": "Background: An alternate combat identity/version of Anby associated with the Defense Force and Silver Squad. Her connection to Anby's past is important to understanding the character.\n\nPersonality: More closely tied to her military identity and combat role; avoid assuming every detail is identical to Anby Demara's current personality.\n\nAppearance: Anby in a distinct combat design associated with the Silver Squad.\n\nProfile hook: A different chapter of Anby's life shaped by military service.",
+    "traits": [
+        "Stoic",
+        "Practical",
+        "Food-loving",
+        "Observant"
+    ],
+    "bio": "\"Suiting up before the big battle. Hmm, a classic movie trope.\"\nSilver Soldier - Anby\n\n\"Burgers are truly a remarkable food — not just because I love them.\"\n\"See? They've got a balanced mix of nutrients, a portable design, and endless creative combinations that all somehow work perfectly.\"\n\"I'm convinced that burgers won't lose their value just because they can't go in a hot pot.\"\n\"Or... could it be that burgers might actually taste amazing in a hot pot?\"",
     "image": "assets/CharacterImage/Portraits/Soldier 0 - Anby · Portrait · Zenless Zone Zero.png",
     "icon": "assets/CharacterIcons/Soldier 0 - Anby · Select icon · Zenless Zone Zero.png",
     "created": 1796731200

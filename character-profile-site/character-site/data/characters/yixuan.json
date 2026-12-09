@@ -5,7 +5,9 @@
     "element": "Auric Ink",
     "class": "Rupture",
     "voidhunter": false,
-    "special_roles": ["Grandmaster"],
+    "special_roles": [
+        "Grandmaster"
+    ],
     "height": "172 cm (5'8\")",
     "faction": "Yunkui Summit",
     "color": [
@@ -13,8 +15,13 @@
         "#E2C47D",
         "#7D5C2D"
     ],
-    "traits": [],
-    "bio": "Background: The 13th High Preceptor of Yunkui Summit and a respected martial arts master. She guides disciples such as Ju Fufu.\n\nPersonality: Wise, composed, observant, and confident in her abilities. She often takes a mentor's perspective.\n\nAppearance: Mature woman with refined traditional-inspired clothing and a martial-arts weapon style.\n\nProfile hook: A seasoned master whose guidance shapes the next generation.",
+    "traits": [
+        "Wise",
+        "Laid-back",
+        "Practical",
+        "Playful"
+    ],
+    "bio": "\"Once you enter these gates, leave your worldly concerns and formalities at the foot of the mountain.\"\nYixuan\n\n\"You want to learn how to read celestial omens and predict the weather?\"\n\"Got it. Just take these hastily-sketched talismans and use them as you need.\"\n\"Take a picture of it and set it as your wallpaper. Then just tap the weather app — it'll tell you if tomorrow's gonna be sunny, cloudy, or rainy.\"\n\"Also, keep your network connection stable.\"",
     "image": "assets/CharacterImage/Portraits/Yixuan · Portrait · Zenless Zone Zero.png",
     "image_variants": [
         {

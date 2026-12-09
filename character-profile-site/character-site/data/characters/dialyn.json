@@ -12,8 +12,13 @@
         "#D99AA2",
         "#814A55"
     ],
-    "traits": [],
-    "bio": "Background: Listed as an Agent of the Krampus Compliance Authority. More detailed biography information is limited in the currently accessible public material.\n\nPersonality: Not sufficiently established in accessible profile material.\n\nAppearance: Distinctive formal character styling associated with the faction.\n\nProfile hook: A composed authority figure with an unfinished story.",
+    "traits": [
+        "Teasing",
+        "Sharp-witted",
+        "Resourceful",
+        "Mischievous"
+    ],
+    "bio": "\"A complaint? Hey, don't get too worked up~\"\n\"Considering you looked a bit pale, that was a special service to get some color back in your face~\"\nDialyn\n\n\"Ha! You've managed to find the super hidden customer service portal!\"\n\"There's an old saying in Waifei Peninsula: 'Rats are born to burrow.' Ever heard of it?\"\n\"If you ask me, even the craftiest rat can't dig as deep as you can ~~(･ω<)☆\"",
     "image": "assets/CharacterImage/Portraits/Dialyn · Portrait · Zenless Zone Zero.png",
     "icon": "assets/CharacterIcons/Dialyn · Select icon · Zenless Zone Zero.png",
     "created": 1796731200

@@ -12,8 +12,13 @@
         "#C2A9E4",
         "#684C91"
     ],
-    "traits": [],
-    "bio": "Background: Listed as an Agent of Obol Squad, the military unit associated with dangerous operations. Detailed personal biography information is limited in accessible profile material.\n\nPersonality: Not sufficiently established in accessible profile material.\n\nAppearance: Military-inspired character design.\n\nProfile hook: An Obol Squad operative whose full background is still emerging.",
+    "traits": [
+        "Inventive",
+        "Affectionate",
+        "Curious",
+        "Playful"
+    ],
+    "bio": "\"Proxies are like... our 'kindred spirits.' Just like four-leaf clovers and canola flowers.\"\nSeed\n\n\"While Seed Sr. was asleep, I made quite a few modifications to him~\"\n\"I think... I gave him stealth capabilities in the latest update~\"\n\"How did I do it, you ask? I just made some adjustments and tweaks by feel~\"",
     "image": "assets/CharacterImage/Portraits/Seed · Portrait · Zenless Zone Zero.png",
     "icon": "assets/CharacterIcons/Seed · Select icon · Zenless Zone Zero.png",
     "created": 1796731200

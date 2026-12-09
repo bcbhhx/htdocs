@@ -7,9 +7,17 @@
   "voidhunter": false,
   "height": "156 cm (5'1\")",
   "faction": "Cunning Hares",
-  "color": ["#B9C9E8", "#CED9EF", "#8B97AE"],
-  "traits": ["Calm", "Literal-minded", "Combat-focused"],
-  "bio": "Background: A capable mercenary who became part of Nicole's small-time odd-job outfit. Her past is connected to military training and a life very different from her current work.\n\nPersonality: Quiet, literal-minded, disciplined, and unexpectedly enthusiastic about movies and burgers. She often interprets situations through cinematic references.\n\nAppearance: Silver-haired young woman with a practical combat outfit and a sword.\n\nProfile hook: A disciplined fighter whose quiet life is softened by movies and fast food.",
+  "color": [
+    "#B9C9E8",
+    "#CED9EF",
+    "#8B97AE"
+  ],
+  "traits": [
+    "Calm",
+    "Literal-minded",
+    "Combat-focused"
+  ],
+  "bio": "\"Target confirmed. Commencing the operation.\" — Anby Demara\n\nAnby Demara is a young girl whose age and past are a mystery, as is where she learned her highly efficient fighting style. She was taken in by Nicole and joined the Cunning Hares, she gradually became a strong, most trusted companion responsible for combat. Anby loves movies, but due to a lack of common sense, she often believes them real and follows their example...\n\nAnby: This isn't true, I never take fictional stories seriously. For example, I know the Starlight Knight isn't real, putting on his belt and shouting \"Transform!\" to gain superpowers... Obviously you'd need to be bitten by a mutant insect for that.\n\n*ahem*\n\"This is Anby Demara, a member of the Odd-Job Agency, the 'Cunning Hares'.\"\nCV: Atsumi Tanezaki\n\"Anby's Hollow survival rule No. 100: Constant concentration while in a Hollow...\"",
   "image": "assets/CharacterImage/Portraits/Anby · Portrait · Zenless Zone Zero.png",
   "icon": "assets/CharacterIcons/Anby · Select icon · Zenless Zone Zero.png",
   "created": 1795930080

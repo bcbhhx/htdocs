@@ -12,8 +12,13 @@
         "#E99A68",
         "#87452F"
     ],
-    "traits": [],
-    "bio": "Background: A member of Spook Shack. Detailed personal history is limited in the currently accessible profile material.\n\nPersonality: Not sufficiently established in accessible profile material.\n\nAppearance: Character design associated with the Spook Shack group.\n\nProfile hook: A Spook Shack member drawn into New Eridu's stranger mysteries.",
+    "traits": [
+        "Protective",
+        "Kind-hearted",
+        "Dependable",
+        "Easygoing"
+    ],
+    "bio": "\"If any trouble comes up, just get behind me.\"\nKomano Manato\n\n\"Even though the Spook Shack sounds scary, and its members keep talking about all sorts of bizarre stuff...\"\n\"But honestly, everyone's such a warm and caring friend.\"\n\"Oh, and the part-time jobs they recommend are totally worth it!\"",
     "image": "assets/CharacterImage/Portraits/Manato · Portrait · Zenless Zone Zero.png",
     "image_variants": [
         {
